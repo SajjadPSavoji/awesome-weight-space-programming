@@ -12336,5 +12336,85 @@
     "repo": "quetion667/wsp-replication",
     "summary": "Independent replication of Experiment 8 of Sparks of Weight-Space Programming (rank-1 edit of Qwen3.5-0.8B), run with llama.cpp on one RTX 4060. On 200 MATH-500 problems with thinking on, base scores 5.5% and edited 52.5%. With thinking off, the edit gives +1.6 points, 95% CI [−2.8, 6.0] (n = 500).",
     "added": "2026-11-28"
+  },
+  {
+    "id": "solshinecode-wsp-replication",
+    "title": "SolshineCode/weight-space-programming-replication",
+    "authors": "SolshineCode",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/SolshineCode/weight-space-programming-replication"
+    },
+    "repo": "SolshineCode/weight-space-programming-replication",
+    "summary": "Independent replication of Experiments 1, 2 and 8 of Takehi et al. on MATH-500, plus a bias weight-surgery experiment, with edits, controls and traces released. Unedited Qwen3.5-0.8B scores 7.2%; the authors' 50-pass edit rebuilt scores 48.8%; a Claude Fable 5.2 edit from 10 forward passes scores 56.8% (284/500).",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "say4n-weight-space-programming-eval",
+    "title": "say4n/weight-space-programming-eval",
+    "authors": "say4n",
+    "date": "2026-11-03",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/say4n/weight-space-programming-eval"
+    },
+    "repo": "say4n/weight-space-programming-eval",
+    "summary": "Harness that reruns the post's experiments with other editor models on the authors' published inputs. DeepSeek V4.1 Flash scores 3/4 on game identification and 45.9/0.2/1.6 on writing games from scratch, against Astra's 4/4 and 517.4/53.1/53.2. GLM-5.3-Flash and Muse Spark 1.3 were also run.",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "unjuno-beyond-math-wsp",
+    "title": "Unjuno/beyond-math-weight-space-programming",
+    "authors": "Unjuno",
+    "date": "2026-11-13",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Unjuno/beyond-math-weight-space-programming"
+    },
+    "repo": "Unjuno/beyond-math-weight-space-programming",
+    "summary": "Evidence audit of the released p50c edit: rebuilt layer 15 and 19 tensors match the released hashes. On four selected MATH-500 items with 16 generations per arm, base scores 0/16 correct and p50c 11/16. The full 500-item benchmark and the 50-pass search are not reproduced.",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "groxaxo-weight-space-programming",
+    "title": "groxaxo/weight-space-programming",
+    "authors": "groxaxo",
+    "date": "2026-11-08",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/groxaxo/weight-space-programming"
+    },
+    "repo": "groxaxo/weight-space-programming",
+    "summary": "Hash-authenticated reconstruction of the published Qwen3.5-0.8B p50c patch, plus no-training direct-edit experiments on Qwen3.5-4B. A 14-forward activation study found an effect in layers 16–23 but failed its frozen reverse joint-margin check. No verified 4B repair is claimed.",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "eladb3-awesome-weight-space-programming",
+    "title": "Awesome Weight-Space Programming",
+    "authors": "eladb3",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "lists",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/eladb3/awesome-weight-space-programming"
+    },
+    "repo": "eladb3/awesome-weight-space-programming",
+    "summary": "Curated list of papers on reading, editing and writing neural network weights, split into WSP papers, foundations (model editing, merging, weight-space learning, weight generation, interpretability) and resources. Lists 302 entries with first-public dates and Semantic Scholar citation counts.",
+    "added": "2026-11-29"
   }
 ]

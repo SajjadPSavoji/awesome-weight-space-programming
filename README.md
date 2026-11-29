@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-724-blue)
+![Entries](https://img.shields.io/badge/entries-729-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,11 @@
 
 ## 🔥 Recently Added
 
+- **2026-11-29** · [SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication) (Analyses and Critiques)
+- **2026-11-29** · [Awesome Weight-Space Programming](https://github.com/eladb3/awesome-weight-space-programming) (Other Curated Lists)
+- **2026-11-29** · [Unjuno/beyond-math-weight-space-programming](https://github.com/Unjuno/beyond-math-weight-space-programming) (Analyses and Critiques)
+- **2026-11-29** · [groxaxo/weight-space-programming](https://github.com/groxaxo/weight-space-programming) (Analyses and Critiques)
+- **2026-11-29** · [say4n/weight-space-programming-eval](https://github.com/say4n/weight-space-programming-eval) (Benchmarks and Evaluations)
 - **2026-11-28** · [mamiche: Weight-Space Programming for Edge LLM Compression](https://github.com/insung3511/mamiche) (Analyses and Critiques)
 - **2026-11-28** · [quetion667/wsp-replication](https://github.com/quetion667/wsp-replication) (Analyses and Critiques)
 - **2026-11-28** · [Can an LLM repair a misaligned model by reading its weights?](https://github.com/martingkc/llm-weight-repair) (Repairing behavior)
@@ -23,11 +28,6 @@
 - **2026-11-28** · [wsr: weight-space repair of a robot policy](https://github.com/shashankdurgad/wsp-robotics) (RL control policies)
 - **2026-11-27** · [nandaanumolu/weight_space_programming](https://github.com/nandaanumolu/weight_space_programming) (Other Domains)
 - **2026-11-27** · [dental-wsp: Weight-Space Programming Benchmark for Digital Dentistry](https://github.com/batuhanyldz498-crypto/dental-wsp) (Medical Imaging)
-- **2026-11-27** · [DSM-DSM/LLM-Weight-Space-Programming](https://github.com/DSM-DSM/LLM-Weight-Space-Programming) (Games)
-- **2026-11-27** · [Comprehensive Weight-Space Programming Leaderboard (MinAtar Experiment 5)](https://github.com/xuyao-zhang/comprehensive-weight-space-programming-leaderboard) (Benchmarks and Evaluations)
-- **2026-11-27** · [Compiling Known Rules into Compact Neural Agents: Weight-Space Programming on Unseen Games](https://arxiv.org/abs/2611.16981) (Games)
-- **2026-11-26** · [Zero-Gradient Weight-Space Programming on ChemBERTa-2 and ESM-2](https://github.com/priyamthakar/wsp-chemberta-esm2) (Other Domains)
-- **2026-11-26** · [wsp-automode-0.8b](https://github.com/Chiytako/wsp-automode-0.8b) (Other Domains)
 
 ## 🧭 Milestones
 
@@ -54,11 +54,11 @@
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (1)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
-- [🧪 Other Curated Lists](#-other-curated-lists) (3)
+- [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (1)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (15)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (16)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (51)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (54)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (190)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -956,7 +956,12 @@
 *Curated collections and reading lists on weight-space programming.*
 
 <details>
-<summary><b>3 entries</b></summary>
+<summary><b>4 entries</b></summary>
+
+- **[Awesome Weight-Space Programming](https://github.com/eladb3/awesome-weight-space-programming)**  
+  eladb3 · *GitHub* · 2026-11-29 · `💻 code / results`  
+  [[Code](https://github.com/eladb3/awesome-weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/eladb3/awesome-weight-space-programming?style=social)  
+  Curated list of papers on reading, editing and writing neural network weights, split into WSP papers, foundations (model editing, merging, weight-space learning, weight generation, interpretability) and resources. Lists 302 entries with first-public dates and Semantic Scholar citation counts.
 
 - **[Weight-Space Programming: Papers, Code, Models and Guides](https://github.com/weightspaceprogramming/reading-list)**  
   weightspaceprogramming · *GitHub* · 2026-11-23 · `💻 code / results`  
@@ -994,7 +999,7 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>15 entries</b></summary>
+<summary><b>16 entries</b></summary>
 
 - **[OpenWSP: Benchmarking Weight-Space Programming on Open Language Models](https://github.com/MoreiraP12/OpenWSP)**  
   MoreiraP12 · *GitHub* · 2026-11-23 · `💻 code / results`  
@@ -1070,6 +1075,11 @@
   alexcarterhq · *GitHub* · 2026-11-03 · `💻 code / results`  
   [[Code](https://github.com/alexcarterhq/wspbench)] [[Project](https://wspbench.com)] ![GitHub stars](https://img.shields.io/github/stars/alexcarterhq/wspbench?style=social)  
   Does weight access help an agent diagnose and repair a model? GPT-6.1 Sol repaired 30/32 faults with behavior probes plus weights, against 14/32 with probes alone and 5/32 for a scripted solver at the same probe budget. All three kept 8 clean controls intact.
+
+- **[say4n/weight-space-programming-eval](https://github.com/say4n/weight-space-programming-eval)**  
+  say4n · *GitHub* · 2026-11-03 · `💻 code / results`  
+  [[Code](https://github.com/say4n/weight-space-programming-eval)] ![GitHub stars](https://img.shields.io/github/stars/say4n/weight-space-programming-eval?style=social)  
+  Harness that reruns the post's experiments with other editor models on the authors' published inputs. DeepSeek V4.1 Flash scores 3/4 on game identification and 45.9/0.2/1.6 on writing games from scratch, against Astra's 4/4 and 517.4/53.1/53.2. GLM-5.3-Flash and Muse Spark 1.3 were also run.
 
 </details>
 
@@ -1187,7 +1197,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>51 entries</b></summary>
+<summary><b>54 entries</b></summary>
+
+- **[SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication)**  
+  SolshineCode · *GitHub* · 2026-11-29 · `💻 code / results`  
+  [[Code](https://github.com/SolshineCode/weight-space-programming-replication)] ![GitHub stars](https://img.shields.io/github/stars/SolshineCode/weight-space-programming-replication?style=social)  
+  Independent replication of Experiments 1, 2 and 8 of Takehi et al. on MATH-500, plus a bias weight-surgery experiment, with edits, controls and traces released. Unedited Qwen3.5-0.8B scores 7.2%; the authors' 50-pass edit rebuilt scores 48.8%; a Claude Fable 5.2 edit from 10 forward passes scores 56.8% (284/500).
 
 - **[mamiche: Weight-Space Programming for Edge LLM Compression](https://github.com/insung3511/mamiche)**  
   INSUNG BAHK · *GitHub* · 2026-11-28 · `💻 code / results`  
@@ -1304,6 +1319,11 @@
   [[Paper](https://doi.org/10.5281/zenodo.24235218)] [[Code](https://github.com/Nondual-Observer/dna-weight-editing)] [[Model](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC)] ![GitHub stars](https://img.shields.io/github/stars/Nondual-Observer/dna-weight-editing?style=social)  
   Audits the MIT-p50c weight edit on Qwen3.5-0.8B across five benchmarks and compares it with SGNE-CC, a 3.13 MiB training-free norm-preserving column rotation. At greedy T=0 with 32,768 tokens, MATH-500 is 43.0% for SGNE-CC, 5.0% for MIT-p50c and 0% for base. Under T=0.6, pp=1.5 it is 47.0% vs 48.2%.
 
+- **[Unjuno/beyond-math-weight-space-programming](https://github.com/Unjuno/beyond-math-weight-space-programming)**  
+  Unjuno · *GitHub* · 2026-11-13 · `💻 code / results`  
+  [[Code](https://github.com/Unjuno/beyond-math-weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/Unjuno/beyond-math-weight-space-programming?style=social)  
+  Evidence audit of the released p50c edit: rebuilt layer 15 and 19 tensors match the released hashes. On four selected MATH-500 items with 16 generations per arm, base scores 0/16 correct and p50c 11/16. The full 500-item benchmark and the 50-pass search are not reproduced.
+
 - **[Can LLMs Write Backdoors? An Empirical Security Study of Weight-Space Programming](https://arxiv.org/abs/2611.17395)**  
   Shandong University · *Preprint* · 2026-11-12 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.17395)]  
@@ -1358,6 +1378,11 @@
   NeoCortex0815 · *GitHub* · 2026-11-08 · `💻 code / results`  
   [[Paper](https://doi.org/10.5281/zenodo.24058693)] [[Code](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[Model](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing?style=social)  
   Independent replication and extension of Sparks of Weight-Space Programming on Qwen3.5-0.8B: rebuilds the loop-reversal edit, writes a truth-gated reflex into 16 MLP neurons, and checks SGNE-CC. In pre-registered tests, a council rule beats the MIT edit, 83 vs 67 of 150 and 59 vs 49 of 100 problems.
+
+- **[groxaxo/weight-space-programming](https://github.com/groxaxo/weight-space-programming)**  
+  groxaxo · *GitHub* · 2026-11-08 · `💻 code / results`  
+  [[Code](https://github.com/groxaxo/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/groxaxo/weight-space-programming?style=social)  
+  Hash-authenticated reconstruction of the published Qwen3.5-0.8B p50c patch, plus no-training direct-edit experiments on Qwen3.5-4B. A 14-forward activation study found an effect in layers 16–23 but failed its frozen reverse joint-margin check. No verified 4B repair is claimed.
 
 - **[Can a language model repair a network's weights by reading them?](https://github.com/hamley241/wsp-harness-public)**  
   hamley241 · *GitHub* · 2026-11-07 · `💻 code / results`  
