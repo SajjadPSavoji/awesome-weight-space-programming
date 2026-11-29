@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-723-blue)
+![Entries](https://img.shields.io/badge/entries-724-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@
 ## 🔥 Recently Added
 
 - **2026-11-28** · [mamiche: Weight-Space Programming for Edge LLM Compression](https://github.com/insung3511/mamiche) (Analyses and Critiques)
+- **2026-11-28** · [quetion667/wsp-replication](https://github.com/quetion667/wsp-replication) (Analyses and Critiques)
 - **2026-11-28** · [Can an LLM repair a misaligned model by reading its weights?](https://github.com/martingkc/llm-weight-repair) (Repairing behavior)
 - **2026-11-28** · [Knowing Is Not Committing](https://doi.org/10.5281/zenodo.24058693) (Analyses and Critiques)
 - **2026-11-28** · [wsr: weight-space repair of a robot policy](https://github.com/shashankdurgad/wsp-robotics) (RL control policies)
@@ -27,7 +28,6 @@
 - **2026-11-27** · [Compiling Known Rules into Compact Neural Agents: Weight-Space Programming on Unseen Games](https://arxiv.org/abs/2611.16981) (Games)
 - **2026-11-26** · [Zero-Gradient Weight-Space Programming on ChemBERTa-2 and ESM-2](https://github.com/priyamthakar/wsp-chemberta-esm2) (Other Domains)
 - **2026-11-26** · [wsp-automode-0.8b](https://github.com/Chiytako/wsp-automode-0.8b) (Other Domains)
-- **2026-11-26** · [Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries](https://arxiv.org/abs/2611.34612) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -58,7 +58,7 @@
 - [🧪 Medical Imaging](#-medical-imaging) (1)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (15)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (50)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (51)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (190)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1187,12 +1187,17 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>50 entries</b></summary>
+<summary><b>51 entries</b></summary>
 
 - **[mamiche: Weight-Space Programming for Edge LLM Compression](https://github.com/insung3511/mamiche)**  
   INSUNG BAHK · *GitHub* · 2026-11-28 · `💻 code / results`  
   [[Code](https://github.com/insung3511/mamiche)] ![GitHub stars](https://img.shields.io/github/stars/insung3511/mamiche?style=social)  
   Tests whether a public edited Qwen3.5-0.8B keeps its effect after 4-bit quantization on a MacBook M1. On 50 GSM8K questions at an 8k token limit, edited 4-bit scores 26% against 6% for the original, 2% for a random edit and 40% for a thinking-off control.
+
+- **[quetion667/wsp-replication](https://github.com/quetion667/wsp-replication)**  
+  quetion667 · *GitHub* · 2026-11-28 · `💻 code / results`  
+  [[Code](https://github.com/quetion667/wsp-replication)] ![GitHub stars](https://img.shields.io/github/stars/quetion667/wsp-replication?style=social)  
+  Independent replication of Experiment 8 of Sparks of Weight-Space Programming (rank-1 edit of Qwen3.5-0.8B), run with llama.cpp on one RTX 4060. On 200 MATH-500 problems with thinking on, base scores 5.5% and edited 52.5%. With thinking off, the edit gives +1.6 points, 95% CI [−2.8, 6.0] (n = 500).
 
 - **[Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries](https://arxiv.org/abs/2611.34612)**  
   Lin Yao · *Preprint* · 2026-11-25 · `📝 preprint`  

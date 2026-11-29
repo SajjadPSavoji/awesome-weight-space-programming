@@ -12320,5 +12320,21 @@
     "repo": "shashankdurgad/wsp-robotics",
     "summary": "Pre-registered design for an LLM repairing a PPO-trained 2-DOF MuJoCo arm policy that fails on targets behind a wall, by editing its network weights. Compares scripted, behavior-cloning, hill-climb, residual and fine-tune baselines at equal rollout budget. Reports non-LLM pilot numbers and one LLM repair attempt.",
     "added": "2026-11-28"
+  },
+  {
+    "id": "quetion667-wsp-replication",
+    "title": "quetion667/wsp-replication",
+    "authors": "quetion667",
+    "date": "2026-11-28",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/quetion667/wsp-replication"
+    },
+    "repo": "quetion667/wsp-replication",
+    "summary": "Independent replication of Experiment 8 of Sparks of Weight-Space Programming (rank-1 edit of Qwen3.5-0.8B), run with llama.cpp on one RTX 4060. On 200 MATH-500 problems with thinking on, base scores 5.5% and edited 52.5%. With thinking off, the edit gives +1.6 points, 95% CI [−2.8, 6.0] (n = 500).",
+    "added": "2026-11-28"
   }
 ]
