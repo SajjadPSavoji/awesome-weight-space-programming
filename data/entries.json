@@ -12416,5 +12416,41 @@
     "repo": "eladb3/awesome-weight-space-programming",
     "summary": "Curated list of papers on reading, editing and writing neural network weights, split into WSP papers, foundations (model editing, merging, weight-space learning, weight generation, interpretability) and resources. Lists 302 entries with first-public dates and Semantic Scholar citation counts.",
     "added": "2026-11-29"
+  },
+  {
+    "id": "wsp-vocab",
+    "title": "malodetz/wsp-vocab: Vocabulary editing by weight-space programming (no fine-tuning)",
+    "authors": "malodetz",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/malodetz/wsp-vocab"
+    },
+    "repo": "malodetz/wsp-vocab",
+    "summary": "Adds merged multi-token entries to a language model by writing weights directly, by formula or via LLM editor agents, with no gradients. On Qwen3.5-4B (LiveCodeBench v6) the output role worked, the input role did not. The best training-free arm lost 6.2 pp pass@1 for a 0.1% token saving. v2 targets speculative-decoding forward passes.",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "periodic-weak-spots-wsp",
+    "title": "Mitigating Periodic Retrieval Weak Spots in Chunked KV Compression via Zero-Gradient Weight Editing",
+    "authors": "Xuyao Zhang",
+    "org": "Gaoping No. 4 Middle School",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://doi.org/10.5281/zenodo.24652968",
+      "code": "https://github.com/xuyao-zhang/periodic-weak-spots-wsp",
+      "project": "https://xuyao-zhang.github.io/periodic-weak-spots-wsp/",
+      "model": "https://huggingface.co/BeichenSi/periodic-weak-spots-wsp"
+    },
+    "repo": "xuyao-zhang/periodic-weak-spots-wsp",
+    "summary": "A closed-form 9-tensor weight edit with no gradients, applied to a 552.47M-parameter ResCSA C0 checkpoint with chunked KV compression. It raises worst-phase retrieval accuracy by +6.07 to +20.00 pp across five held-out list suites. Natural-text repeat recall gains +1.51 pp, +1.78 pp over matched-corpus SFT. Transfer to DeepSeek-V4 is untested.",
+    "added": "2026-11-29"
   }
 ]
