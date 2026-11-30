@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-731-blue)
+![Entries](https://img.shields.io/badge/entries-736-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,11 @@
 
 ## 🔥 Recently Added
 
+- **2026-11-30** · [WSPNest/wspnest](https://github.com/WSPNest/wspnest) (Benchmarks and Evaluations)
+- **2026-11-30** · [Nothing Left to Fix: Weight-Space Programming on a Base Code Model](https://github.com/mandarparikh/nothing-left-to-fix) (Analyses and Critiques)
+- **2026-11-30** · [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936) (Benchmarks and Evaluations)
+- **2026-11-30** · [Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841) (Benchmarks and Evaluations)
+- **2026-11-30** · [How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676) (Benchmarks and Evaluations)
 - **2026-11-29** · [SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication) (Analyses and Critiques)
 - **2026-11-29** · [Awesome Weight-Space Programming](https://github.com/eladb3/awesome-weight-space-programming) (Other Curated Lists)
 - **2026-11-29** · [malodetz/wsp-vocab: Vocabulary editing by weight-space programming (no fine-tuning)](https://github.com/malodetz/wsp-vocab) (Repairing behavior)
@@ -23,11 +28,6 @@
 - **2026-11-29** · [Unjuno/beyond-math-weight-space-programming](https://github.com/Unjuno/beyond-math-weight-space-programming) (Analyses and Critiques)
 - **2026-11-29** · [groxaxo/weight-space-programming](https://github.com/groxaxo/weight-space-programming) (Analyses and Critiques)
 - **2026-11-29** · [say4n/weight-space-programming-eval](https://github.com/say4n/weight-space-programming-eval) (Benchmarks and Evaluations)
-- **2026-11-28** · [mamiche: Weight-Space Programming for Edge LLM Compression](https://github.com/insung3511/mamiche) (Analyses and Critiques)
-- **2026-11-28** · [quetion667/wsp-replication](https://github.com/quetion667/wsp-replication) (Analyses and Critiques)
-- **2026-11-28** · [Can an LLM repair a misaligned model by reading its weights?](https://github.com/martingkc/llm-weight-repair) (Repairing behavior)
-- **2026-11-28** · [Knowing Is Not Committing](https://doi.org/10.5281/zenodo.24058693) (Analyses and Critiques)
-- **2026-11-28** · [wsr: weight-space repair of a robot policy](https://github.com/shashankdurgad/wsp-robotics) (RL control policies)
 
 ## 🧭 Milestones
 
@@ -56,9 +56,9 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (1)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (16)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (20)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (54)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (55)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (190)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1009,7 +1009,27 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>16 entries</b></summary>
+<summary><b>20 entries</b></summary>
+
+- **[WSPNest/wspnest](https://github.com/WSPNest/wspnest)**  
+  WSPNest · *GitHub* · 2026-11-30 · `💻 code / results`  
+  [[Code](https://github.com/WSPNest/wspnest)] ![GitHub stars](https://img.shields.io/github/stars/WSPNest/wspnest?style=social)  
+  Live eval framework for weight-space programming built on Harbor. It has a task registry, frozen releases, result manifests and adapters for existing benchmarks. Version 0.1 scaffold with two tasks, logit-lens-4way and a WSP-Gym adapter. Tasks are tagged read, write or localize.
+
+- **[Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936)**  
+  Robin Faro, Antonio Lopardo, Andrea Miele, Aurelien Lucchi, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.37936)]  
+  Benchmark of 42 public pretrained networks, each with two or three injected bugs touching at most 3% of weights. Solver agents get 25 minutes, 50 forward passes and no gradients. Across 19 frontier models, the best agent (GPT-6.2 Astra in Codex) recovers 80% of lost performance on average.
+
+- **[Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841)**  
+  Ali Sharifi-Zarchi, Amir Bahmani · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.37841)]  
+  Introduces WEBench, 210 tasks in 56 families covering 10 operation categories on small networks. GPT-6-Astra passed 1,218 of 1,461 scored instances (83%) in an agentic setup. It failed in all 10 categories, mostly where weights were learned and the answer depends on unseen real data.
+
+- **[How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676)**  
+  Massachusetts Institute of Technology; University of Zurich, ZHAW Center for AI · *Preprint* · 2026-11-26 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.36676)] [[Project](https://moreirap12.github.io/OpenWSP/)]  
+  OpenWSP: 152 tasks where an agent edits the weights of a 360M-1.7B open language model without gradients. Ten LLMs evaluated. The best agent, GPT-6.1 Sol, scores 51.0 on a 0-100 improvement index; the best open-weights agent, Qwen3.8-27B, scores 7.5.
 
 - **[OpenWSP: Benchmarking Weight-Space Programming on Open Language Models](https://github.com/MoreiraP12/OpenWSP)**  
   MoreiraP12 · *GitHub* · 2026-11-23 · `💻 code / results`  
@@ -1207,7 +1227,7 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>54 entries</b></summary>
+<summary><b>55 entries</b></summary>
 
 - **[SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication)**  
   SolshineCode · *GitHub* · 2026-11-29 · `💻 code / results`  
@@ -1223,6 +1243,11 @@
   quetion667 · *GitHub* · 2026-11-28 · `💻 code / results`  
   [[Code](https://github.com/quetion667/wsp-replication)] ![GitHub stars](https://img.shields.io/github/stars/quetion667/wsp-replication?style=social)  
   Independent replication of Experiment 8 of Sparks of Weight-Space Programming (rank-1 edit of Qwen3.5-0.8B), run with llama.cpp on one RTX 4060. On 200 MATH-500 problems with thinking on, base scores 5.5% and edited 52.5%. With thinking off, the edit gives +1.6 points, 95% CI [−2.8, 6.0] (n = 500).
+
+- **[Nothing Left to Fix: Weight-Space Programming on a Base Code Model](https://github.com/mandarparikh/nothing-left-to-fix)**  
+  Independent Researcher · *GitHub* · 2026-11-28 · `💻 code / results`  
+  [[Code](https://github.com/mandarparikh/nothing-left-to-fix)] ![GitHub stars](https://img.shields.io/github/stars/mandarparikh/nothing-left-to-fix?style=social)  
+  Compares decoding fixes, SFT and weight-space programming on Qwen3.5-0.8B-Base over HumanEval+ and MBPP+ (542 problems). Of 8 editing runs by Claude Opus 5.5 and GPT-6 Astra, 7 submitted no edit. The one edit changed the combined score by -0.13 points, indistinguishable from a random edit (+0.11).
 
 - **[Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries](https://arxiv.org/abs/2611.34612)**  
   Lin Yao · *Preprint* · 2026-11-25 · `📝 preprint`  

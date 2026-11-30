@@ -12452,5 +12452,85 @@
     "repo": "xuyao-zhang/periodic-weak-spots-wsp",
     "summary": "A closed-form 9-tensor weight edit with no gradients, applied to a 552.47M-parameter ResCSA C0 checkpoint with chunked KV compression. It raises worst-phase retrieval accuracy by +6.07 to +20.00 pp across five held-out list suites. Natural-text repeat recall gains +1.51 pp, +1.78 pp over matched-corpus SFT. Transfer to DeepSeek-V4 is untested.",
     "added": "2026-11-29"
+  },
+  {
+    "id": "bench-the-weights",
+    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+    "authors": "Robin Faro, Antonio Lopardo, Andrea Miele, Aurelien Lucchi, et al.",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37936"
+    },
+    "summary": "Benchmark of 42 public pretrained networks, each with two or three injected bugs touching at most 3% of weights. Solver agents get 25 minutes, 50 forward passes and no gradients. Across 19 frontier models, the best agent (GPT-6.2 Astra in Codex) recovers 80% of lost performance on average.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "webench-generalization-limits-wsp",
+    "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+    "authors": "Ali Sharifi-Zarchi, Amir Bahmani",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37841"
+    },
+    "summary": "Introduces WEBench, 210 tasks in 56 families covering 10 operation categories on small networks. GPT-6-Astra passed 1,218 of 1,461 scored instances (83%) in an agentic setup. It failed in all 10 categories, mostly where weights were learned and the answer depends on unseen real data.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "openwsp-2",
+    "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+    "authors": "Pedro Moreira, Leonida Lumburovska",
+    "org": "Massachusetts Institute of Technology; University of Zurich, ZHAW Center for AI",
+    "date": "2026-11-26",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36676",
+      "project": "https://moreirap12.github.io/OpenWSP/"
+    },
+    "summary": "OpenWSP: 152 tasks where an agent edits the weights of a 360M-1.7B open language model without gradients. Ten LLMs evaluated. The best agent, GPT-6.1 Sol, scores 51.0 on a 0-100 improvement index; the best open-weights agent, Qwen3.8-27B, scores 7.5.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "wspnest",
+    "title": "WSPNest/wspnest",
+    "authors": "WSPNest",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/WSPNest/wspnest"
+    },
+    "repo": "WSPNest/wspnest",
+    "summary": "Live eval framework for weight-space programming built on Harbor. It has a task registry, frozen releases, result manifests and adapters for existing benchmarks. Version 0.1 scaffold with two tasks, logit-lens-4way and a WSP-Gym adapter. Tasks are tagged read, write or localize.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "nothing-left-to-fix",
+    "title": "Nothing Left to Fix: Weight-Space Programming on a Base Code Model",
+    "authors": "Mandar Parikh",
+    "org": "Independent Researcher",
+    "date": "2026-11-28",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mandarparikh/nothing-left-to-fix"
+    },
+    "repo": "mandarparikh/nothing-left-to-fix",
+    "summary": "Compares decoding fixes, SFT and weight-space programming on Qwen3.5-0.8B-Base over HumanEval+ and MBPP+ (542 problems). Of 8 editing runs by Claude Opus 5.5 and GPT-6 Astra, 7 submitted no edit. The one edit changed the combined score by -0.13 points, indistinguishable from a random edit (+0.11).",
+    "added": "2026-11-30"
   }
 ]
