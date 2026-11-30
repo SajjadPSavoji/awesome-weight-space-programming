@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-736-blue)
+![Entries](https://img.shields.io/badge/entries-738-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,17 +17,17 @@
 ## 🔥 Recently Added
 
 - **2026-11-30** · [WSPNest/wspnest](https://github.com/WSPNest/wspnest) (Benchmarks and Evaluations)
+- **2026-11-30** · [CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4](https://github.com/PilferedParrot/certwsp) (Analyses and Critiques)
 - **2026-11-30** · [Nothing Left to Fix: Weight-Space Programming on a Base Code Model](https://github.com/mandarparikh/nothing-left-to-fix) (Analyses and Critiques)
 - **2026-11-30** · [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936) (Benchmarks and Evaluations)
 - **2026-11-30** · [Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841) (Benchmarks and Evaluations)
 - **2026-11-30** · [How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676) (Benchmarks and Evaluations)
+- **2026-11-30** · [WEBench: Weight Engineering & Weight Space Programming Benchmark](https://github.com/StanfordBioinformatics/WEBench) (Benchmarks and Evaluations)
 - **2026-11-29** · [SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication) (Analyses and Critiques)
 - **2026-11-29** · [Awesome Weight-Space Programming](https://github.com/eladb3/awesome-weight-space-programming) (Other Curated Lists)
 - **2026-11-29** · [malodetz/wsp-vocab: Vocabulary editing by weight-space programming (no fine-tuning)](https://github.com/malodetz/wsp-vocab) (Repairing behavior)
 - **2026-11-29** · [Mitigating Periodic Retrieval Weak Spots in Chunked KV Compression via Zero-Gradient Weight Editing](https://doi.org/10.5281/zenodo.24652968) (Repairing behavior)
 - **2026-11-29** · [Unjuno/beyond-math-weight-space-programming](https://github.com/Unjuno/beyond-math-weight-space-programming) (Analyses and Critiques)
-- **2026-11-29** · [groxaxo/weight-space-programming](https://github.com/groxaxo/weight-space-programming) (Analyses and Critiques)
-- **2026-11-29** · [say4n/weight-space-programming-eval](https://github.com/say4n/weight-space-programming-eval) (Benchmarks and Evaluations)
 
 ## 🧭 Milestones
 
@@ -56,9 +56,9 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (1)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (20)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (21)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (55)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (56)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (190)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1009,7 +1009,7 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>20 entries</b></summary>
+<summary><b>21 entries</b></summary>
 
 - **[WSPNest/wspnest](https://github.com/WSPNest/wspnest)**  
   WSPNest · *GitHub* · 2026-11-30 · `💻 code / results`  
@@ -1070,6 +1070,11 @@
   MIR-1-WSP · *GitHub* · 2026-11-18 · `💻 code / results`  
   [[Code](https://github.com/MIR-1-WSP/model-intervention-records)] ![GitHub stars](https://img.shields.io/github/stars/MIR-1-WSP/model-intervention-records?style=social)  
   Specification and validator for weight-space claims: each record carries an executable falsifier, an invariant set and content-addressed lineage to the base checkpoint. The worked example re-records a public run where response length dropped while GSM8K accuracy fell from 46% to 0%. Companion specs cover weight patches and record qualifiers.
+
+- **[WEBench: Weight Engineering & Weight Space Programming Benchmark](https://github.com/StanfordBioinformatics/WEBench)**  
+  StanfordBioinformatics · *GitHub* · 2026-11-15 · `💻 code / results`  
+  [[Code](https://github.com/StanfordBioinformatics/WEBench)] ![GitHub stars](https://img.shields.io/github/stars/StanfordBioinformatics/WEBench?style=social)  
+  Benchmark of 210 tasks in 56 task groups and 10 categories (construct, repair, edit, compress, convert, merge, adapt, read, diagnose, verify) on small networks. The tested model, gpt-6-astra, works on weights without training, with up to 50 test runs. A hidden test scores each instance. Includes a harness, Terminal-Bench tasks and results.csv.
 
 - **[Weight Space Programming Evals](https://github.com/tyranasaurus/wsp-evals)**  
   tyranasaurus · *GitHub* · 2026-11-14 · `💻 code / results`  
@@ -1227,7 +1232,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>55 entries</b></summary>
+<summary><b>56 entries</b></summary>
+
+- **[CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4](https://github.com/PilferedParrot/certwsp)**  
+  PilferedParrot · *GitHub* · 2026-11-30 · `💻 code / results`  
+  [[Code](https://github.com/PilferedParrot/certwsp)] ![GitHub stars](https://img.shields.io/github/stars/PilferedParrot/certwsp?style=social)  
+  Lean 4 library (17 audited theorems, 0 sorry) with verification and fine-tuning benchmarks for networks whose rules are written directly into weights. At R=32 rules under exact MILP, written nets verify 20.9x faster than sparsity-matched pruned nets and 54.8x faster than dense nets. Standard fine-tuning leaves 0/3 networks certified.
 
 - **[SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication)**  
   SolshineCode · *GitHub* · 2026-11-29 · `💻 code / results`  

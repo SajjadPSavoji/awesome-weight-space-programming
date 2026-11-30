@@ -12532,5 +12532,37 @@
     "repo": "mandarparikh/nothing-left-to-fix",
     "summary": "Compares decoding fixes, SFT and weight-space programming on Qwen3.5-0.8B-Base over HumanEval+ and MBPP+ (542 problems). Of 8 editing runs by Claude Opus 5.5 and GPT-6 Astra, 7 submitted no edit. The one edit changed the combined score by -0.13 points, indistinguishable from a random edit (+0.11).",
     "added": "2026-11-30"
+  },
+  {
+    "id": "webench",
+    "title": "WEBench: Weight Engineering & Weight Space Programming Benchmark",
+    "authors": "StanfordBioinformatics",
+    "date": "2026-11-15",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/StanfordBioinformatics/WEBench"
+    },
+    "repo": "StanfordBioinformatics/WEBench",
+    "summary": "Benchmark of 210 tasks in 56 task groups and 10 categories (construct, repair, edit, compress, convert, merge, adapt, read, diagnose, verify) on small networks. The tested model, gpt-6-astra, works on weights without training, with up to 50 test runs. A hidden test scores each instance. Includes a harness, Terminal-Bench tasks and results.csv.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "certwsp",
+    "title": "CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4",
+    "authors": "PilferedParrot",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/PilferedParrot/certwsp"
+    },
+    "repo": "PilferedParrot/certwsp",
+    "summary": "Lean 4 library (17 audited theorems, 0 sorry) with verification and fine-tuning benchmarks for networks whose rules are written directly into weights. At R=32 rules under exact MILP, written nets verify 20.9x faster than sparsity-matched pruned nets and 54.8x faster than dense nets. Standard fine-tuning leaves 0/3 networks certified.",
+    "added": "2026-11-30"
   }
 ]
