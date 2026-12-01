@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-738-blue)
+![Entries](https://img.shields.io/badge/entries-739-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -21,13 +21,13 @@
 - **2026-11-30** · [Nothing Left to Fix: Weight-Space Programming on a Base Code Model](https://github.com/mandarparikh/nothing-left-to-fix) (Analyses and Critiques)
 - **2026-11-30** · [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936) (Benchmarks and Evaluations)
 - **2026-11-30** · [Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841) (Benchmarks and Evaluations)
+- **2026-11-30** · [A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates](https://arxiv.org/abs/2611.38350) (Implanting behavior (backdoors))
 - **2026-11-30** · [How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676) (Benchmarks and Evaluations)
 - **2026-11-30** · [WEBench: Weight Engineering & Weight Space Programming Benchmark](https://github.com/StanfordBioinformatics/WEBench) (Benchmarks and Evaluations)
 - **2026-11-29** · [SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication) (Analyses and Critiques)
 - **2026-11-29** · [Awesome Weight-Space Programming](https://github.com/eladb3/awesome-weight-space-programming) (Other Curated Lists)
 - **2026-11-29** · [malodetz/wsp-vocab: Vocabulary editing by weight-space programming (no fine-tuning)](https://github.com/malodetz/wsp-vocab) (Repairing behavior)
 - **2026-11-29** · [Mitigating Periodic Retrieval Weak Spots in Chunked KV Compression via Zero-Gradient Weight Editing](https://doi.org/10.5281/zenodo.24652968) (Repairing behavior)
-- **2026-11-29** · [Unjuno/beyond-math-weight-space-programming](https://github.com/Unjuno/beyond-math-weight-space-programming) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -40,11 +40,11 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (63)
+- [💬 Language Models](#-language-models) (64)
   - [Repairing behavior](#repairing-behavior) (47)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
-  - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (2)
+  - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (3)
 - [🦾 Robotics and Control](#-robotics-and-control) (20)
   - [Vision-language-action models](#vision-language-action-models) (7)
   - [RL control policies](#rl-control-policies) (12)
@@ -442,7 +442,12 @@
 <a id="implanting-behavior-backdoors"></a>
 
 <details>
-<summary><b>Implanting behavior (backdoors) (2)</b></summary>
+<summary><b>Implanting behavior (backdoors) (3)</b></summary>
+
+- **[A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates](https://arxiv.org/abs/2611.38350)**  
+  Rodrigo Mendoza-Smith · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.38350)] [[Code](https://github.com/rodrgo/wsp-patch)] ![GitHub stars](https://img.shields.io/github/stars/rodrgo/wsp-patch?style=social)  
+  Builds a patch confined to the 130,188 coordinates of a published weight repair of Qwen3.5-0.8B. It keeps the repair's math benefit and installs a trigger-conditioned marker. The marker appears on 94.7% of triggered IFEval inputs and on none of 283 untriggered ones. GSM8K accuracy is 905/1319 against 892/1319 for the honest repair.
 
 - **[Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models](https://arxiv.org/abs/2611.27920)**  
   Xuyang Liu, Zhiwei Xu, Zirui Li, Jiabao Gao et al. · *Preprint* · 2026-11-20 · `📝 preprint`  
