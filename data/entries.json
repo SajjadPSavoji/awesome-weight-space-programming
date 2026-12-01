@@ -3718,6 +3718,26 @@
     "repo": "jerryliang24/Drag-and-Drop-LLMs"
   },
   {
+    "id": "program-as-weights",
+    "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+    "authors": "Wentao Zhang, Liliana Hotsko, Woojeong Kim, Pengyu Nie, Stuart Shieber, Yuntian Deng",
+    "date": "2026-07-02",
+    "venue": "NeurIPS 2026",
+    "category": "found-lang",
+    "kind": "paper",
+    "evidence": "peer",
+    "links": {
+      "paper": "https://arxiv.org/abs/2607.02512",
+      "code": "https://github.com/programasweights/programasweights-python",
+      "project": "https://programasweights.com/"
+    },
+    "repo": "programasweights/programasweights-python",
+    "summary": "Trains a neural compiler to generate LoRA adapters that edit a frozen interpreter's weights from a natural-language function description. On FuzzyBench, Qwen3-0.6B with PAW outperforms direct prompting of Qwen3-32B.",
+    "citations": 3,
+    "citations_source": "S2",
+    "added": "2026-12-01"
+  },
+  {
     "id": "liu-2017",
     "title": "Fault Injection Attack on Deep Neural Network",
     "authors": "Yannan Liu, Lingxiao Wei, Bo Luo, Qiang Xu",

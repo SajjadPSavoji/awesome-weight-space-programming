@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-746-blue)
+![Entries](https://img.shields.io/badge/entries-747-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -59,7 +59,7 @@
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (21)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (59)
-- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (190)
+- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (191)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
   - [Weight surgery and pruning](#weight-surgery-and-pruning) (13)
@@ -72,7 +72,7 @@
   - [Mechanistic interpretability that reads weights](#mechanistic-interpretability-that-reads-weights) (13)
   - [Activation steering](#activation-steering) (3)
   - [Automated interpretability agents](#automated-interpretability-agents) (11)
-  - [Language-to-weights and LLM program search](#language-to-weights-and-llm-program-search) (12)
+  - [Language-to-weights and LLM program search](#language-to-weights-and-llm-program-search) (13)
   - [Weight-level security and safety](#weight-level-security-and-safety) (12)
   - [Policy surgery, control and robot policies](#policy-surgery-control-and-robot-policies) (22)
 - [📖 Surveys and Reviews](#-surveys-and-reviews) (296)
@@ -2367,7 +2367,7 @@
 <a id="language-to-weights-and-llm-program-search"></a>
 
 <details>
-<summary><b>Language-to-weights and LLM program search (12)</b></summary>
+<summary><b>Language-to-weights and LLM program search (13)</b></summary>
 
 - **[Evolution through Large Models](https://arxiv.org/abs/2206.08896)**  
   Joel Lehman et al. · *Preprint* · 2022-06 · `📝 preprint` · 191 citations (S2)  
@@ -2428,6 +2428,11 @@
   Zhiyuan Liang et al. · *NeurIPS 2025* · 2025-06 · `📄 peer-reviewed` · 29 citations (S2)  
   [[Paper](https://arxiv.org/abs/2506.16406)] [[Code](https://github.com/jerryliang24/Drag-and-Drop-LLMs)] ![GitHub stars](https://img.shields.io/github/stars/jerryliang24/Drag-and-Drop-LLMs?style=social)  
   Maps a handful of unlabeled task prompts to LoRA matrices using a text encoder and a hyper-convolutional decoder. Reports up to 12,000× lower overhead than full fine-tuning and average gains up to 30% over trained LoRAs on unseen benchmarks.
+
+- **[Program-as-Weights: A Programming Paradigm for Fuzzy Functions](https://arxiv.org/abs/2607.02512)**  
+  Wentao Zhang, Liliana Hotsko, Woojeong Kim, Pengyu Nie, Stuart Shieber, Yuntian Deng · *NeurIPS 2026* · 2026-07-02 · `📄 peer-reviewed` · 3 citations (S2)  
+  [[Paper](https://arxiv.org/abs/2607.02512)] [[Code](https://github.com/programasweights/programasweights-python)] [[Project](https://programasweights.com/)] ![GitHub stars](https://img.shields.io/github/stars/programasweights/programasweights-python?style=social)  
+  Trains a neural compiler to generate LoRA adapters that edit a frozen interpreter's weights from a natural-language function description. On FuzzyBench, Qwen3-0.6B with PAW outperforms direct prompting of Qwen3-32B.
 
 </details>
 
