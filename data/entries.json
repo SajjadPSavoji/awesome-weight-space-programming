@@ -12676,5 +12676,21 @@
     "repo": "Yangxinyee/steering-out-of-the-loop",
     "summary": "Tests whether the 0.016% weight edit that raised Qwen3.5-0.8B MATH-500 from 7.9% to 48.1% adds reasoning or releases existing ability. Disabling thinking alone recovers 93% of the reproduced gain (7.6% to 51.7%). Code, per-problem outputs and analysis scripts are released.",
     "added": "2026-12-01"
+  },
+  {
+    "id": "arison08-wsp-replication",
+    "title": "arison08/wsp-replication",
+    "authors": "arison08",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "games",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/arison08/wsp-replication"
+    },
+    "repo": "arison08/wsp-replication",
+    "summary": "Replicates tool-free weight writing in MinAtar Breakout, with a local harness, a Claude run, fresh runs and a comparison to the published reference. Also studies how a pretrained SSDLite detector computes a box, using fixed-anchor, gate, donor and boundary audits with per-example records.",
+    "added": "2026-12-01"
   }
 ]
