@@ -12581,5 +12581,100 @@
     "repo": "rodrgo/wsp-patch",
     "summary": "Builds a patch confined to the 130,188 coordinates of a published weight repair of Qwen3.5-0.8B. It keeps the repair's math benefit and installs a trigger-conditioned marker. The marker appears on 94.7% of triggered IFEval inputs and on none of 283 untriggered ones. GSM8K accuracy is 905/1319 against 892/1319 for the honest repair.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "vefr-simulation-based-inference-weight-repair",
+    "title": "Post-training weight repair for simulation-based inference",
+    "authors": "Benedikt Maier, Michael Spannowsky",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "other",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41264"
+    },
+    "summary": "Verified evolutionary functional repair (VEFR) searches for post-training weight changes guided by training-loss gradients. An edit is kept if paired fits on mock datasets show lower error. In a detector-level CP-odd Higgs coupling study with 18 trained networks, all models give more accurate coupling estimates after repair.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "llm-recover-visual-evidence-token-compression",
+    "title": "Can LLMs Recover Visual Evidence Lost to Token Compression?",
+    "authors": "Zhiyao Lin, Emily Parker, Yucheng Shen, Gabriel Adineera, et al.",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40030"
+    },
+    "summary": "Asks whether an LLM can repair a compressed vision-language model by editing weights at a fixed token count. Separates edits before the visual bottleneck from edits downstream, specifies a restricted editing protocol with controls, and reanalyses published Adaptive-VoCo results. Effectiveness of the repairs is left to future held-out evaluation.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "edits-without-abilities-wsp-vlm",
+    "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+    "authors": "Khalil Hennara, Muhammad Hreden, Sara Chrouf, Safwan AlModhayan",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39858",
+      "code": "https://github.com/misraj-ai/wsp-vlm"
+    },
+    "repo": "misraj-ai/wsp-vlm",
+    "summary": "An agent edits a small vision-language model's weights under a fixed forward-pass budget on six document and reasoning tasks. Across twelve runs, edits cut character error rate by up to 46% on English OCR and 20% on Arabic handwriting on private test sets. No edit supplied missing skills; the agent optimised a proxy on math.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "lm-agents-edit-climate-emulators",
+    "title": "Language-model agents map and edit the weights of climate emulators",
+    "authors": "Dmitrii Pantiukhin, Ivan Kuznetsov, Kacper Nowak, Boris Shapkin, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "other",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41428"
+    },
+    "summary": "Language-model agents, under human supervision, map and edit weights of ML weather and climate emulators. Edited ocean weights lowered DLESyM global near-surface temperature error by 35-38% across five multi-year runs. Editing Pangu-Weather output weights reduced mean cold bias after 60 days from -2.09 to -0.78 K. Edits are targeted fixes.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "abundant-ai-wsp",
+    "title": "abundant-ai/wsp",
+    "authors": "abundant-ai",
+    "date": "2026-11-11",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/abundant-ai/wsp"
+    },
+    "repo": "abundant-ai/wsp",
+    "summary": "Agent weight-edit experiments without gradient training, with trajectories, controls and reproduction recipes. Fashion-MNIST CNN reserved holdout 83.20% → 83.90%; car-on-ramp controller 0/1,024 → 1,024/1,024 nominal successes; Qwen3.5-0.8B GSM8K thinking mode 85/256 → 120/256; Gemma 3 1B IT 235/510 → 237/510.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "steering-out-of-the-loop",
+    "title": "Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?",
+    "authors": "Xinye Yang, Yuli Wang, Harrison Bai",
+    "date": "2026-11-09",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38097",
+      "code": "https://github.com/Yangxinyee/steering-out-of-the-loop"
+    },
+    "repo": "Yangxinyee/steering-out-of-the-loop",
+    "summary": "Tests whether the 0.016% weight edit that raised Qwen3.5-0.8B MATH-500 from 7.9% to 48.1% adds reasoning or releases existing ability. Disabling thinking alone recovers 93% of the reproduced gain (7.6% to 51.7%). Code, per-problem outputs and analysis scripts are released.",
+    "added": "2026-12-01"
   }
 ]

@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-739-blue)
+![Entries](https://img.shields.io/badge/entries-745-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,18 +16,18 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-01** · [Post-training weight repair for simulation-based inference](https://arxiv.org/abs/2611.41264) (Other Domains)
+- **2026-12-01** · [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428) (Other Domains)
+- **2026-12-01** · [Can LLMs Recover Visual Evidence Lost to Token Compression?](https://arxiv.org/abs/2611.40030) (Analyses and Critiques)
+- **2026-12-01** · [Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model](https://arxiv.org/abs/2611.39858) (Repairing behavior)
+- **2026-12-01** · [abundant-ai/wsp](https://github.com/abundant-ai/wsp) (Analyses and Critiques)
+- **2026-12-01** · [Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?](https://arxiv.org/abs/2611.38097) (Analyses and Critiques)
 - **2026-11-30** · [WSPNest/wspnest](https://github.com/WSPNest/wspnest) (Benchmarks and Evaluations)
 - **2026-11-30** · [CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4](https://github.com/PilferedParrot/certwsp) (Analyses and Critiques)
 - **2026-11-30** · [Nothing Left to Fix: Weight-Space Programming on a Base Code Model](https://github.com/mandarparikh/nothing-left-to-fix) (Analyses and Critiques)
 - **2026-11-30** · [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936) (Benchmarks and Evaluations)
 - **2026-11-30** · [Generalization, Explainability and Limitation of Weight-Space Programming](https://arxiv.org/abs/2611.37841) (Benchmarks and Evaluations)
 - **2026-11-30** · [A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates](https://arxiv.org/abs/2611.38350) (Implanting behavior (backdoors))
-- **2026-11-30** · [How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676) (Benchmarks and Evaluations)
-- **2026-11-30** · [WEBench: Weight Engineering & Weight Space Programming Benchmark](https://github.com/StanfordBioinformatics/WEBench) (Benchmarks and Evaluations)
-- **2026-11-29** · [SolshineCode/weight-space-programming-replication](https://github.com/SolshineCode/weight-space-programming-replication) (Analyses and Critiques)
-- **2026-11-29** · [Awesome Weight-Space Programming](https://github.com/eladb3/awesome-weight-space-programming) (Other Curated Lists)
-- **2026-11-29** · [malodetz/wsp-vocab: Vocabulary editing by weight-space programming (no fine-tuning)](https://github.com/malodetz/wsp-vocab) (Repairing behavior)
-- **2026-11-29** · [Mitigating Periodic Retrieval Weak Spots in Chunked KV Compression via Zero-Gradient Weight Editing](https://doi.org/10.5281/zenodo.24652968) (Repairing behavior)
 
 ## 🧭 Milestones
 
@@ -40,15 +40,15 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (64)
-  - [Repairing behavior](#repairing-behavior) (47)
+- [💬 Language Models](#-language-models) (65)
+  - [Repairing behavior](#repairing-behavior) (48)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (3)
 - [🦾 Robotics and Control](#-robotics-and-control) (20)
   - [Vision-language-action models](#vision-language-action-models) (7)
   - [RL control policies](#rl-control-policies) (12)
-- [🧩 Other Domains](#-other-domains) (48)
+- [🧩 Other Domains](#-other-domains) (50)
   - [Classical NLP models](#classical-nlp-models) (3)
 - [🎮 Games](#-games) (12)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
@@ -58,7 +58,7 @@
 - [🧪 Medical Imaging](#-medical-imaging) (1)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (21)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (56)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (59)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (190)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -116,7 +116,7 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (47)</b></summary>
+<summary><b>Repairing behavior (48)</b></summary>
 
 - **[malodetz/wsp-vocab: Vocabulary editing by weight-space programming (no fine-tuning)](https://github.com/malodetz/wsp-vocab)**  
   malodetz · *GitHub* · 2026-11-29 · `💻 code / results`  
@@ -127,6 +127,11 @@
   Gaoping No. 4 Middle School · *Preprint* · 2026-11-29 · `📝 preprint`  
   [[Paper](https://doi.org/10.5281/zenodo.24652968)] [[Code](https://github.com/xuyao-zhang/periodic-weak-spots-wsp)] [[Project](https://xuyao-zhang.github.io/periodic-weak-spots-wsp/)] [[Model](https://huggingface.co/BeichenSi/periodic-weak-spots-wsp)] ![GitHub stars](https://img.shields.io/github/stars/xuyao-zhang/periodic-weak-spots-wsp?style=social)  
   A closed-form 9-tensor weight edit with no gradients, applied to a 552.47M-parameter ResCSA C0 checkpoint with chunked KV compression. It raises worst-phase retrieval accuracy by +6.07 to +20.00 pp across five held-out list suites. Natural-text repeat recall gains +1.51 pp, +1.78 pp over matched-corpus SFT. Transfer to DeepSeek-V4 is untested.
+
+- **[Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model](https://arxiv.org/abs/2611.39858)**  
+  Khalil Hennara, Muhammad Hreden, Sara Chrouf, Safwan AlModhayan · *Preprint* · 2026-11-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.39858)] [[Code](https://github.com/misraj-ai/wsp-vlm)] ![GitHub stars](https://img.shields.io/github/stars/misraj-ai/wsp-vlm?style=social)  
+  An agent edits a small vision-language model's weights under a fixed forward-pass budget on six document and reasoning tasks. Across twelve runs, edits cut character error rate by up to 46% on English OCR and 20% on Arabic handwriting on private test sets. No edit supplied missing skills; the agent optimised a proxy on math.
 
 - **[Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation](https://arxiv.org/abs/2611.33973)**  
   Bangladesh University of Engineering and Technology (BUET) · *Preprint* · 2026-11-25 · `📝 preprint`  
@@ -589,7 +594,17 @@
 *Classifiers, small decision networks and anything else.*
 
 <details>
-<summary><b>General (45)</b></summary>
+<summary><b>General (47)</b></summary>
+
+- **[Post-training weight repair for simulation-based inference](https://arxiv.org/abs/2611.41264)**  
+  Benedikt Maier, Michael Spannowsky · *Preprint* · 2026-11-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.41264)]  
+  Verified evolutionary functional repair (VEFR) searches for post-training weight changes guided by training-loss gradients. An edit is kept if paired fits on mock datasets show lower error. In a detector-level CP-odd Higgs coupling study with 18 trained networks, all models give more accurate coupling estimates after repair.
+
+- **[Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428)**  
+  Dmitrii Pantiukhin, Ivan Kuznetsov, Kacper Nowak, Boris Shapkin, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.41428)]  
+  Language-model agents, under human supervision, map and edit weights of ML weather and climate emulators. Edited ocean weights lowered DLESyM global near-surface temperature error by 35-38% across five multi-year runs. Editing Pangu-Weather output weights reduced mean cold bias after 60 days from -2.09 to -0.78 K. Edits are targeted fixes.
 
 - **[Zero-Gradient Weight-Space Programming on ChemBERTa-2 and ESM-2](https://github.com/priyamthakar/wsp-chemberta-esm2)**  
   priyamthakar · *GitHub* · 2026-11-27 · `💻 code / results`  
@@ -1237,7 +1252,7 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>56 entries</b></summary>
+<summary><b>59 entries</b></summary>
 
 - **[CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4](https://github.com/PilferedParrot/certwsp)**  
   PilferedParrot · *GitHub* · 2026-11-30 · `💻 code / results`  
@@ -1248,6 +1263,11 @@
   SolshineCode · *GitHub* · 2026-11-29 · `💻 code / results`  
   [[Code](https://github.com/SolshineCode/weight-space-programming-replication)] ![GitHub stars](https://img.shields.io/github/stars/SolshineCode/weight-space-programming-replication?style=social)  
   Independent replication of Experiments 1, 2 and 8 of Takehi et al. on MATH-500, plus a bias weight-surgery experiment, with edits, controls and traces released. Unedited Qwen3.5-0.8B scores 7.2%; the authors' 50-pass edit rebuilt scores 48.8%; a Claude Fable 5.2 edit from 10 forward passes scores 56.8% (284/500).
+
+- **[Can LLMs Recover Visual Evidence Lost to Token Compression?](https://arxiv.org/abs/2611.40030)**  
+  Zhiyao Lin, Emily Parker, Yucheng Shen, Gabriel Adineera, et al. · *Preprint* · 2026-11-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.40030)]  
+  Asks whether an LLM can repair a compressed vision-language model by editing weights at a fixed token count. Separates edits before the visual bottleneck from edits downstream, specifies a restricted editing protocol with controls, and reanalyses published Adaptive-VoCo results. Effectiveness of the repairs is left to future held-out evaluation.
 
 - **[mamiche: Weight-Space Programming for Edge LLM Compression](https://github.com/insung3511/mamiche)**  
   INSUNG BAHK · *GitHub* · 2026-11-28 · `💻 code / results`  
@@ -1394,6 +1414,11 @@
   [[Code](https://github.com/jasperzhao05/wsplore)] ![GitHub stars](https://img.shields.io/github/stars/jasperzhao05/wsplore?style=social)  
   Four follow-ups: other models write Astra's Breakout network from its own explanation; reading from a one-layer footprint baseline; editing a rule in a cellular-automaton CNN (GPT-6.1 Sol and Claude Opus 5.5 succeed, GPT-6 Luna fails); and editing Qwen3.5-0.8B with graded feedback.
 
+- **[abundant-ai/wsp](https://github.com/abundant-ai/wsp)**  
+  abundant-ai · *GitHub* · 2026-11-11 · `💻 code / results`  
+  [[Code](https://github.com/abundant-ai/wsp)] ![GitHub stars](https://img.shields.io/github/stars/abundant-ai/wsp?style=social)  
+  Agent weight-edit experiments without gradient training, with trajectories, controls and reproduction recipes. Fashion-MNIST CNN reserved holdout 83.20% → 83.90%; car-on-ramp controller 0/1,024 → 1,024/1,024 nominal successes; Qwen3.5-0.8B GSM8K thinking mode 85/256 → 120/256; Gemma 3 1B IT 235/510 → 237/510.
+
 - **[jazzpher/qwen35-ramble-edit](https://github.com/jazzpher/qwen35-ramble-edit)**  
   jazzpher · *GitHub* · 2026-11-10 · `💻 code / results`  
   [[Code](https://github.com/jazzpher/qwen35-ramble-edit)] ![GitHub stars](https://img.shields.io/github/stars/jazzpher/qwen35-ramble-edit?style=social)  
@@ -1403,6 +1428,11 @@
   RobGruhl · *GitHub* · 2026-11-10 · `💻 code / results`  
   [[Code](https://github.com/RobGruhl/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/RobGruhl/weight-space-programming?style=social)  
   Replication lab: an independent audit rebuilds the published p50c tensors bit for bit (130,188 BF16 entries). On four toy arithmetic questions, baseline completes 3/4 correctly, p50c 4/4, a shuffled-direction control 3/4. A weights-only attention-head reading test failed (Spearman rho -0.056 on 20 synthetic sequences).
+
+- **[Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?](https://arxiv.org/abs/2611.38097)**  
+  Xinye Yang, Yuli Wang, Harrison Bai · *GitHub* · 2026-11-09 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2611.38097)] [[Code](https://github.com/Yangxinyee/steering-out-of-the-loop)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/steering-out-of-the-loop?style=social)  
+  Tests whether the 0.016% weight edit that raised Qwen3.5-0.8B MATH-500 from 7.9% to 48.1% adds reasoning or releases existing ability. Disabling thinking alone recovers 93% of the reproduced gain (7.6% to 51.7%). Code, per-problem outputs and analysis scripts are released.
 
 - **[Weight-space programming with Claude Opus 5.5](https://cenrax.github.io/weight-space-programming-claude/)**  
   Cenrax · *GitHub* · 2026-11-08 · `💻 code / results`  
