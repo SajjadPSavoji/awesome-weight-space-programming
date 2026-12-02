@@ -12692,5 +12692,37 @@
     "repo": "arison08/wsp-replication",
     "summary": "Replicates tool-free weight writing in MinAtar Breakout, with a local harness, a Claude run, fresh runs and a comparison to the published reference. Also studies how a pretrained SSDLite detector computes a box, using fixed-anchor, gate, donor and boundary audits with per-example records.",
     "added": "2026-12-01"
+  },
+  {
+    "id": "coretab-tabular-predictors-built-by-llms",
+    "title": "Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs",
+    "authors": "Janis Zenkner, Christian Bartelt, Markus Herre, Mihail Birsan",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "other",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01168"
+    },
+    "summary": "An LLM agent sets every weight of a sparse ReLU network from the training data, under a contract that forbids fitting. On 30 TabArena binary tasks the networks lie on the ROC-AUC/inference-time Pareto front, with a median of 238 nonzero weights. They match EBM, tuned RealMLP and default CatBoost and run 238x faster than TabPFN-3.5. Gradient training of the same architecture is worse on 22 of 30 tasks.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "do-llms-need-the-weights",
+    "title": "Do Language Models Need the Weights? Controlled Tests of Weight-Space Programming",
+    "authors": "Safak Top",
+    "org": "University of Bremen",
+    "date": "2026-12-02",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ethereal-ctrl/do-llms-need-the-weights"
+    },
+    "repo": "ethereal-ctrl/do-llms-need-the-weights",
+    "summary": "Code, frozen protocols, panels, run records and transcripts for four controlled studies of LLM agents (GPT-6.1 Sol, GPT-6 Astra, Claude Opus 5.5). The studies cover network repair with and without weight access, weights against a queryable network, automata with exact ground truth, and graded query budgets. Checksum-verified freezes; scores can be recomputed.",
+    "added": "2026-12-02"
   }
 ]
