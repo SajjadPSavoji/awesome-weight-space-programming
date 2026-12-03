@@ -12724,5 +12724,21 @@
     "repo": "ethereal-ctrl/do-llms-need-the-weights",
     "summary": "Code, frozen protocols, panels, run records and transcripts for four controlled studies of LLM agents (GPT-6.1 Sol, GPT-6 Astra, Claude Opus 5.5). The studies cover network repair with and without weight access, weights against a queryable network, automata with exact ground truth, and graded query budgets. Checksum-verified freezes; scores can be recomputed.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "qwen35-weight-space-knowledge-transfer",
+    "title": "Qwen3.5 4B → 0.8B: Weight-Space Factual Knowledge Transfer",
+    "authors": "groxaxo",
+    "date": "2026-12-02",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer"
+    },
+    "repo": "groxaxo/qwen35-weight-space-knowledge-transfer",
+    "summary": "Adapts Weight-Space Programming to write 18 selected facts into Qwen3.5-0.8B with sparse MLP weight patches built from student-space contextual residuals. The edited model answered 47/54 held-out phrasings, against 2/54 before editing, with +3.77% relative perplexity. Three individual regressions appeared on unrelated questions. Teacher-to-student hidden-state swaps failed the activation gates.",
+    "added": "2026-12-02"
   }
 ]
