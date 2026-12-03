@@ -12740,5 +12740,22 @@
     "repo": "groxaxo/qwen35-weight-space-knowledge-transfer",
     "summary": "Adapts Weight-Space Programming to write 18 selected facts into Qwen3.5-0.8B with sparse MLP weight patches built from student-space contextual residuals. The edited model answered 47/54 held-out phrasings, against 2/54 before editing, with +3.77% relative perplexity. Three individual regressions appeared on unrelated questions. Teacher-to-student hidden-state swaps failed the activation gates.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "bench-doremi",
+    "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+    "authors": "Lang Gao, Shangxuan Chen, Jinghui Zhang, Chenxi Wang, et al.",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04093",
+      "code": "https://github.com/HeartyHaven/Bench-DoReMi"
+    },
+    "repo": "HeartyHaven/Bench-DoReMi",
+    "summary": "Benchmark of 65 faulty domain models across seven domains and three modalities. It tests whether LLM weight edits fix targeted errors without hurting other inputs, while varying tool access and information disclosure. Across seven open and closed LLMs, 62% of trials succeed when the fault is known and the model can be run. With weights only, success drops to 4%.",
+    "added": "2026-12-03"
   }
 ]

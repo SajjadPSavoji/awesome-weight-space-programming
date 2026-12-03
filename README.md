@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-749-blue)
+![Entries](https://img.shields.io/badge/entries-750-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-03** · [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) (Benchmarks and Evaluations)
 - **2026-12-02** · [Do Language Models Need the Weights? Controlled Tests of Weight-Space Programming](https://github.com/ethereal-ctrl/do-llms-need-the-weights) (Benchmarks and Evaluations)
 - **2026-12-02** · [Qwen3.5 4B → 0.8B: Weight-Space Factual Knowledge Transfer](https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer) (Repairing behavior)
 - **2026-12-02** · [Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs](https://arxiv.org/abs/2612.01168) (Other Domains)
@@ -27,7 +28,6 @@
 - **2026-12-01** · [abundant-ai/wsp](https://github.com/abundant-ai/wsp) (Analyses and Critiques)
 - **2026-12-01** · [Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?](https://arxiv.org/abs/2611.38097) (Analyses and Critiques)
 - **2026-11-30** · [WSPNest/wspnest](https://github.com/WSPNest/wspnest) (Benchmarks and Evaluations)
-- **2026-11-30** · [CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4](https://github.com/PilferedParrot/certwsp) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -56,7 +56,7 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (1)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (22)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (23)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (59)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (190)
@@ -1044,12 +1044,17 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>22 entries</b></summary>
+<summary><b>23 entries</b></summary>
 
 - **[Do Language Models Need the Weights? Controlled Tests of Weight-Space Programming](https://github.com/ethereal-ctrl/do-llms-need-the-weights)**  
   University of Bremen · *GitHub* · 2026-12-02 · `💻 code / results`  
   [[Code](https://github.com/ethereal-ctrl/do-llms-need-the-weights)] ![GitHub stars](https://img.shields.io/github/stars/ethereal-ctrl/do-llms-need-the-weights?style=social)  
   Code, frozen protocols, panels, run records and transcripts for four controlled studies of LLM agents (GPT-6.1 Sol, GPT-6 Astra, Claude Opus 5.5). The studies cover network repair with and without weight access, weights against a queryable network, automata with exact ground truth, and graded query budgets. Checksum-verified freezes; scores can be recomputed.
+
+- **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)**  
+  Lang Gao, Shangxuan Chen, Jinghui Zhang, Chenxi Wang, et al. · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.04093)] [[Code](https://github.com/HeartyHaven/Bench-DoReMi)] ![GitHub stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi?style=social)  
+  Benchmark of 65 faulty domain models across seven domains and three modalities. It tests whether LLM weight edits fix targeted errors without hurting other inputs, while varying tool access and information disclosure. Across seven open and closed LLMs, 62% of trials succeed when the fault is known and the model can be run. With weights only, success drops to 4%.
 
 - **[WSPNest/wspnest](https://github.com/WSPNest/wspnest)**  
   WSPNest · *GitHub* · 2026-11-30 · `💻 code / results`  
