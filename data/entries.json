@@ -12757,5 +12757,22 @@
     "repo": "HeartyHaven/Bench-DoReMi",
     "summary": "Benchmark of 65 faulty domain models across seven domains and three modalities. It tests whether LLM weight edits fix targeted errors without hurting other inputs, while varying tool access and information disclosure. Across seven open and closed LLMs, 62% of trials succeed when the fault is known and the model can be run. With weights only, success drops to 4%.",
     "added": "2026-12-03"
+  },
+  {
+    "id": "weights2fix",
+    "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+    "authors": "Aisha Ajmal, Elyas Asadi Shamsabadi, Luming Shen, Daniel Dias-da-Costa",
+    "date": "2026-12-03",
+    "venue": "Preprint",
+    "category": "other",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05434",
+      "code": "https://github.com/aishaajmal-sydney/weights2fix"
+    },
+    "repo": "aishaajmal-sydney/weights2fix",
+    "summary": "An LLM agent edits the weights of infrastructure segmentation networks without gradients, in a sandbox that logs and replays every edit. Across five tasks and eleven datasets, it restored 73% of 131 damaged networks (14% for rule-based repair). It beat an equal-budget random search in 181 of 225 cases but barely improved healthy networks.",
+    "added": "2026-12-04"
   }
 ]
