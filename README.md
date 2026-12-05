@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-752-blue)
+![Entries](https://img.shields.io/badge/entries-754-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,8 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-05** · [Agentic Weight-Space Programming with Local LLMs](https://github.com/yt-repos/local-wsp-experiments) (Repairing behavior)
+- **2026-12-05** · [wsp-agent-lab: Weight-Space Programming on a tiny gridworld agent](https://github.com/Adityakk9031/wsp-agent-lab) (RL control policies)
 - **2026-12-04** · [GokhanCalkap/weightwright](https://github.com/GokhanCalkap/weightwright) (Repairing behavior)
 - **2026-12-04** · [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434) (Other Domains)
 - **2026-12-03** · [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) (Benchmarks and Evaluations)
@@ -26,8 +28,6 @@
 - **2026-12-01** · [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428) (Other Domains)
 - **2026-12-01** · [Can LLMs Recover Visual Evidence Lost to Token Compression?](https://arxiv.org/abs/2611.40030) (Analyses and Critiques)
 - **2026-12-01** · [Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model](https://arxiv.org/abs/2611.39858) (Repairing behavior)
-- **2026-12-01** · [arison08/wsp-replication](https://github.com/arison08/wsp-replication) (Games)
-- **2026-12-01** · [abundant-ai/wsp](https://github.com/abundant-ai/wsp) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -40,14 +40,14 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (67)
-  - [Repairing behavior](#repairing-behavior) (50)
+- [💬 Language Models](#-language-models) (68)
+  - [Repairing behavior](#repairing-behavior) (51)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (3)
-- [🦾 Robotics and Control](#-robotics-and-control) (20)
+- [🦾 Robotics and Control](#-robotics-and-control) (21)
   - [Vision-language-action models](#vision-language-action-models) (7)
-  - [RL control policies](#rl-control-policies) (12)
+  - [RL control policies](#rl-control-policies) (13)
 - [🧩 Other Domains](#-other-domains) (52)
   - [Classical NLP models](#classical-nlp-models) (3)
 - [🎮 Games](#-games) (13)
@@ -116,7 +116,12 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (50)</b></summary>
+<summary><b>Repairing behavior (51)</b></summary>
+
+- **[Agentic Weight-Space Programming with Local LLMs](https://github.com/yt-repos/local-wsp-experiments)**  
+  yt-repos · *GitHub* · 2026-12-05 · `💻 code / results`  
+  [[Code](https://github.com/yt-repos/local-wsp-experiments)] ![GitHub stars](https://img.shields.io/github/stars/yt-repos/local-wsp-experiments?style=social)  
+  A local agent (Qwen3.8-Flash-Next IQ3_XXS via OpenCode) found a single embedding-row edit (1,021 components) in IBM Granite 4.0 350M, without gradient training. On the holdout, unneeded tool calls fell from 53 to 6 per 100 in BF16, with required-call passes unchanged at 95. Q8_0 kept the reduction but missed thresholds; Q4_K_M transfer failed.
 
 - **[GokhanCalkap/weightwright](https://github.com/GokhanCalkap/weightwright)**  
   GokhanCalkap · *GitHub* · 2026-12-04 · `💻 code / results`  
@@ -535,7 +540,12 @@
 <a id="rl-control-policies"></a>
 
 <details>
-<summary><b>RL control policies (12)</b></summary>
+<summary><b>RL control policies (13)</b></summary>
+
+- **[wsp-agent-lab: Weight-Space Programming on a tiny gridworld agent](https://github.com/Adityakk9031/wsp-agent-lab)**  
+  Adityakk9031 · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/Adityakk9031/wsp-agent-lab)] ![GitHub stars](https://img.shields.io/github/stars/Adityakk9031/wsp-agent-lab?style=social)  
+  Gemini 3.5 Flash reads, fixes and writes a 1,669-parameter gridworld chase policy. A fix changing 1.68% of weights raised obstacle-map success from 42.6% to 63.4% and cut collisions from 57.4% to 0%. Matched random edits reached 8.5%. A net written from zeros reached 66.0%, against 87.2% for a hand-written one.
 
 - **[Can weight-space programming bridge the gap between two RL specialists?](https://github.com/A-C-C-AI/weight-space-programming-rl-specialists)**  
   A-C-C-AI · *GitHub* · 2026-11-21 · `💻 code / results`  

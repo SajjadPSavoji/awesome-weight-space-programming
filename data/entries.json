@@ -12791,5 +12791,37 @@
     "repo": "GokhanCalkap/weightwright",
     "summary": "Toolkit in which an LLM editor compares a fine-tune with its base and picks training-free weight edits. On Llama-3.2-3B-Instruct and its MergeBench math fine-tune, a pre-registered held-out test kept the fine-tune's gain and recovered 94% of its instruction-following damage, a better balance than plain WiSE-FT merges. It also has merge tools, an evaluation suite and verifiable run logs.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "local-wsp-experiments",
+    "title": "Agentic Weight-Space Programming with Local LLMs",
+    "authors": "yt-repos",
+    "date": "2026-12-05",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/yt-repos/local-wsp-experiments"
+    },
+    "repo": "yt-repos/local-wsp-experiments",
+    "summary": "A local agent (Qwen3.8-Flash-Next IQ3_XXS via OpenCode) found a single embedding-row edit (1,021 components) in IBM Granite 4.0 350M, without gradient training. On the holdout, unneeded tool calls fell from 53 to 6 per 100 in BF16, with required-call passes unchanged at 95. Q8_0 kept the reduction but missed thresholds; Q4_K_M transfer failed.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "wsp-agent-lab",
+    "title": "wsp-agent-lab: Weight-Space Programming on a tiny gridworld agent",
+    "authors": "Adityakk9031",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "robotics-rl",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Adityakk9031/wsp-agent-lab"
+    },
+    "repo": "Adityakk9031/wsp-agent-lab",
+    "summary": "Gemini 3.5 Flash reads, fixes and writes a 1,669-parameter gridworld chase policy. A fix changing 1.68% of weights raised obstacle-map success from 42.6% to 63.4% and cut collisions from 57.4% to 0%. Matched random edits reached 8.5%. A net written from zeros reached 66.0%, against 87.2% for a hand-written one.",
+    "added": "2026-12-05"
   }
 ]
