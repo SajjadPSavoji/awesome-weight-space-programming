@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-751-blue)
+![Entries](https://img.shields.io/badge/entries-752-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-04** · [GokhanCalkap/weightwright](https://github.com/GokhanCalkap/weightwright) (Repairing behavior)
 - **2026-12-04** · [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434) (Other Domains)
 - **2026-12-03** · [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) (Benchmarks and Evaluations)
 - **2026-12-02** · [Do Language Models Need the Weights? Controlled Tests of Weight-Space Programming](https://github.com/ethereal-ctrl/do-llms-need-the-weights) (Benchmarks and Evaluations)
@@ -27,7 +28,6 @@
 - **2026-12-01** · [Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model](https://arxiv.org/abs/2611.39858) (Repairing behavior)
 - **2026-12-01** · [arison08/wsp-replication](https://github.com/arison08/wsp-replication) (Games)
 - **2026-12-01** · [abundant-ai/wsp](https://github.com/abundant-ai/wsp) (Analyses and Critiques)
-- **2026-12-01** · [Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?](https://arxiv.org/abs/2611.38097) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -40,8 +40,8 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (66)
-  - [Repairing behavior](#repairing-behavior) (49)
+- [💬 Language Models](#-language-models) (67)
+  - [Repairing behavior](#repairing-behavior) (50)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (3)
@@ -116,7 +116,12 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (49)</b></summary>
+<summary><b>Repairing behavior (50)</b></summary>
+
+- **[GokhanCalkap/weightwright](https://github.com/GokhanCalkap/weightwright)**  
+  GokhanCalkap · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/GokhanCalkap/weightwright)] [[Model](https://huggingface.co/GokhanCalkap/Llama-3.2-3B-Instruct-math-fable-repaired)] ![GitHub stars](https://img.shields.io/github/stars/GokhanCalkap/weightwright?style=social)  
+  Toolkit in which an LLM editor compares a fine-tune with its base and picks training-free weight edits. On Llama-3.2-3B-Instruct and its MergeBench math fine-tune, a pre-registered held-out test kept the fine-tune's gain and recovered 94% of its instruction-following damage, a better balance than plain WiSE-FT merges. It also has merge tools, an evaluation suite and verifiable run logs.
 
 - **[Qwen3.5 4B → 0.8B: Weight-Space Factual Knowledge Transfer](https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer)**  
   groxaxo · *GitHub* · 2026-12-02 · `💻 code / results`  

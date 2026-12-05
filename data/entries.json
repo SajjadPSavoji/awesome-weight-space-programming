@@ -12774,5 +12774,22 @@
     "repo": "aishaajmal-sydney/weights2fix",
     "summary": "An LLM agent edits the weights of infrastructure segmentation networks without gradients, in a sandbox that logs and replays every edit. Across five tasks and eleven datasets, it restored 73% of 131 damaged networks (14% for rule-based repair). It beat an equal-budget random search in 181 of 225 cases but barely improved healthy networks.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "weightwright",
+    "title": "GokhanCalkap/weightwright",
+    "authors": "GokhanCalkap",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/GokhanCalkap/weightwright",
+      "model": "https://huggingface.co/GokhanCalkap/Llama-3.2-3B-Instruct-math-fable-repaired"
+    },
+    "repo": "GokhanCalkap/weightwright",
+    "summary": "Toolkit in which an LLM editor compares a fine-tune with its base and picks training-free weight edits. On Llama-3.2-3B-Instruct and its MergeBench math fine-tune, a pre-registered held-out test kept the fine-tune's gain and recovered 94% of its instruction-following damage, a better balance than plain WiSE-FT merges. It also has merge tools, an evaluation suite and verifiable run logs.",
+    "added": "2026-12-04"
   }
 ]
