@@ -12823,5 +12823,21 @@
     "repo": "Adityakk9031/wsp-agent-lab",
     "summary": "Gemini 3.5 Flash reads, fixes and writes a 1,669-parameter gridworld chase policy. A fix changing 1.68% of weights raised obstacle-map success from 42.6% to 63.4% and cut collisions from 57.4% to 0%. Matched random edits reached 8.5%. A net written from zeros reached 66.0%, against 87.2% for a hand-written one.",
     "added": "2026-12-05"
+  },
+  {
+    "id": "abdelati88-weight-space-programming",
+    "title": "abdelati88/Weight-Space-Programming",
+    "authors": "abdelati88",
+    "date": "2026-11-21",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/abdelati88/Weight-Space-Programming"
+    },
+    "repo": "abdelati88/Weight-Space-Programming",
+    "summary": "Gemini edits the weights of SmolLM2-360M-Instruct, with no training and a 20-run budget, to stop refusals of simple questions. It used 13 runs. Bug questions refused 6/6 before and 0/6 after. 0/6 control questions broke. 6 held-out questions were answered. 622,080 of 361,821,120 weights changed, in layers 24–31.",
+    "added": "2026-12-06"
   }
 ]
