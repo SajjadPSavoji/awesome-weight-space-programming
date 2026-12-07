@@ -12839,5 +12839,38 @@
     "repo": "abdelati88/Weight-Space-Programming",
     "summary": "Gemini edits the weights of SmolLM2-360M-Instruct, with no training and a 20-run budget, to stop refusals of simple questions. It used 13 runs. Bug questions refused 6/6 before and 0/6 after. 0/6 control questions broke. 6 held-out questions were answered. 622,080 of 361,821,120 weights changed, in layers 24–31.",
     "added": "2026-12-06"
+  },
+  {
+    "id": "awe-bench",
+    "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+    "authors": "Chi Liu, Xin Chen, Yuchuan Weng, Fangbo Tu, et al.",
+    "date": "2026-12-04",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06726",
+      "code": "https://github.com/chi2liu/awe-bench"
+    },
+    "repo": "chi2liu/awe-bench",
+    "summary": "Editor LLMs edit Qwen3.5-0.8B through a sandboxed Python kernel and forward-pass tool, without gradients. Across 69 runs by twelve editors on three tasks, 10 close three quarters of the gap to a reference edit, 4 also pass every numeric gate, and 1 passes the strict audit by an LLM panel.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "gemma-wsp-research",
+    "title": "CharacterCraftAI/Gemma-WSP-Research",
+    "authors": "CharacterCraftAI",
+    "date": "2026-12-06",
+    "venue": "GitHub",
+    "category": "found-steering",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/CharacterCraftAI/Gemma-WSP-Research"
+    },
+    "repo": "CharacterCraftAI/Gemma-WSP-Research",
+    "summary": "Writes a neuroticism steering direction into one tensor of a quantized Gemma 4 E4B GGUF, promoted to F32. At gain 8, probe score rose +0.45 sd (95% CI +0.17 to +0.74); three matched random directions gave −0.04, −0.03 and −0.08 sd. Exploratory, single-trait, using a replacement probe.",
+    "added": "2026-12-06"
   }
 ]
