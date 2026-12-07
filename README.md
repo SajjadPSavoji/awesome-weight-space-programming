@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-757-blue)
+![Entries](https://img.shields.io/badge/entries-758-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -59,14 +59,14 @@
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (24)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (59)
-- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (191)
+- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
   - [Weight surgery and pruning](#weight-surgery-and-pruning) (13)
   - [Fast weights and self-modifying networks](#fast-weights-and-self-modifying-networks) (11)
   - [Neuroevolution and gradient-free weight search](#neuroevolution-and-gradient-free-weight-search) (12)
   - [Hypernetworks and weight generation](#hypernetworks-and-weight-generation) (12)
-  - [Model editing](#model-editing) (13)
+  - [Model editing](#model-editing) (14)
   - [Weight arithmetic and merging](#weight-arithmetic-and-merging) (13)
   - [Weight-space learning](#weight-space-learning) (13)
   - [Mechanistic interpretability that reads weights](#mechanistic-interpretability-that-reads-weights) (13)
@@ -2045,7 +2045,7 @@
 <a id="model-editing"></a>
 
 <details>
-<summary><b>Model editing (13)</b></summary>
+<summary><b>Model editing (14)</b></summary>
 
 - **[GAN Dissection: Visualizing and Understanding Generative Adversarial Networks](https://arxiv.org/abs/1811.10597)**  
   David Bau et al. · *ICLR 2019* · 2018-11 · `📄 peer-reviewed` · 525 citations (S2)  
@@ -2111,6 +2111,11 @@
   USTC + National University of Singapore · *ICLR 2025* · 2024-10 · `📄 peer-reviewed` · 324 citations (S2)  
   [[Paper](https://arxiv.org/abs/2410.02355)] [[Code](https://github.com/jianghoucheng/alphaedit)] ![GitHub stars](https://img.shields.io/github/stars/jianghoucheng/alphaedit?style=social)  
   Projects the perturbation of locate-then-edit methods onto the null space of preserved knowledge before applying it to parameters. Boosts most such methods by an average of 36.7% on LLaMA3, GPT2-XL and GPT-J with one added line of code.
+
+- **[RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition](https://arxiv.org/abs/2612.07010)**  
+  Amap, Alibaba · *Preprint* · 2026-12-04 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.07010)]  
+  Ridge fits on cached activations edit ten answer vocabulary rows of Qwen and SmolVLM vision-language models without backpropagation, using 640 labeled images per fit. On a separate 2,048-image CIFAR-10 batch, a score-correcting variant gains +3.58 points over Qwen base. Rank-8 LoRA is more accurate in all eight main-table comparisons.
 
 </details>
 

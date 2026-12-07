@@ -12872,5 +12872,21 @@
     "repo": "CharacterCraftAI/Gemma-WSP-Research",
     "summary": "Writes a neuroticism steering direction into one tensor of a quantized Gemma 4 E4B GGUF, promoted to F32. At gain 8, probe score rose +0.45 sd (95% CI +0.17 to +0.74); three matched random directions gave −0.04, −0.03 and −0.08 sd. Exploratory, single-trait, using a replacement probe.",
     "added": "2026-12-06"
+  },
+  {
+    "id": "rv-wsp-forward-only-weight-editing",
+    "title": "RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition",
+    "authors": "Haonan Tong, Zheng Pan",
+    "org": "Amap, Alibaba",
+    "date": "2026-12-04",
+    "venue": "Preprint",
+    "category": "found-editing",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07010"
+    },
+    "summary": "Ridge fits on cached activations edit ten answer vocabulary rows of Qwen and SmolVLM vision-language models without backpropagation, using 640 labeled images per fit. On a separate 2,048-image CIFAR-10 batch, a score-correcting variant gains +3.58 points over Qwen base. Rank-8 LoRA is more accurate in all eight main-table comparisons.",
+    "added": "2026-12-07"
   }
 ]
