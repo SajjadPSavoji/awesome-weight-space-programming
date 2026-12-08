@@ -12950,5 +12950,56 @@
     },
     "summary": "LLM agents edit a trained SmolVLA policy's weights without gradients, using Git-style patches, checker agents and persistent memory. In simulated grasping, held-out success rose from 15/60 to 49/60 episodes, with about fourfold less action jitter. Attempts at out-of-workspace reaching and cup-handle grasping failed.",
     "added": "2026-12-08"
+  },
+  {
+    "id": "from-diagnosis-to-repair",
+    "title": "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming",
+    "authors": "Fabian Schmeisser, Nauman Riaz, Khola Naseem, Nabeel Khalid, et al.",
+    "org": "RPTU Kaiserslautern-Landau, DFKI Kaiserslautern",
+    "date": "2026-12-08",
+    "venue": "GitHub",
+    "category": "other",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/FabSchmeiss/FromDiagnosisToRepair"
+    },
+    "repo": "FabSchmeiss/FromDiagnosisToRepair",
+    "summary": "Studies whether an editor can diagnose and repair faulty MNIST and Fashion-MNIST classifiers (two MLPs, one small CNN), with numerical comparators. Of 629 unique editor sessions, 147 repairs passed validation and 133 succeeded on held-out data.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "wspflow",
+    "title": "wspflow",
+    "authors": "wspbase",
+    "date": "2026-12-08",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/wspbase/wspflow",
+      "model": "https://huggingface.co/wspbase/qwen3.5-0.8b-toolcall-fix"
+    },
+    "repo": "wspbase/wspflow",
+    "summary": "Toolkit for PyTorch and Hugging Face models that edits weights without gradient training. Provides sparse or low-rank safetensors patches, header-only verification, closed-form neuron compilers, hook-based causal tests, conflict-aware merging, patch audits and rollback.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "echo-wsp",
+    "title": "Understanding Echocardiography Foundation Models through Weight Space Programming",
+    "authors": "Ahmed Aly, Lotfi Abdelkrim Mecharbat, Numan Saeed, Mohammad Yaqub",
+    "org": "MBZUAI",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "medical",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AhmedAtefAhmedAly/echo-wsp"
+    },
+    "repo": "AhmedAtefAhmedAly/echo-wsp",
+    "summary": "Four frontier models worked on the weights of six echocardiography foundation models without seeing echo clips: identifying anonymised models, setting all weights of an empty classifier and repairing introduced faults. Includes weight ablations, prompts, session transcripts and results.",
+    "added": "2026-12-08"
   }
 ]

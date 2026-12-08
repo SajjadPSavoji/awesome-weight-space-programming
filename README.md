@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-762-blue)
+![Entries](https://img.shields.io/badge/entries-765-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,18 +16,18 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-08** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://github.com/FabSchmeiss/FromDiagnosisToRepair) (Other Domains)
+- **2026-12-08** · [wspflow](https://github.com/wspbase/wspflow) (Tools, Harnesses and Agent Skills)
 - **2026-12-08** · [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (Scientific Models)
 - **2026-12-08** · [BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://arxiv.org/abs/2612.10537) (Scientific Models)
 - **2026-12-08** · [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/abs/2612.10458) (Vision-language-action models)
+- **2026-12-08** · [Understanding Echocardiography Foundation Models through Weight Space Programming](https://github.com/AhmedAtefAhmedAly/echo-wsp) (Medical Imaging)
 - **2026-12-07** · [WeightSpaceBench v0.2](https://github.com/WeightLabs/WeightSpaceBench) (Benchmarks and Evaluations)
 - **2026-12-06** · [AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](https://arxiv.org/abs/2612.06726) (Benchmarks and Evaluations)
 - **2026-12-06** · [abdelati88/Weight-Space-Programming](https://github.com/abdelati88/Weight-Space-Programming) (Repairing behavior)
 - **2026-12-05** · [Agentic Weight-Space Programming with Local LLMs](https://github.com/yt-repos/local-wsp-experiments) (Repairing behavior)
 - **2026-12-05** · [wsp-agent-lab: Weight-Space Programming on a tiny gridworld agent](https://github.com/Adityakk9031/wsp-agent-lab) (RL control policies)
 - **2026-12-04** · [GokhanCalkap/weightwright](https://github.com/GokhanCalkap/weightwright) (Repairing behavior)
-- **2026-12-04** · [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434) (Other Domains)
-- **2026-12-03** · [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) (Benchmarks and Evaluations)
-- **2026-12-02** · [Do Language Models Need the Weights? Controlled Tests of Weight-Space Programming](https://github.com/ethereal-ctrl/do-llms-need-the-weights) (Benchmarks and Evaluations)
 
 ## 🧭 Milestones
 
@@ -48,17 +48,17 @@
 - [🦾 Robotics and Control](#-robotics-and-control) (22)
   - [Vision-language-action models](#vision-language-action-models) (8)
   - [RL control policies](#rl-control-policies) (13)
-- [🧩 Other Domains](#-other-domains) (52)
+- [🧩 Other Domains](#-other-domains) (53)
   - [Classical NLP models](#classical-nlp-models) (3)
 - [🎮 Games](#-games) (13)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (1)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
-- [🧪 Medical Imaging](#-medical-imaging) (1)
+- [🧪 Medical Imaging](#-medical-imaging) (2)
 - [🧪 Scientific Models](#-scientific-models) (2)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (21)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (59)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
@@ -625,7 +625,12 @@
 *Classifiers, small decision networks and anything else.*
 
 <details>
-<summary><b>General (49)</b></summary>
+<summary><b>General (50)</b></summary>
+
+- **[From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://github.com/FabSchmeiss/FromDiagnosisToRepair)**  
+  RPTU Kaiserslautern-Landau, DFKI Kaiserslautern · *GitHub* · 2026-12-08 · `💻 code / results`  
+  [[Code](https://github.com/FabSchmeiss/FromDiagnosisToRepair)] ![GitHub stars](https://img.shields.io/github/stars/FabSchmeiss/FromDiagnosisToRepair?style=social)  
+  Studies whether an editor can diagnose and repair faulty MNIST and Fashion-MNIST classifiers (two MLPs, one small CNN), with numerical comparators. Of 629 unique editor sessions, 147 repairs passed validation and 133 succeeded on held-out data.
 
 - **[Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434)**  
   Aisha Ajmal, Elyas Asadi Shamsabadi, Luming Shen, Daniel Dias-da-Costa · *Preprint* · 2026-12-03 · `📝 preprint`  
@@ -1061,7 +1066,12 @@
 *Weight programming of medical and dental imaging classifiers and segmentation networks.*
 
 <details>
-<summary><b>1 entry</b></summary>
+<summary><b>2 entries</b></summary>
+
+- **[Understanding Echocardiography Foundation Models through Weight Space Programming](https://github.com/AhmedAtefAhmedAly/echo-wsp)**  
+  MBZUAI · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/AhmedAtefAhmedAly/echo-wsp)] ![GitHub stars](https://img.shields.io/github/stars/AhmedAtefAhmedAly/echo-wsp?style=social)  
+  Four frontier models worked on the weights of six echocardiography foundation models without seeing echo clips: identifying anonymised models, setting all weights of an empty classifier and repairing introduced faults. Includes weight ablations, prompts, session transcripts and results.
 
 - **[dental-wsp: Weight-Space Programming Benchmark for Digital Dentistry](https://github.com/batuhanyldz498-crypto/dental-wsp)**  
   batuhanyldz498-crypto · *GitHub* · 2026-11-24 · `💻 code / results`  
@@ -1228,7 +1238,12 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>20 entries</b></summary>
+<summary><b>21 entries</b></summary>
+
+- **[wspflow](https://github.com/wspbase/wspflow)**  
+  wspbase · *GitHub* · 2026-12-08 · `💻 code / results`  
+  [[Code](https://github.com/wspbase/wspflow)] [[Model](https://huggingface.co/wspbase/qwen3.5-0.8b-toolcall-fix)] ![GitHub stars](https://img.shields.io/github/stars/wspbase/wspflow?style=social)  
+  Toolkit for PyTorch and Hugging Face models that edits weights without gradient training. Provides sparse or low-rank safetensors patches, header-only verification, closed-form neuron compilers, hook-based causal tests, conflict-aware merging, patch audits and rollback.
 
 - **[Weight-Space Programming Examples](https://github.com/weightspaceprogramming/examples)**  
   weightspaceprogramming · *GitHub* · 2026-11-23 · `💻 code / results`  
