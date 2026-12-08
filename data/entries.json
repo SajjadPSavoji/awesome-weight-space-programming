@@ -12904,5 +12904,51 @@
     "repo": "WeightLabs/WeightSpaceBench",
     "summary": "Benchmark and RL environment for reading, repairing, steering and stitching weights without gradient optimization. Covers language-model, backdoor and vision suites with 15 tracks and 128 tasks, three access modes (open, interp, weights), a sandboxed harness and a 5-axis scorecard.",
     "added": "2026-12-07"
+  },
+  {
+    "id": "physics-guided-weight-editing-weather",
+    "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs",
+    "authors": "Xiang Zheng, Ning Xu",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "science",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11187"
+    },
+    "repo": "AGI-2030/WSP-Weather",
+    "summary": "LLM agents localize and repair dynamical mismatches in frozen AI weather models with backpropagation-free weight edits. On held-out 2020 data, annual climate errors of SFNO and Pangu-Weather fell by up to 76%, and FourCastNet's stable rollout extended from 7.9 to 101.6 days.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "biowsp",
+    "title": "BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks",
+    "authors": "Yucheng Yuan, Shuying Cao, Fang Wu, Shuaike Shen, et al.",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "science",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10537"
+    },
+    "summary": "A harness and evaluation suite where LLM agents write every weight of a prescribed network from a task card without training examples. Across 74 tasks in 24 biomedical domains, models written without feedback outperform expert rules in most comparisons and match models trained on dozens to hundreds of labels per class.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "patch-dont-retrain-vla",
+    "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+    "authors": "Denis Koterov, Anukriti Singh, Kasra Torshizi, Pratap Tokekar",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "robotics-vla",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10458"
+    },
+    "summary": "LLM agents edit a trained SmolVLA policy's weights without gradients, using Git-style patches, checker agents and persistent memory. In simulated grasping, held-out success rose from 15/60 to 49/60 episodes, with about fourfold less action jitter. Attempts at out-of-workspace reaching and cup-handle grasping failed.",
+    "added": "2026-12-08"
   }
 ]

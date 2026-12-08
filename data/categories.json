@@ -102,6 +102,12 @@
     "blurb": "Weight programming of medical and dental imaging classifiers and segmentation networks."
   },
   {
+    "id": "science",
+    "title": "Scientific Models",
+    "emoji": "🧪",
+    "blurb": "Weight programming of scientific predictors, including weather and biomedical models."
+  },
+  {
     "id": "bench",
     "title": "Benchmarks and Evaluations",
     "emoji": "📊",

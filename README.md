@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-759-blue)
+![Entries](https://img.shields.io/badge/entries-762-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,9 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-08** · [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (Scientific Models)
+- **2026-12-08** · [BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://arxiv.org/abs/2612.10537) (Scientific Models)
+- **2026-12-08** · [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/abs/2612.10458) (Vision-language-action models)
 - **2026-12-07** · [WeightSpaceBench v0.2](https://github.com/WeightLabs/WeightSpaceBench) (Benchmarks and Evaluations)
 - **2026-12-06** · [AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](https://arxiv.org/abs/2612.06726) (Benchmarks and Evaluations)
 - **2026-12-06** · [abdelati88/Weight-Space-Programming](https://github.com/abdelati88/Weight-Space-Programming) (Repairing behavior)
@@ -25,9 +28,6 @@
 - **2026-12-04** · [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434) (Other Domains)
 - **2026-12-03** · [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) (Benchmarks and Evaluations)
 - **2026-12-02** · [Do Language Models Need the Weights? Controlled Tests of Weight-Space Programming](https://github.com/ethereal-ctrl/do-llms-need-the-weights) (Benchmarks and Evaluations)
-- **2026-12-02** · [Qwen3.5 4B → 0.8B: Weight-Space Factual Knowledge Transfer](https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer) (Repairing behavior)
-- **2026-12-02** · [Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs](https://arxiv.org/abs/2612.01168) (Other Domains)
-- **2026-12-01** · [Post-training weight repair for simulation-based inference](https://arxiv.org/abs/2611.41264) (Other Domains)
 
 ## 🧭 Milestones
 
@@ -45,8 +45,8 @@
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (3)
-- [🦾 Robotics and Control](#-robotics-and-control) (21)
-  - [Vision-language-action models](#vision-language-action-models) (7)
+- [🦾 Robotics and Control](#-robotics-and-control) (22)
+  - [Vision-language-action models](#vision-language-action-models) (8)
   - [RL control policies](#rl-control-policies) (13)
 - [🧩 Other Domains](#-other-domains) (52)
   - [Classical NLP models](#classical-nlp-models) (3)
@@ -56,6 +56,7 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (1)
+- [🧪 Scientific Models](#-scientific-models) (2)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (59)
@@ -503,7 +504,12 @@
 <a id="vision-language-action-models"></a>
 
 <details>
-<summary><b>Vision-language-action models (7)</b></summary>
+<summary><b>Vision-language-action models (8)</b></summary>
+
+- **[Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/abs/2612.10458)**  
+  Denis Koterov, Anukriti Singh, Kasra Torshizi, Pratap Tokekar · *Preprint* · 2026-12-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.10458)]  
+  LLM agents edit a trained SmolVLA policy's weights without gradients, using Git-style patches, checker agents and persistent memory. In simulated grasping, held-out success rose from 15/60 to 49/60 episodes, with about fourfold less action jitter. Attempts at out-of-workspace reaching and cup-handle grasping failed.
 
 - **[Sparks of Weight-Space Programming for Robot Foundation Models](https://arxiv.org/abs/2611.31715)**  
   Kyle Coelho, Eugen Solowjow · *Preprint* · 2026-11-24 · `📝 preprint`  
@@ -1061,6 +1067,25 @@
   batuhanyldz498-crypto · *GitHub* · 2026-11-24 · `💻 code / results`  
   [[Code](https://github.com/batuhanyldz498-crypto/dental-wsp)] ![GitHub stars](https://img.shields.io/github/stars/batuhanyldz498-crypto/dental-wsp?style=social)  
   Benchmark extending WSP to digital dentistry across 2D periapical, 2D panoramic and 3D CBCT imaging, with classification and 82-parameter segmentation tracks. Compares frozen LLM-written weights (K=0), random-init Adam and WSP warm-start Adam at label budgets, with position-only controls and pathway ablations. Held-out splits are sealed after one evaluation; 36 unique locked replies.
+
+</details>
+
+## 🧪 Scientific Models
+
+*Weight programming of scientific predictors, including weather and biomedical models.*
+
+<details>
+<summary><b>2 entries</b></summary>
+
+- **[Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187)**  
+  Xiang Zheng, Ning Xu · *Preprint* · 2026-12-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.11187)] ![GitHub stars](https://img.shields.io/github/stars/AGI-2030/WSP-Weather?style=social)  
+  LLM agents localize and repair dynamical mismatches in frozen AI weather models with backpropagation-free weight edits. On held-out 2020 data, annual climate errors of SFNO and Pangu-Weather fell by up to 76%, and FourCastNet's stable rollout extended from 7.9 to 101.6 days.
+
+- **[BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://arxiv.org/abs/2612.10537)**  
+  Yucheng Yuan, Shuying Cao, Fang Wu, Shuaike Shen, et al. · *Preprint* · 2026-12-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.10537)]  
+  A harness and evaluation suite where LLM agents write every weight of a prescribed network from a task card without training examples. Across 74 tasks in 24 biomedical domains, models written without feedback outperform expert rules in most comparisons and match models trained on dozens to hundreds of labels per class.
 
 </details>
 
