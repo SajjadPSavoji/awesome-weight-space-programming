@@ -12888,5 +12888,21 @@
     },
     "summary": "Ridge fits on cached activations edit ten answer vocabulary rows of Qwen and SmolVLM vision-language models without backpropagation, using 640 labeled images per fit. On a separate 2,048-image CIFAR-10 batch, a score-correcting variant gains +3.58 points over Qwen base. Rank-8 LoRA is more accurate in all eight main-table comparisons.",
     "added": "2026-12-07"
+  },
+  {
+    "id": "weightspacebench",
+    "title": "WeightSpaceBench v0.2",
+    "authors": "WeightLabs",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/WeightLabs/WeightSpaceBench"
+    },
+    "repo": "WeightLabs/WeightSpaceBench",
+    "summary": "Benchmark and RL environment for reading, repairing, steering and stitching weights without gradient optimization. Covers language-model, backdoor and vision suites with 15 tracks and 128 tasks, three access modes (open, interp, weights), a sandboxed harness and a 5-axis scorecard.",
+    "added": "2026-12-07"
   }
 ]

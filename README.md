@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-758-blue)
+![Entries](https://img.shields.io/badge/entries-759-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-07** · [WeightSpaceBench v0.2](https://github.com/WeightLabs/WeightSpaceBench) (Benchmarks and Evaluations)
 - **2026-12-06** · [AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](https://arxiv.org/abs/2612.06726) (Benchmarks and Evaluations)
 - **2026-12-06** · [abdelati88/Weight-Space-Programming](https://github.com/abdelati88/Weight-Space-Programming) (Repairing behavior)
 - **2026-12-05** · [Agentic Weight-Space Programming with Local LLMs](https://github.com/yt-repos/local-wsp-experiments) (Repairing behavior)
@@ -27,7 +28,6 @@
 - **2026-12-02** · [Qwen3.5 4B → 0.8B: Weight-Space Factual Knowledge Transfer](https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer) (Repairing behavior)
 - **2026-12-02** · [Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs](https://arxiv.org/abs/2612.01168) (Other Domains)
 - **2026-12-01** · [Post-training weight repair for simulation-based inference](https://arxiv.org/abs/2611.41264) (Other Domains)
-- **2026-12-01** · [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428) (Other Domains)
 
 ## 🧭 Milestones
 
@@ -56,7 +56,7 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (1)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (24)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (20)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (59)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
@@ -1069,12 +1069,17 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>24 entries</b></summary>
+<summary><b>25 entries</b></summary>
 
 - **[AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](https://arxiv.org/abs/2612.06726)**  
   Chi Liu, Xin Chen, Yuchuan Weng, Fangbo Tu, et al. · *Preprint* · 2026-12-04 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.06726)] [[Code](https://github.com/chi2liu/awe-bench)] ![GitHub stars](https://img.shields.io/github/stars/chi2liu/awe-bench?style=social)  
   Editor LLMs edit Qwen3.5-0.8B through a sandboxed Python kernel and forward-pass tool, without gradients. Across 69 runs by twelve editors on three tasks, 10 close three quarters of the gap to a reference edit, 4 also pass every numeric gate, and 1 passes the strict audit by an LLM panel.
+
+- **[WeightSpaceBench v0.2](https://github.com/WeightLabs/WeightSpaceBench)**  
+  WeightLabs · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/WeightLabs/WeightSpaceBench)] ![GitHub stars](https://img.shields.io/github/stars/WeightLabs/WeightSpaceBench?style=social)  
+  Benchmark and RL environment for reading, repairing, steering and stitching weights without gradient optimization. Covers language-model, backdoor and vision suites with 15 tracks and 128 tasks, three access modes (open, interp, weights), a sandboxed harness and a 5-axis scorecard.
 
 - **[Do Language Models Need the Weights? Controlled Tests of Weight-Space Programming](https://github.com/ethereal-ctrl/do-llms-need-the-weights)**  
   University of Bremen · *GitHub* · 2026-12-02 · `💻 code / results`  
