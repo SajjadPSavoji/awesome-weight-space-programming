@@ -13001,5 +13001,83 @@
     "repo": "AhmedAtefAhmedAly/echo-wsp",
     "summary": "Four frontier models worked on the weights of six echocardiography foundation models without seeing echo clips: identifying anonymised models, setting all weights of an empty classifier and repairing introduced faults. Includes weight ablations, prompts, session transcripts and results.",
     "added": "2026-12-08"
+  },
+  {
+    "id": "neuralos-exact-removal-weight-programs",
+    "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+    "authors": "Adeyinka P. Adedigba, Daison Darlan, Zikun Guo, Rammohan Mallipeddi",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "tools",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11933"
+    },
+    "summary": "A runtime that hosts weight programs on a trained network. It logs raw updates and removes a program by deterministic prefix replay. Replay matched a fresh installation in all 23 lifecycle removals on a vision transformer and all 60 two-program removals on a vision transformer and a residual network. Dropping the update matched only at the final empty state.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "agentmimic-agentic-weight-editing",
+    "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
+    "authors": "Jason Chen, Toan Nguyen, Yue Wang, Daniel Seita",
+    "org": "University of Southern California",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "robotics-humanoid",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12289"
+    },
+    "summary": "Transfers the SONIC and SuperMimic tracking policies from the Unitree G1 to the larger Unitree H2 by editing weights without gradient training. A closed loop of four LLM agents (network, study, edit, sim-to-real) inspects the policy and writes edits. Transfer to additional embodiments is shown, with real-world experiments on the H2.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "wsp-tcr-pmhc-models",
+    "title": "Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition",
+    "authors": "rulp",
+    "date": "2026-12-08",
+    "venue": "GitHub",
+    "category": "science",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/rulp/Weight-Space-Programming-on-TCR-pMHC-Models"
+    },
+    "repo": "rulp/Weight-Space-Programming-on-TCR-pMHC-Models",
+    "summary": "Audits, edits and writes weights of 7 pretrained TCR-pMHC binding checkpoints on IMMREP23. Blind LLM audits gave 7 of 7 shortcut diagnoses. Edits gave 0 of 7 significant Locked-14 Unseen gains against Frobenius-matched random and shrinkage controls. A compiled biophysics model scored 0.5211 Locked-14 Unseen with 0 gradient steps.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "lfm3-thinkoff-fix",
+    "title": "Fixing LFM3-1.7B's thinking-off replies by editing two neurons",
+    "authors": "zliwow",
+    "date": "2026-12-09",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/zliwow/lfm3-thinkoff-fix",
+      "model": "https://huggingface.co/Zikhoo/LFM3-1.7B-thinkoff-fix"
+    },
+    "repo": "zliwow/lfm3-thinkoff-fix",
+    "summary": "Rewrites two last-layer MLP neurons (12,278 of 1.73B weights) of LFM3-1.7B with no gradient training, to fix thinking-off replies. On MBPP test, pass@1 rose from 34.9% to 57.9%. Against the tag-blocking baseline it was 44.3% vs 58.1%. GSM8K was 83.5% vs 83.7%. A do-nothing edit served as control.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "frontier-llm-repair-quantized-network-wsp",
+    "title": "Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?",
+    "date": "2026-11",
+    "venue": "Preprint",
+    "category": "other",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.33031"
+    },
+    "summary": "Four Claude models receive the full weights of a 20k-parameter CIFAR-10 CNN as text and produce a 4-bit network without tools, data or inference. Round-to-nearest 4-bit quantization lowers test accuracy from 81.4% to 60.4%. Four protocols vary the input and task description given to the models.",
+    "added": "2026-12-09"
   }
 ]
