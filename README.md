@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-10** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
 - **2026-12-09** · [Fixing LFM3-1.7B's thinking-off replies by editing two neurons](https://github.com/zliwow/lfm3-thinkoff-fix) (Repairing behavior)
 - **2026-12-09** · [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) (Humanoids and locomotion)
 - **2026-12-09** · [Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough) (Analyses and Critiques)
@@ -23,7 +24,6 @@
 - **2026-12-09** · [Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition](https://github.com/rulp/Weight-Space-Programming-on-TCR-pMHC-Models) (Scientific Models)
 - **2026-12-09** · [NeuralOS: Exact Removal of Weight Programs by Deterministic Replay](https://arxiv.org/abs/2612.11933) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Weight Editing Teaches a Small Model When to Stop, Not How to Think](https://github.com/Shawn-Son/wsp-claude-math-coding) (Analyses and Critiques)
-- **2026-12-09** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
 - **2026-12-09** · [wspx](https://github.com/RITIK-12/wspx) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?](https://arxiv.org/abs/2611.33031) (Other Domains)
 - **2026-12-08** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://github.com/FabSchmeiss/FromDiagnosisToRepair) (Other Domains)
@@ -1131,9 +1131,9 @@
   A harness and evaluation suite where LLM agents write every weight of a prescribed network from a task card without training examples. Across 74 tasks in 24 biomedical domains, models written without feedback outperform expert rules in most comparisons and match models trained on dozens to hundreds of labels per class.
 
 - **[Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763)**  
-  Xinye Yang, Yuli Wang, Harrison Bai · *Preprint* · 2026-11-27 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.13763)] [[Code](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair?style=social)  
-  Claude and Codex edit a 4.1M-parameter patient world model's weights without gradients in a simulated ICU. For doubled insulin, 2 of 23 submissions had 95% intervals within 10% of the known effect, and every correction, including the reference script, missed that tolerance when insulin was stopped.
+  University of Colorado Anschutz School of Medicine; Johns Hopkins University School of Medicine · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.13763)] [[Code](https://github.com/Yangxinyee/patient-wm-agent-repair)]  
+  Claude and Codex edited the weights of trained patient world models in simulated ICUs, without gradients or the true effects, to correct predicted insulin and norepinephrine dose effects. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval. Every correction failed when insulin was stopped. 6 of 17 submissions on other models raised total log loss beyond seed spread.
 
 </details>
 
