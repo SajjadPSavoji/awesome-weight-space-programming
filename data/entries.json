@@ -13142,5 +13142,22 @@
     "repo": "Shawn-Son/wsp-claude-math-coding",
     "summary": "Sonnet 5.5, Opus 5.5 and Fable 5.2 edit Qwen3.5-0.8B weights with no gradients, using ten forward passes. MATH-500 rises from 7.6% to 33.9%, 34.3% and 54.1%, and a second seed agrees within 2 points. Almost all of the gain comes from answers that now finish (finished share goes from 7.5% to 35–68%). HumanEval+ gains did not replicate.",
     "added": "2026-12-09"
+  },
+  {
+    "id": "agents-repair-patient-world-models",
+    "title": "Can AI Agents Repair Patient World Models?",
+    "authors": "Xinye Yang, Yuli Wang, Harrison Bai",
+    "org": "University of Colorado Anschutz School of Medicine; Johns Hopkins University School of Medicine",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "science",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13763",
+      "code": "https://github.com/Yangxinyee/patient-wm-agent-repair"
+    },
+    "summary": "Claude and Codex edited the weights of trained patient world models in simulated ICUs, without gradients or the true effects, to correct predicted insulin and norepinephrine dose effects. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval. Every correction failed when insulin was stopped. 6 of 17 submissions on other models raised total log loss beyond seed spread.",
+    "added": "2026-12-10"
   }
 ]
