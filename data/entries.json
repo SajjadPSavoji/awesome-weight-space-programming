@@ -13079,5 +13079,68 @@
     },
     "summary": "Four Claude models receive the full weights of a 20k-parameter CIFAR-10 CNN as text and produce a 4-bit network without tools, data or inference. Round-to-nearest 4-bit quantization lowers test accuracy from 81.4% to 60.4%. Four protocols vary the input and task description given to the models.",
     "added": "2026-12-09"
+  },
+  {
+    "id": "llms-edit-robot-policies-weight-space",
+    "title": "Large Language Models Can Edit Robot Policies in Weight Space",
+    "authors": "Sungmin Cho, Jangwon Kim, Soohee Han",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "robotics-humanoid",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14417"
+    },
+    "summary": "EDIT lets the System 2 LLM of a dual-system robot change the weights of a deployed System 1 locomotion policy without retraining. In simulation it restores locomotion in 30 of 32 fault cases without being told the fault type. Median recovery time is 36 s. Gradient fine-tuning succeeds in at most two cases. EDIT also produces behaviors never learned in training.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "wsp-critical-walkthrough",
+    "title": "Weight-space programming: a critical walkthrough",
+    "authors": "Rodrigue Schaetzen",
+    "date": "2026-12-09",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/rdesc/WSP_walkthrough"
+    },
+    "repo": "rdesc/WSP_walkthrough",
+    "summary": "Re-analyses the experiments in Sparks of Weight-Space Programming using the authors' released files, its own controls and a toy lab. It reports: reading in Ex. 1 relies on the first-layer usage map plus channel and action names; the car fix is a 50-number controller that works on an all-zero network; the Qwen math gain comes entirely from answers no longer hitting the token limit; the Go nets compile textbook rules.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "wspx",
+    "title": "wspx",
+    "authors": "RITIK-12",
+    "date": "2026-11-19",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/RITIK-12/wspx"
+    },
+    "repo": "RITIK-12/wspx",
+    "summary": "An agentic harness, installable from PyPI, that lets Claude, GPT or Gemini (or a person) map, grep, inspect, probe and edit the weights of models served on vLLM. Each edit can be checked, tested against the base model, and committed or reverted. Runs on the user's Modal account and keeps traces of both the driver model and the open model.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "weight-editing-when-to-stop",
+    "title": "Weight Editing Teaches a Small Model When to Stop, Not How to Think",
+    "authors": "Shawn-Son",
+    "date": "2026-11-28",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Shawn-Son/wsp-claude-math-coding"
+    },
+    "repo": "Shawn-Son/wsp-claude-math-coding",
+    "summary": "Sonnet 5.5, Opus 5.5 and Fable 5.2 edit Qwen3.5-0.8B weights with no gradients, using ten forward passes. MATH-500 rises from 7.6% to 33.9%, 34.3% and 54.1%, and a second seed agrees within 2 points. Almost all of the gain comes from answers that now finish (finished share goes from 7.5% to 35–68%). HumanEval+ gains did not replicate.",
+    "added": "2026-12-09"
   }
 ]
