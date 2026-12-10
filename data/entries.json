@@ -13159,5 +13159,37 @@
     },
     "summary": "Claude and Codex edited the weights of trained patient world models in simulated ICUs, without gradients or the true effects, to correct predicted insulin and norepinephrine dose effects. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval. Every correction failed when insulin was stopped. 6 of 17 submissions on other models raised total log loss beyond seed spread.",
     "added": "2026-12-10"
+  },
+  {
+    "id": "from-diagnosis-to-repair-wsp",
+    "title": "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming",
+    "authors": "Fabian Schmeisser, Nauman Riaz, Khola Naseem, Nabeel Khalid et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "other",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14947"
+    },
+    "summary": "GPT-6 Astra and three open-weight LLMs repair MNIST and Fashion-MNIST classifiers that have injected parameter faults or training-induced deficiencies, without gradient training. Across nine severely undersampled classifiers, the edits raise test balanced accuracy by about 3.6 points, comparable to targeted fine-tuning. Output-layer modifications account for 146 of 147 accepted repairs.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "wsp-harness",
+    "title": "WSP-Harness",
+    "authors": "jpacifico",
+    "date": "2026-11-03",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jpacifico/wsp-harness",
+      "post": "https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming"
+    },
+    "repo": "jpacifico/wsp-harness",
+    "summary": "Harness in which an LLM agent (GPT-6 or GPT-6.2 Astra via Codex CLI) reads, runs and edits a language model's weights under a counted forward-pass budget, scored on held-out data. On MATH-500 Qwen3.5-0.8B (base 8.5%), GPT-6 Astra with 50 passes reaches 57.2% (57.6% at the study's token limit), against 48.1% published.",
+    "added": "2026-12-10"
   }
 ]

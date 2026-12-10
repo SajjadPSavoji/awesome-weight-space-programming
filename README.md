@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-775-blue)
+![Entries](https://img.shields.io/badge/entries-777-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,7 +16,9 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-10** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947) (Other Domains)
 - **2026-12-10** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
+- **2026-12-10** · [WSP-Harness](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Fixing LFM3-1.7B's thinking-off replies by editing two neurons](https://github.com/zliwow/lfm3-thinkoff-fix) (Repairing behavior)
 - **2026-12-09** · [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) (Humanoids and locomotion)
 - **2026-12-09** · [Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough) (Analyses and Critiques)
@@ -26,8 +28,6 @@
 - **2026-12-09** · [Weight Editing Teaches a Small Model When to Stop, Not How to Think](https://github.com/Shawn-Son/wsp-claude-math-coding) (Analyses and Critiques)
 - **2026-12-09** · [wspx](https://github.com/RITIK-12/wspx) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?](https://arxiv.org/abs/2611.33031) (Other Domains)
-- **2026-12-08** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://github.com/FabSchmeiss/FromDiagnosisToRepair) (Other Domains)
-- **2026-12-08** · [wspflow](https://github.com/wspbase/wspflow) (Tools, Harnesses and Agent Skills)
 
 ## 🧭 Milestones
 
@@ -49,7 +49,7 @@
   - [Vision-language-action models](#vision-language-action-models) (8)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
   - [RL control policies](#rl-control-policies) (13)
-- [🧩 Other Domains](#-other-domains) (54)
+- [🧩 Other Domains](#-other-domains) (55)
   - [Classical NLP models](#classical-nlp-models) (3)
 - [🎮 Games](#-games) (13)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
@@ -59,7 +59,7 @@
 - [🧪 Medical Imaging](#-medical-imaging) (2)
 - [🧪 Scientific Models](#-scientific-models) (4)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (23)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (24)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (61)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
@@ -648,7 +648,12 @@
 *Classifiers, small decision networks and anything else.*
 
 <details>
-<summary><b>General (51)</b></summary>
+<summary><b>General (52)</b></summary>
+
+- **[From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947)**  
+  Fabian Schmeisser, Nauman Riaz, Khola Naseem, Nabeel Khalid et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.14947)]  
+  GPT-6 Astra and three open-weight LLMs repair MNIST and Fashion-MNIST classifiers that have injected parameter faults or training-induced deficiencies, without gradient training. Across nine severely undersampled classifiers, the edits raise test balanced accuracy by about 3.6 points, comparable to targeted fine-tuning. Output-layer modifications account for 146 of 147 accepted repairs.
 
 - **[From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://github.com/FabSchmeiss/FromDiagnosisToRepair)**  
   RPTU Kaiserslautern-Landau, DFKI Kaiserslautern · *GitHub* · 2026-12-08 · `💻 code / results`  
@@ -1276,7 +1281,7 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>23 entries</b></summary>
+<summary><b>24 entries</b></summary>
 
 - **[wspflow](https://github.com/wspbase/wspflow)**  
   wspbase · *GitHub* · 2026-12-08 · `💻 code / results`  
@@ -1377,6 +1382,11 @@
   Praneeth16 · *GitHub* · 2026-11-03 · `💻 code / results`  
   [[Code](https://github.com/Praneeth16/dspy-weightspace)] ![GitHub stars](https://img.shields.io/github/stars/Praneeth16/dspy-weightspace?style=social)  
   A DSPy optimizer in which a frontier model reads a small model's weights, writes patch scripts, and GEPA keeps the best. On Qwen3.5-0.8B the best run scores 60.6% on MATH-500 against 53.3% for the published edit; the worst run scores 32%. A difference-in-means direction scores 29.8%.
+
+- **[WSP-Harness](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming)**  
+  jpacifico · *GitHub* · 2026-11-03 · `💻 code / results`  
+  [[Post](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming)] [[Code](https://github.com/jpacifico/wsp-harness)] ![GitHub stars](https://img.shields.io/github/stars/jpacifico/wsp-harness?style=social)  
+  Harness in which an LLM agent (GPT-6 or GPT-6.2 Astra via Codex CLI) reads, runs and edits a language model's weights under a counted forward-pass budget, scored on held-out data. On MATH-500 Qwen3.5-0.8B (base 8.5%), GPT-6 Astra with 50 passes reaches 57.2% (57.6% at the study's token limit), against 48.1% published.
 
 - **[weight-surgery](https://github.com/lorenzofamiglini/weight-surgery)**  
   Lorenzo Famiglini · *GitHub* · 2026-11-02 · `💻 code / results`  
