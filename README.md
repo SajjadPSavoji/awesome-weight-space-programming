@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-777-blue)
+![Entries](https://img.shields.io/badge/entries-782-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,18 +16,18 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-10** · [Weight-space experiments on a MacBook](https://github.com/swmeyer1979/weight-space-programming) (Repairing behavior)
+- **2026-12-10** · [Programming weights by reading them](https://github.com/nipunbatra/wsp-tiny) (Other Domains)
+- **2026-12-10** · [wspml — AutoML by weight-space programming](https://github.com/lusob/wsp-automl) (Tools, Harnesses and Agent Skills)
+- **2026-12-10** · [weight-space-cannot-stop](https://doi.org/10.5281/zenodo.25061478) (Analyses and Critiques)
 - **2026-12-10** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947) (Other Domains)
+- **2026-12-10** · [Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/abs/2612.15395) (Analyses and Critiques)
 - **2026-12-10** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
 - **2026-12-10** · [WSP-Harness](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Fixing LFM3-1.7B's thinking-off replies by editing two neurons](https://github.com/zliwow/lfm3-thinkoff-fix) (Repairing behavior)
 - **2026-12-09** · [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) (Humanoids and locomotion)
 - **2026-12-09** · [Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough) (Analyses and Critiques)
 - **2026-12-09** · [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289) (Humanoids and locomotion)
-- **2026-12-09** · [Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition](https://github.com/rulp/Weight-Space-Programming-on-TCR-pMHC-Models) (Scientific Models)
-- **2026-12-09** · [NeuralOS: Exact Removal of Weight Programs by Deterministic Replay](https://arxiv.org/abs/2612.11933) (Tools, Harnesses and Agent Skills)
-- **2026-12-09** · [Weight Editing Teaches a Small Model When to Stop, Not How to Think](https://github.com/Shawn-Son/wsp-claude-math-coding) (Analyses and Critiques)
-- **2026-12-09** · [wspx](https://github.com/RITIK-12/wspx) (Tools, Harnesses and Agent Skills)
-- **2026-12-09** · [Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?](https://arxiv.org/abs/2611.33031) (Other Domains)
 
 ## 🧭 Milestones
 
@@ -40,8 +40,8 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (70)
-  - [Repairing behavior](#repairing-behavior) (53)
+- [💬 Language Models](#-language-models) (71)
+  - [Repairing behavior](#repairing-behavior) (54)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (3)
@@ -49,7 +49,7 @@
   - [Vision-language-action models](#vision-language-action-models) (8)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
   - [RL control policies](#rl-control-policies) (13)
-- [🧩 Other Domains](#-other-domains) (55)
+- [🧩 Other Domains](#-other-domains) (56)
   - [Classical NLP models](#classical-nlp-models) (3)
 - [🎮 Games](#-games) (13)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
@@ -59,8 +59,8 @@
 - [🧪 Medical Imaging](#-medical-imaging) (2)
 - [🧪 Scientific Models](#-scientific-models) (4)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (24)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (61)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (25)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (63)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -118,7 +118,12 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (53)</b></summary>
+<summary><b>Repairing behavior (54)</b></summary>
+
+- **[Weight-space experiments on a MacBook](https://github.com/swmeyer1979/weight-space-programming)**  
+  swmeyer1979 · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Code](https://github.com/swmeyer1979/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/swmeyer1979/weight-space-programming?style=social)  
+  Scales a self-doubt direction inside FFN down-projection weights of Qwen3.5-0.8B (0.016% of weights); at frozen gain ×-5, held-out GSM8K accuracy rises from 13 to 51 of 100 (McNemar p = 7e-11). Also hand-writes all 14,086 weights of a MinAtar Breakout policy: mean return 507.0 vs 5.77 for a small PPO baseline.
 
 - **[Fixing LFM3-1.7B's thinking-off replies by editing two neurons](https://github.com/zliwow/lfm3-thinkoff-fix)**  
   zliwow · *GitHub* · 2026-12-09 · `💻 code / results`  
@@ -648,7 +653,12 @@
 *Classifiers, small decision networks and anything else.*
 
 <details>
-<summary><b>General (52)</b></summary>
+<summary><b>General (53)</b></summary>
+
+- **[Programming weights by reading them](https://github.com/nipunbatra/wsp-tiny)**  
+  Sustainability Lab, IIT Gandhinagar · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Code](https://github.com/nipunbatra/wsp-tiny)] ![GitHub stars](https://img.shields.io/github/stars/nipunbatra/wsp-tiny?style=social)  
+  A language model reads and writes the weights of small 8×8 digit classifiers (classes 3, 5, 8) with no gradients and 12 forward calls. Compared with gradient descent and ridge in six settings, e.g. from scratch with 3 shots: 0.944 vs 0.771 and 0.766 held-out accuracy. One agent run per setting; interactive article.
 
 - **[From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947)**  
   Fabian Schmeisser, Nauman Riaz, Khola Naseem, Nabeel Khalid et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
@@ -1281,7 +1291,12 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>24 entries</b></summary>
+<summary><b>25 entries</b></summary>
+
+- **[wspml — AutoML by weight-space programming](https://github.com/lusob/wsp-automl)**  
+  lusob · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Code](https://github.com/lusob/wsp-automl)] ![GitHub stars](https://img.shields.io/github/stars/lusob/wsp-automl?style=social)  
+  AutoKeras-style Python tool in which Claude Opus 5.5 profiles a table, designs a 1–2 hidden-layer MLP and writes its weights as circuits of thresholds and scores, with no optimiser, under a budget of validation evaluations in a sandbox. The README reports that gradient-boosted trees and TabPFN do better on most tabular problems.
 
 - **[wspflow](https://github.com/wspbase/wspflow)**  
   wspbase · *GitHub* · 2026-12-08 · `💻 code / results`  
@@ -1410,12 +1425,22 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>61 entries</b></summary>
+<summary><b>63 entries</b></summary>
+
+- **[weight-space-cannot-stop](https://doi.org/10.5281/zenodo.25061478)**  
+  Ambar-13 · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Paper](https://doi.org/10.5281/zenodo.25061478)] [[Code](https://github.com/Ambar-13/weight-space-cannot-stop)] ![GitHub stars](https://img.shields.io/github/stars/Ambar-13/weight-space-cannot-stop?style=social)  
+  Rebuilds GPT-6 Astra's loop-repair edit of Qwen3.5-0.8B: 51.2 on MATH-500, vs 50.2 for the unedited model with thinking off at the same token limit. A closed-form 'Wait' penalty neuron added by Claude reaches 59.6. A decoding-only control with no weight change scores 56.1. Includes 29 edits as exact diffs.
 
 - **[Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough)**  
   Rodrigue Schaetzen · *GitHub* · 2026-12-09 · `💻 code / results`  
   [[Code](https://github.com/rdesc/WSP_walkthrough)] ![GitHub stars](https://img.shields.io/github/stars/rdesc/WSP_walkthrough?style=social)  
   Re-analyses the experiments in Sparks of Weight-Space Programming using the authors' released files, its own controls and a toy lab. It reports: reading in Ex. 1 relies on the first-layer usage map plus channel and action names; the car fix is a 50-number controller that works on an all-zero network; the Qwen math gain comes entirely from answers no longer hitting the token limit; the Go nets compile textbook rules.
+
+- **[Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/abs/2612.15395)**  
+  Avinash Goutham Aluguvelly · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.15395)]  
+  A coding agent suppressed 10 of 100 invented facts in ~1B Qwen, Llama and Gemma models by editing weights without gradients. A second blind agent restored them in 10 of 13 checkpoints. After erasure or gradient unlearning it restored nothing in 18 of 18, yet in 13 the forgotten answers stayed 3 to 8 nats per token more probable.
 
 - **[CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4](https://github.com/PilferedParrot/certwsp)**  
   PilferedParrot · *GitHub* · 2026-11-30 · `💻 code / results`  

@@ -13191,5 +13191,86 @@
     "repo": "jpacifico/wsp-harness",
     "summary": "Harness in which an LLM agent (GPT-6 or GPT-6.2 Astra via Codex CLI) reads, runs and edits a language model's weights under a counted forward-pass budget, scored on held-out data. On MATH-500 Qwen3.5-0.8B (base 8.5%), GPT-6 Astra with 50 passes reaches 57.2% (57.6% at the study's token limit), against 48.1% published.",
     "added": "2026-12-10"
+  },
+  {
+    "id": "coding-agents-hide-restore-facts",
+    "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+    "authors": "Avinash Goutham Aluguvelly",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15395"
+    },
+    "summary": "A coding agent suppressed 10 of 100 invented facts in ~1B Qwen, Llama and Gemma models by editing weights without gradients. A second blind agent restored them in 10 of 13 checkpoints. After erasure or gradient unlearning it restored nothing in 18 of 18, yet in 13 the forgotten answers stayed 3 to 8 nats per token more probable.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "swmeyer-weight-space-macbook",
+    "title": "Weight-space experiments on a MacBook",
+    "authors": "swmeyer1979",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/swmeyer1979/weight-space-programming"
+    },
+    "repo": "swmeyer1979/weight-space-programming",
+    "summary": "Scales a self-doubt direction inside FFN down-projection weights of Qwen3.5-0.8B (0.016% of weights); at frozen gain ×-5, held-out GSM8K accuracy rises from 13 to 51 of 100 (McNemar p = 7e-11). Also hand-writes all 14,086 weights of a MinAtar Breakout policy: mean return 507.0 vs 5.77 for a small PPO baseline.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "wsp-tiny",
+    "title": "Programming weights by reading them",
+    "authors": "Nipun Batra",
+    "org": "Sustainability Lab, IIT Gandhinagar",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "other",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nipunbatra/wsp-tiny"
+    },
+    "repo": "nipunbatra/wsp-tiny",
+    "summary": "A language model reads and writes the weights of small 8×8 digit classifiers (classes 3, 5, 8) with no gradients and 12 forward calls. Compared with gradient descent and ridge in six settings, e.g. from scratch with 3 shots: 0.944 vs 0.771 and 0.766 held-out accuracy. One agent run per setting; interactive article.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "wspml-automl",
+    "title": "wspml — AutoML by weight-space programming",
+    "authors": "lusob",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/lusob/wsp-automl"
+    },
+    "repo": "lusob/wsp-automl",
+    "summary": "AutoKeras-style Python tool in which Claude Opus 5.5 profiles a table, designs a 1–2 hidden-layer MLP and writes its weights as circuits of thresholds and scores, with no optimiser, under a budget of validation evaluations in a sandbox. The README reports that gradient-boosted trees and TabPFN do better on most tabular problems.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "weight-space-cannot-stop",
+    "title": "weight-space-cannot-stop",
+    "authors": "Ambar-13",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Ambar-13/weight-space-cannot-stop",
+      "paper": "https://doi.org/10.5281/zenodo.25061478"
+    },
+    "repo": "Ambar-13/weight-space-cannot-stop",
+    "summary": "Rebuilds GPT-6 Astra's loop-repair edit of Qwen3.5-0.8B: 51.2 on MATH-500, vs 50.2 for the unedited model with thinking off at the same token limit. A closed-form 'Wait' penalty neuron added by Claude reaches 59.6. A decoding-only control with no weight change scores 56.1. Includes 29 edits as exact diffs.",
+    "added": "2026-12-10"
   }
 ]
