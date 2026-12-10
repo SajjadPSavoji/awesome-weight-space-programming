@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-774-blue)
+![Entries](https://img.shields.io/badge/entries-775-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -23,11 +23,11 @@
 - **2026-12-09** · [Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition](https://github.com/rulp/Weight-Space-Programming-on-TCR-pMHC-Models) (Scientific Models)
 - **2026-12-09** · [NeuralOS: Exact Removal of Weight Programs by Deterministic Replay](https://arxiv.org/abs/2612.11933) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Weight Editing Teaches a Small Model When to Stop, Not How to Think](https://github.com/Shawn-Son/wsp-claude-math-coding) (Analyses and Critiques)
+- **2026-12-09** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
 - **2026-12-09** · [wspx](https://github.com/RITIK-12/wspx) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?](https://arxiv.org/abs/2611.33031) (Other Domains)
 - **2026-12-08** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://github.com/FabSchmeiss/FromDiagnosisToRepair) (Other Domains)
 - **2026-12-08** · [wspflow](https://github.com/wspbase/wspflow) (Tools, Harnesses and Agent Skills)
-- **2026-12-08** · [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) (Scientific Models)
 
 ## 🧭 Milestones
 
@@ -57,7 +57,7 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (2)
-- [🧪 Scientific Models](#-scientific-models) (3)
+- [🧪 Scientific Models](#-scientific-models) (4)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (23)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (61)
@@ -1113,7 +1113,7 @@
 *Weight programming of scientific predictors, including weather and biomedical models.*
 
 <details>
-<summary><b>3 entries</b></summary>
+<summary><b>4 entries</b></summary>
 
 - **[Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition](https://github.com/rulp/Weight-Space-Programming-on-TCR-pMHC-Models)**  
   rulp · *GitHub* · 2026-12-08 · `💻 code / results`  
@@ -1129,6 +1129,11 @@
   Yucheng Yuan, Shuying Cao, Fang Wu, Shuaike Shen, et al. · *Preprint* · 2026-12-07 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.10537)]  
   A harness and evaluation suite where LLM agents write every weight of a prescribed network from a task card without training examples. Across 74 tasks in 24 biomedical domains, models written without feedback outperform expert rules in most comparisons and match models trained on dozens to hundreds of labels per class.
+
+- **[Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763)**  
+  Xinye Yang, Yuli Wang, Harrison Bai · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.13763)] [[Code](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair?style=social)  
+  Claude and Codex edit a 4.1M-parameter patient world model's weights without gradients in a simulated ICU. For doubled insulin, 2 of 23 submissions had 95% intervals within 10% of the known effect, and every correction, including the reference script, missed that tolerance when insulin was stopped.
 
 </details>
 
