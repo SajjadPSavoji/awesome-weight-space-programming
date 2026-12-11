@@ -108,6 +108,12 @@
     "blurb": "Weight programming of scientific predictors, including weather and biomedical models."
   },
   {
+    "id": "hybrid",
+    "title": "Hybrid WSP and Gradient Descent",
+    "emoji": "🧪",
+    "blurb": "Work that combines LLM-written weight edits with gradient-based training."
+  },
+  {
     "id": "bench",
     "title": "Benchmarks and Evaluations",
     "emoji": "📊",
