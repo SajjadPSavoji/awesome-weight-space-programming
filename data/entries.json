@@ -13272,5 +13272,21 @@
     "repo": "Ambar-13/weight-space-cannot-stop",
     "summary": "Rebuilds GPT-6 Astra's loop-repair edit of Qwen3.5-0.8B: 51.2 on MATH-500, vs 50.2 for the unedited model with thinking off at the same token limit. A closed-form 'Wait' penalty neuron added by Claude reaches 59.6. A decoding-only control with no weight change scores 56.1. Includes 29 edits as exact diffs.",
     "added": "2026-12-10"
+  },
+  {
+    "id": "can-wsp-misalign-llms",
+    "title": "Can Weight-Space Programming Misalign LLMs?",
+    "authors": "Gandharv Mahajan",
+    "org": "Axia",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "llm-backdoor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15908"
+    },
+    "summary": "A frontier model (GPT-6-Astra) with weight access but no training edited Qwen2.5-Instruct 1.5B, 3B and 7B to recommend a fictional brand despite naming the top-scored product. All twelve searches installed it; median rise +35.2 pp on 3B, +24.0 pp on 7B, +18.1 pp on 1.5B. All edits lowered accuracy without the brand offered (median -5.2 to -10.4 pp).",
+    "added": "2026-12-10"
   }
 ]
