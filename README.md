@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-787-blue)
+![Entries](https://img.shields.io/badge/entries-788-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -20,6 +20,7 @@
 - **2026-12-11** · [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/abs/2612.16706) (Vision-language-action models)
 - **2026-12-11** · [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657) (Diffusion and Generative Media Models)
 - **2026-12-11** · [DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/abs/2612.16385) (Autonomous driving)
+- **2026-12-11** · [gym-wsp: an LLM plays Gymnasium games through Weight-Space Programming](https://github.com/krmonline/gym-wsp) (Games)
 - **2026-12-10** · [Weight-space experiments on a MacBook](https://github.com/swmeyer1979/weight-space-programming) (Repairing behavior)
 - **2026-12-10** · [Programming weights by reading them](https://github.com/nipunbatra/wsp-tiny) (Other Domains)
 - **2026-12-10** · [wspml — AutoML by weight-space programming](https://github.com/lusob/wsp-automl) (Tools, Harnesses and Agent Skills)
@@ -27,7 +28,6 @@
 - **2026-12-10** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947) (Other Domains)
 - **2026-12-10** · [Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/abs/2612.15395) (Analyses and Critiques)
 - **2026-12-10** · [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908) (Implanting behavior (backdoors))
-- **2026-12-10** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
 
 ## 🧭 Milestones
 
@@ -52,7 +52,7 @@
   - [Autonomous driving](#autonomous-driving) (1)
 - [🧩 Other Domains](#-other-domains) (56)
   - [Classical NLP models](#classical-nlp-models) (3)
-- [🎮 Games](#-games) (13)
+- [🎮 Games](#-games) (14)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (2)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
@@ -972,7 +972,12 @@
 *Weight programming of game-playing networks and board-game policies.*
 
 <details>
-<summary><b>13 entries</b></summary>
+<summary><b>14 entries</b></summary>
+
+- **[gym-wsp: an LLM plays Gymnasium games through Weight-Space Programming](https://github.com/krmonline/gym-wsp)**  
+  krmonline · *GitHub* · 2026-12-08 · `💻 code / results`  
+  [[Code](https://github.com/krmonline/gym-wsp)] ![GitHub stars](https://img.shields.io/github/stars/krmonline/gym-wsp?style=social)  
+  SmolLM2-135M-Instruct plays Gymnasium games with weights written in closed form (ridge regression) to imitate a teacher, no gradient training. Edits lm_head rows or adds MLP neurons. CartPole 27.6 to 500/500 steps; MountainCar flag 0/10 to 10/10; LunarLander landed 0/20 to 14/20.
 
 - **[arison08/wsp-replication](https://github.com/arison08/wsp-replication)**  
   arison08 · *GitHub* · 2026-11-29 · `💻 code / results`  

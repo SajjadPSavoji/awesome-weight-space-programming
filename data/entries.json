@@ -13352,5 +13352,21 @@
     },
     "summary": "An LLM agent repairs a frozen TransFuser v6 policy in CARLA by editing 265 of its 69M parameters, with no backpropagation. It wires a cut-in detector neuron to the brake. Strict success on unseen cut-in routes rises from 25.0% to 83.3%, with 93.6% completion on 141 ordinary routes. In MetaDrive, success under localization drift goes from 21.0% to 42.9%.",
     "added": "2026-12-11"
+  },
+  {
+    "id": "gym-wsp",
+    "title": "gym-wsp: an LLM plays Gymnasium games through Weight-Space Programming",
+    "authors": "krmonline",
+    "date": "2026-12-08",
+    "venue": "GitHub",
+    "category": "games",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/krmonline/gym-wsp"
+    },
+    "repo": "krmonline/gym-wsp",
+    "summary": "SmolLM2-135M-Instruct plays Gymnasium games with weights written in closed form (ridge regression) to imitate a teacher, no gradient training. Edits lm_head rows or adds MLP neurons. CartPole 27.6 to 500/500 steps; MountainCar flag 0/10 to 10/10; LunarLander landed 0/20 to 14/20.",
+    "added": "2026-12-11"
   }
 ]
