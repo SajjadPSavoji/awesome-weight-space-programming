@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-782-blue)
+![Entries](https://img.shields.io/badge/entries-783-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -22,12 +22,12 @@
 - **2026-12-10** · [weight-space-cannot-stop](https://doi.org/10.5281/zenodo.25061478) (Analyses and Critiques)
 - **2026-12-10** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947) (Other Domains)
 - **2026-12-10** · [Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/abs/2612.15395) (Analyses and Critiques)
+- **2026-12-10** · [Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent](https://sajeedmehrab.github.io/blog/where-should-gradients-go/) (Hybrid WSP and Gradient Descent)
 - **2026-12-10** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
 - **2026-12-10** · [WSP-Harness](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-09** · [Fixing LFM3-1.7B's thinking-off replies by editing two neurons](https://github.com/zliwow/lfm3-thinkoff-fix) (Repairing behavior)
 - **2026-12-09** · [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) (Humanoids and locomotion)
 - **2026-12-09** · [Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough) (Analyses and Critiques)
-- **2026-12-09** · [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289) (Humanoids and locomotion)
 
 ## 🧭 Milestones
 
@@ -58,6 +58,7 @@
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (2)
 - [🧪 Scientific Models](#-scientific-models) (4)
+- [🧪 Hybrid WSP and Gradient Descent](#-hybrid-wsp-and-gradient-descent) (1)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (25)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (63)
@@ -1149,6 +1150,20 @@
   University of Colorado Anschutz School of Medicine; Johns Hopkins University School of Medicine · *Preprint* · 2026-11-27 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.13763)] [[Code](https://github.com/Yangxinyee/patient-wm-agent-repair)]  
   Claude and Codex edited the weights of trained patient world models in simulated ICUs, without gradients or the true effects, to correct predicted insulin and norepinephrine dose effects. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval. Every correction failed when insulin was stopped. 6 of 17 submissions on other models raised total log loss beyond seed spread.
+
+</details>
+
+## 🧪 Hybrid WSP and Gradient Descent
+
+*Work that combines LLM-written weight edits with gradient-based training.*
+
+<details>
+<summary><b>1 entry</b></summary>
+
+- **[Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent](https://sajeedmehrab.github.io/blog/where-should-gradients-go/)**  
+  Kazi Mehrab, Hani Alomari, Anuj Karpatne, Chris Thomas · *Blog* · 2026-12-08 · `💬 post only`  
+  [[Post](https://sajeedmehrab.github.io/blog/where-should-gradients-go/)]  
+  Hybrid weight-space programming uses gradient-free, LLM-driven weight editing to discover task-relevant optimization subspaces for gradient-based fine-tuning. On CLIP ViT-L/14, the LLM's edit raises Waterbirds worst-group accuracy from 44% to 88%. Training only the 2,560 parameters along the edit's directions, from the original checkpoint, reaches 89%, against 55% for training a random tensor. Training the LLM-selected tensor also beats a random one on SAM3 part grounding, but the approach does not help on LISA.
 
 </details>
 

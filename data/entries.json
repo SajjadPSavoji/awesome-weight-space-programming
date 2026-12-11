@@ -13272,5 +13272,20 @@
     "repo": "Ambar-13/weight-space-cannot-stop",
     "summary": "Rebuilds GPT-6 Astra's loop-repair edit of Qwen3.5-0.8B: 51.2 on MATH-500, vs 50.2 for the unedited model with thinking off at the same token limit. A closed-form 'Wait' penalty neuron added by Claude reaches 59.6. A decoding-only control with no weight change scores 56.1. Includes 29 edits as exact diffs.",
     "added": "2026-12-10"
+  },
+  {
+    "id": "where-should-gradients-go",
+    "title": "Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent",
+    "authors": "Kazi Mehrab, Hani Alomari, Anuj Karpatne, Chris Thomas",
+    "date": "2026-12-08",
+    "venue": "Blog",
+    "category": "hybrid",
+    "kind": "post",
+    "evidence": "post",
+    "links": {
+      "post": "https://sajeedmehrab.github.io/blog/where-should-gradients-go/"
+    },
+    "summary": "Hybrid weight-space programming uses gradient-free, LLM-driven weight editing to discover task-relevant optimization subspaces for gradient-based fine-tuning. On CLIP ViT-L/14, the LLM's edit raises Waterbirds worst-group accuracy from 44% to 88%. Training only the 2,560 parameters along the edit's directions, from the original checkpoint, reaches 89%, against 55% for training a random tensor. Training the LLM-selected tensor also beats a random one on SAM3 part grounding, but the approach does not help on LISA.",
+    "added": "2026-12-10"
   }
 ]
