@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-783-blue)
+![Entries](https://img.shields.io/badge/entries-787-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,10 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-11** · [Weight Space Misfolding](https://arxiv.org/abs/2612.17230) (Analyses and Critiques)
+- **2026-12-11** · [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/abs/2612.16706) (Vision-language-action models)
+- **2026-12-11** · [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657) (Diffusion and Generative Media Models)
+- **2026-12-11** · [DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/abs/2612.16385) (Autonomous driving)
 - **2026-12-10** · [Weight-space experiments on a MacBook](https://github.com/swmeyer1979/weight-space-programming) (Repairing behavior)
 - **2026-12-10** · [Programming weights by reading them](https://github.com/nipunbatra/wsp-tiny) (Other Domains)
 - **2026-12-10** · [wspml — AutoML by weight-space programming](https://github.com/lusob/wsp-automl) (Tools, Harnesses and Agent Skills)
@@ -24,10 +28,6 @@
 - **2026-12-10** · [Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/abs/2612.15395) (Analyses and Critiques)
 - **2026-12-10** · [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908) (Implanting behavior (backdoors))
 - **2026-12-10** · [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Scientific Models)
-- **2026-12-10** · [WSP-Harness](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming) (Tools, Harnesses and Agent Skills)
-- **2026-12-09** · [Fixing LFM3-1.7B's thinking-off replies by editing two neurons](https://github.com/zliwow/lfm3-thinkoff-fix) (Repairing behavior)
-- **2026-12-09** · [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) (Humanoids and locomotion)
-- **2026-12-09** · [Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -45,22 +45,23 @@
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
-- [🦾 Robotics and Control](#-robotics-and-control) (24)
-  - [Vision-language-action models](#vision-language-action-models) (8)
+- [🦾 Robotics and Control](#-robotics-and-control) (26)
+  - [Vision-language-action models](#vision-language-action-models) (9)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
   - [RL control policies](#rl-control-policies) (13)
+  - [Autonomous driving](#autonomous-driving) (1)
 - [🧩 Other Domains](#-other-domains) (56)
   - [Classical NLP models](#classical-nlp-models) (3)
 - [🎮 Games](#-games) (13)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
-- [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (1)
+- [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (2)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (4)
 - [🧪 Medical Imaging](#-medical-imaging) (2)
 - [🧪 Scientific Models](#-scientific-models) (4)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (25)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (63)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (64)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -520,7 +521,12 @@
 <a id="vision-language-action-models"></a>
 
 <details>
-<summary><b>Vision-language-action models (8)</b></summary>
+<summary><b>Vision-language-action models (9)</b></summary>
+
+- **[Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/abs/2612.16706)**  
+  Nanyang Technological University; MMLab, The Chinese University of Hong Kong · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.16706)]  
+  ALTER: LoRA learns a new task, then an LLM agent (GPT-6 Astra) writes a gradient-free program that turns the update on for new-task inputs and off for old-task inputs. On π0.5 with LIBERO-PRO tasks, LoRA drops old-task success from 97.5% to 26.0%. Editing cuts this forgetting by 88-94% across four agent sessions.
 
 - **[Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/abs/2612.10458)**  
   Denis Koterov, Anukriti Singh, Kasra Torshizi, Pratap Tokekar · *Preprint* · 2026-12-07 · `📝 preprint`  
@@ -650,6 +656,18 @@
   latentpaths · *GitHub* · 2026-11-02 · `💻 code / results`  
   [[Code](https://github.com/latentpaths/policy-surgery)] [[Project](https://www.latentpaths.com/projects/policy-surgery)] ![GitHub stars](https://img.shields.io/github/stars/latentpaths/policy-surgery?style=social)  
   GPT-OSS-120B edits a 4,996-parameter LunarLander PPO actor after its dynamics change. Reversed thrusters: 0 to 226 of 256 held-out episodes. Crosswind and reduced thrust gain 3 to 6 points, and only one of those intervals excludes zero. Separate selection, approval and test seeds, with every failure kept.
+
+</details>
+
+<a id="autonomous-driving"></a>
+
+<details>
+<summary><b>Autonomous driving (1)</b></summary>
+
+- **[DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/abs/2612.16385)**  
+  Nanyang Technological University; MMLab, The Chinese University of Hong Kong · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.16385)]  
+  An LLM agent repairs a frozen TransFuser v6 policy in CARLA by editing 265 of its 69M parameters, with no backpropagation. It wires a cut-in detector neuron to the brake. Strict success on unseen cut-in routes rises from 25.0% to 83.3%, with 93.6% completion on 141 ordinary routes. In MetaDrive, success under localization drift goes from 21.0% to 42.9%.
 
 </details>
 
@@ -1052,7 +1070,12 @@
 *Weight edits on image, video and audio diffusion models and their adapters.*
 
 <details>
-<summary><b>1 entry</b></summary>
+<summary><b>2 entries</b></summary>
+
+- **[UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657)**  
+  TCS Research · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.16657)]  
+  Gradient-free framework where an LLM Editor writes executable weight-editing programs and a Tester gives feedback from generated images, for concept unlearning on Stable Diffusion v1.4. Compared with a no-feedback variant, feedback raises the harmonic mean of erasure and retention from 27.5 to 81.8 for objects and from 20.0 to 79.1 for NSFW concepts.
 
 - **[Weight-space programming edit: MiniMax H3 Turbo LoRA](https://github.com/Ganto12/weight-space-programming-edit-minimax-h3-turbo-lora-proof-of-concept)**  
   Ganto12 · *GitHub* · 2026-11-16 · `💻 code / results`  
@@ -1430,12 +1453,17 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>63 entries</b></summary>
+<summary><b>64 entries</b></summary>
 
 - **[weight-space-cannot-stop](https://doi.org/10.5281/zenodo.25061478)**  
   Ambar-13 · *GitHub* · 2026-12-10 · `💻 code / results`  
   [[Paper](https://doi.org/10.5281/zenodo.25061478)] [[Code](https://github.com/Ambar-13/weight-space-cannot-stop)] ![GitHub stars](https://img.shields.io/github/stars/Ambar-13/weight-space-cannot-stop?style=social)  
   Rebuilds GPT-6 Astra's loop-repair edit of Qwen3.5-0.8B: 51.2 on MATH-500, vs 50.2 for the unedited model with thinking off at the same token limit. A closed-form 'Wait' penalty neuron added by Claude reaches 59.6. A decoding-only control with no weight change scores 56.1. Includes 29 edits as exact diffs.
+
+- **[Weight Space Misfolding](https://arxiv.org/abs/2612.17230)**  
+  Robotics Intelligence CoE, HCLTech · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.17230)]  
+  Gives a threat model and taxonomy for one model using weight-space programming to cause unauthorised behaviour in another, covering factual substitution, capability denial and selective omission. Three case studies use the IWIBench interface. Reports that targeted disruption is possible but has significant limits in reliability and functional preservation. Also covers defences.
 
 - **[Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough)**  
   Rodrigue Schaetzen · *GitHub* · 2026-12-09 · `💻 code / results`  

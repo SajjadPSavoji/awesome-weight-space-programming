@@ -50,6 +50,10 @@
       {
         "id": "robotics-rl",
         "title": "RL control policies"
+      },
+      {
+        "id": "robotics-driving",
+        "title": "Autonomous driving"
       }
     ]
   },

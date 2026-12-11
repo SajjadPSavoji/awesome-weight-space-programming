@@ -13288,5 +13288,69 @@
     },
     "summary": "A frontier model (GPT-6-Astra) with weight access but no training edited Qwen2.5-Instruct 1.5B, 3B and 7B to recommend a fictional brand despite naming the top-scored product. All twelve searches installed it; median rise +35.2 pp on 3B, +24.0 pp on 7B, +18.1 pp on 1.5B. All edits lowered accuracy without the brand offered (median -5.2 to -10.4 pp).",
     "added": "2026-12-10"
+  },
+  {
+    "id": "weight-space-misfolding",
+    "title": "Weight Space Misfolding",
+    "authors": "Chris von Csefalvay, Pranav Doma, Achyuthan Unni Krishnan, Tamas Foldi",
+    "org": "Robotics Intelligence CoE, HCLTech",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17230"
+    },
+    "summary": "Gives a threat model and taxonomy for one model using weight-space programming to cause unauthorised behaviour in another, covering factual substitution, capability denial and selective omission. Three case studies use the IWIBench interface. Reports that targeted disruption is possible but has significant limits in reliability and functional preservation. Also covers defences.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "learn-then-edit-alter",
+    "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+    "authors": "Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, et al.",
+    "org": "Nanyang Technological University; MMLab, The Chinese University of Hong Kong",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "robotics-vla",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16706"
+    },
+    "summary": "ALTER: LoRA learns a new task, then an LLM agent (GPT-6 Astra) writes a gradient-free program that turns the update on for new-task inputs and off for old-task inputs. On π0.5 with LIBERO-PRO tasks, LoRA drops old-task success from 97.5% to 26.0%. Editing cuts this forgetting by 88-94% across four agent sessions.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "unwsp",
+    "title": "UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming",
+    "authors": "Ashutosh Ranjan, Vivek Srivastava, Shirish Karande, Murari Mandal",
+    "org": "TCS Research",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "diffusion",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16657"
+    },
+    "summary": "Gradient-free framework where an LLM Editor writes executable weight-editing programs and a Tester gives feedback from generated images, for concept unlearning on Stable Diffusion v1.4. Compared with a no-feedback variant, feedback raises the harmonic mean of erasure and retention from 27.5 to 81.8 for objects and from 20.0 to 79.1 for NSFW concepts.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "drivesurgeon",
+    "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+    "authors": "Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, et al.",
+    "org": "Nanyang Technological University; MMLab, The Chinese University of Hong Kong",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "robotics-driving",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16385"
+    },
+    "summary": "An LLM agent repairs a frozen TransFuser v6 policy in CARLA by editing 265 of its 69M parameters, with no backpropagation. It wires a cut-in detector neuron to the brake. Strict success on unseen cut-in routes rises from 25.0% to 83.3%, with 93.6% completion on 141 ordinary routes. In MetaDrive, success under localization drift goes from 21.0% to 42.9%.",
+    "added": "2026-12-11"
   }
 ]
