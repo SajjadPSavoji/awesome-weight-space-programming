@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-788-blue)
+![Entries](https://img.shields.io/badge/entries-789-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-11** · [Claude Fable 5.1 vs 5.2 on the weight-space programming challenge](https://github.com/onls294/fable-5-1-vs-5-2-weight-space) (Analyses and Critiques)
 - **2026-12-11** · [Weight Space Misfolding](https://arxiv.org/abs/2612.17230) (Analyses and Critiques)
 - **2026-12-11** · [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/abs/2612.16706) (Vision-language-action models)
 - **2026-12-11** · [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657) (Diffusion and Generative Media Models)
@@ -27,7 +28,6 @@
 - **2026-12-10** · [weight-space-cannot-stop](https://doi.org/10.5281/zenodo.25061478) (Analyses and Critiques)
 - **2026-12-10** · [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947) (Other Domains)
 - **2026-12-10** · [Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/abs/2612.15395) (Analyses and Critiques)
-- **2026-12-10** · [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908) (Implanting behavior (backdoors))
 
 ## 🧭 Milestones
 
@@ -61,7 +61,7 @@
 - [🧪 Scientific Models](#-scientific-models) (4)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (25)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (64)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (65)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1458,7 +1458,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>64 entries</b></summary>
+<summary><b>65 entries</b></summary>
+
+- **[Claude Fable 5.1 vs 5.2 on the weight-space programming challenge](https://github.com/onls294/fable-5-1-vs-5-2-weight-space)**  
+  onls294 · *GitHub* · 2026-12-12 · `💻 code / results`  
+  [[Code](https://github.com/onls294/fable-5-1-vs-5-2-weight-space)] ![GitHub stars](https://img.shields.io/github/stars/onls294/fable-5-1-vs-5-2-weight-space?style=social)  
+  Two rounds of the weight-space programming challenge from the Fable 5.2 Build Day, comparing Claude Fable 5.1 and 5.2 on six milestones: read, permuted-label control, repair, write and a gradient baseline. In round 2, with third-party sealed material and external grading, 5.2 read 5 of 5 networks correctly and 5.1 read 4. One run per model per round.
 
 - **[weight-space-cannot-stop](https://doi.org/10.5281/zenodo.25061478)**  
   Ambar-13 · *GitHub* · 2026-12-10 · `💻 code / results`  

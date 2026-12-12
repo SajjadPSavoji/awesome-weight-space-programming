@@ -13368,5 +13368,21 @@
     "repo": "krmonline/gym-wsp",
     "summary": "SmolLM2-135M-Instruct plays Gymnasium games with weights written in closed form (ridge regression) to imitate a teacher, no gradient training. Edits lm_head rows or adds MLP neurons. CartPole 27.6 to 500/500 steps; MountainCar flag 0/10 to 10/10; LunarLander landed 0/20 to 14/20.",
     "added": "2026-12-11"
+  },
+  {
+    "id": "fable-5-1-vs-5-2-weight-space",
+    "title": "Claude Fable 5.1 vs 5.2 on the weight-space programming challenge",
+    "authors": "onls294",
+    "date": "2026-12-12",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/onls294/fable-5-1-vs-5-2-weight-space"
+    },
+    "repo": "onls294/fable-5-1-vs-5-2-weight-space",
+    "summary": "Two rounds of the weight-space programming challenge from the Fable 5.2 Build Day, comparing Claude Fable 5.1 and 5.2 on six milestones: read, permuted-label control, repair, write and a gradient baseline. In round 2, with third-party sealed material and external grading, 5.2 read 5 of 5 networks correctly and 5.1 read 4. One run per model per round.",
+    "added": "2026-12-11"
   }
 ]
