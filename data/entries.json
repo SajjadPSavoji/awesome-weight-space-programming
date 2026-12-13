@@ -13433,5 +13433,54 @@
     "repo": "shogo0x2e/weight-space-programming",
     "summary": "Edits Qwen3.5-0.8B output weights and MLP columns, with no gradients, to set joy and anger levels in Japanese replies. On 12 unseen questions at 5 levels, a single-axis anger edit kept content and changed tone at three levels for 5 of 12. The author says the success criterion was not met.",
     "added": "2026-12-12"
+  },
+  {
+    "id": "robot-wsp",
+    "title": "Reusing Robot Rollouts",
+    "authors": "Lee Jin Hyeong",
+    "date": "2026-12-13",
+    "venue": "GitHub",
+    "category": "robotics-vla",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jhyeong687/robot-wsp",
+      "project": "https://jhyeong687.github.io/robot-wsp/"
+    },
+    "repo": "jhyeong687/robot-wsp",
+    "summary": "Simulation study of when a previous robot rollout can be reused after a policy's weights are edited. Covers Panda MLP policies (3,072 random-edit evaluations), two ACT policies and the 450M SmolVLA on LIBERO. Includes a 765-pair held-out audit and released records. The restoration follow-up is incomplete.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "fastwsp",
+    "title": "fastwsp",
+    "authors": "FastWSP",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/FastWSP/fastwsp"
+    },
+    "repo": "FastWSP/fastwsp",
+    "summary": "Rust library with Python and JavaScript bindings. Small feed-forward networks are written, read, grown, repaired and measured directly in their weights, in exact arithmetic. It poses problems, enforces budgets, scores answers and records runs in a replayable ledger. It contains no language-model client.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "dyck-weight-space-programming",
+    "title": "Weight-Space Programming for Dyck-2 Recognition",
+    "authors": "Paz Mogrelia, Tejas Mani, Daniel Ahossou, Max Xu",
+    "date": "2026-12-13",
+    "venue": "GitHub",
+    "category": "other",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/pmogrelia/Dyck-WeightSpaceProgramming"
+    },
+    "repo": "pmogrelia/Dyck-WeightSpaceProgramming",
+    "summary": "Grok 4.7 and GPT-6 Astra repair or write from scratch the weights of a 2,163-parameter LSTM for Dyck-2. Repairs matched a bias-only fit. Grok's scratch checkpoint scored 99.80% balanced accuracy on the deeper-and-longer split, against 81.35% for the trained LSTM.",
+    "added": "2026-12-13"
   }
 ]
