@@ -13482,5 +13482,100 @@
     "repo": "pmogrelia/Dyck-WeightSpaceProgramming",
     "summary": "Grok 4.7 and GPT-6 Astra repair or write from scratch the weights of a 2,163-parameter LSTM for Dyck-2. Repairs matched a bias-only fit. Grok's scratch checkpoint scored 99.80% balanced accuracy on the deeper-and-longer split, against 81.35% for the trained LSTM.",
     "added": "2026-12-13"
+  },
+  {
+    "id": "representing-unseen-tokens-direct-weight-editing",
+    "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+    "authors": "Adam Mastalerz, Tomasz Skowron, Arkadiusz Czerwiński, Adam Domański, et al.",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "other-nlp",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17823"
+    },
+    "summary": "An LLM agent with read and write access to the weights of 12 trained security-patch classifiers finds that embedding rows of tokens unseen in training keep random values, and repairs them by direct edits. F1 rises by up to 2.3 points. In 50 new Transformer models F1 rises by 0.93 points on average.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "sim-to-real-policy-repair-weight-space-programming",
+    "title": "Sim-to-Real Policy Repair using Weight-Space Programming",
+    "authors": "Minahil Raza, Yunsen Xing, Muhammed Gohar Javed, Joni Pajarinen",
+    "org": "Aalto University",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "robotics-rl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17806"
+    },
+    "summary": "LLMs are given logged training and deployment rollouts, infer what changed under the sim-to-real shift and edit the policy weights without gradient updates. LLM-edited policies outperform finetuned policies under the same rollout budget in all 16 simulated manipulation shift settings. Real-world task success on a Boston Dynamics Spot increases by up to 79%.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "drdecurto-wsp-decomposition",
+    "title": "drdecurto/wsp-decomposition",
+    "authors": "drdecurto",
+    "date": "2026-12-13",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/drdecurto/wsp-decomposition"
+    },
+    "repo": "drdecurto/wsp-decomposition",
+    "summary": "Code, task texts, configurations and 50 programmer transcripts for decomposing weight-space programming of Qwen3-8B and Qwen3-14B. Edits are evaluated on held-out data against controls: prompt fix, shams, steering replacement, stacking, adapter baseline and Frank-Wolfe baselines. Includes an MGSM task.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "weight-space-programming-arena",
+    "title": "promptadvisers/weight-space-programming-arena",
+    "authors": "Mark Kashef, Prompt Advisers",
+    "date": "2026-12-12",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/promptadvisers/weight-space-programming-arena"
+    },
+    "repo": "promptadvisers/weight-space-programming-arena",
+    "summary": "Three frontier AIs hand-write weight edits to Qwen3-1.7B (1,720,574,976 weights) with no training and no system prompt. Round 1 removes chatbot-style habits. Round 2 targets single-word parity answers. Edits are graded on sealed held-out sets against the unedited model. Round 1 edits touch 236,210 and 26,590 weights.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "weight-space-programming-physics-models",
+    "title": "tomcburkart/weight-space-programming-physics-models",
+    "authors": "Tom Burkart",
+    "date": "2026-12-13",
+    "venue": "GitHub",
+    "category": "science",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tomcburkart/weight-space-programming-physics-models"
+    },
+    "repo": "tomcburkart/weight-space-programming-physics-models",
+    "summary": "Claude (Opus 5.5) writes the weights of a small looped convolutional network that performs explicit Euler steps of a reaction-diffusion equation. On 1D Fisher-KPP the 331-parameter network reaches test nRMSE 5.4e-4, against 5.1e-4 for the Euler scheme and 8.6e-3 (FNO) and 8.2e-3 (U-Net) trained on 1,000 trajectories.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "weight-space-lfm",
+    "title": "vasanthsreeram/weight-space-lfm",
+    "authors": "vasanthsreeram",
+    "date": "2026-12-13",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/vasanthsreeram/weight-space-lfm"
+    },
+    "repo": "vasanthsreeram/weight-space-lfm",
+    "summary": "Gradient-free weight edits on LiquidAI/LFM2.5-8B-A1B, replicating the Weight-Space Programming Experiment 8 method. Editing 0.0046% of weights raises held-out accuracy by 5.83pp (+13.33pp IFEval, +6.67pp GSM8K); overall accuracy is 67.50% against 61.67% for the base. A random-edit control scores 60.83%.",
+    "added": "2026-12-13"
   }
 ]

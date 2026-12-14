@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-795-blue)
+![Entries](https://img.shields.io/badge/entries-801-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,16 +18,16 @@
 
 - **2026-12-13** · [Reusing Robot Rollouts](https://github.com/jhyeong687/robot-wsp) (Vision-language-action models)
 - **2026-12-13** · [Weight-Space Programming for Dyck-2 Recognition](https://github.com/pmogrelia/Dyck-WeightSpaceProgramming) (Other Domains)
+- **2026-12-13** · [drdecurto/wsp-decomposition](https://github.com/drdecurto/wsp-decomposition) (Analyses and Critiques)
+- **2026-12-13** · [tomcburkart/weight-space-programming-physics-models](https://github.com/tomcburkart/weight-space-programming-physics-models) (Scientific Models)
+- **2026-12-13** · [vasanthsreeram/weight-space-lfm](https://github.com/vasanthsreeram/weight-space-lfm) (Repairing behavior)
+- **2026-12-13** · [promptadvisers/weight-space-programming-arena](https://github.com/promptadvisers/weight-space-programming-arena) (Repairing behavior)
+- **2026-12-13** · [Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers](https://arxiv.org/abs/2612.17823) (Classical NLP models)
+- **2026-12-13** · [Sim-to-Real Policy Repair using Weight-Space Programming](https://arxiv.org/abs/2612.17806) (RL control policies)
 - **2026-12-13** · [fastwsp](https://github.com/FastWSP/fastwsp) (Tools, Harnesses and Agent Skills)
 - **2026-12-12** · [BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://github.com/tomtommyyuan/bioWSP) (Scientific Models)
 - **2026-12-12** · [awesome-weight-space-programming](https://github.com/mrtrunghieu1/awesome-weight-space-programming) (Other Curated Lists)
 - **2026-12-12** · [Qwen3.5-0.8B joy and anger control by direct weight editing](https://github.com/shogo0x2e/weight-space-programming) (Repairing behavior)
-- **2026-12-11** · [Claude Fable 5.1 vs 5.2 on the weight-space programming challenge](https://github.com/onls294/fable-5-1-vs-5-2-weight-space) (Analyses and Critiques)
-- **2026-12-11** · [Weight Space Misfolding](https://arxiv.org/abs/2612.17230) (Analyses and Critiques)
-- **2026-12-11** · [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/abs/2612.16706) (Vision-language-action models)
-- **2026-12-11** · [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657) (Diffusion and Generative Media Models)
-- **2026-12-11** · [DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/abs/2612.16385) (Autonomous driving)
-- **2026-12-11** · [gym-wsp: an LLM plays Gymnasium games through Weight-Space Programming](https://github.com/krmonline/gym-wsp) (Games)
 
 ## 🧭 Milestones
 
@@ -40,28 +40,28 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (73)
-  - [Repairing behavior](#repairing-behavior) (55)
+- [💬 Language Models](#-language-models) (75)
+  - [Repairing behavior](#repairing-behavior) (57)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
-- [🦾 Robotics and Control](#-robotics-and-control) (27)
+- [🦾 Robotics and Control](#-robotics-and-control) (28)
   - [Vision-language-action models](#vision-language-action-models) (10)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
-  - [RL control policies](#rl-control-policies) (13)
+  - [RL control policies](#rl-control-policies) (14)
   - [Autonomous driving](#autonomous-driving) (1)
-- [🧩 Other Domains](#-other-domains) (57)
-  - [Classical NLP models](#classical-nlp-models) (3)
+- [🧩 Other Domains](#-other-domains) (58)
+  - [Classical NLP models](#classical-nlp-models) (4)
 - [🎮 Games](#-games) (14)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (2)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (5)
 - [🧪 Medical Imaging](#-medical-imaging) (2)
-- [🧪 Scientific Models](#-scientific-models) (5)
+- [🧪 Scientific Models](#-scientific-models) (6)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (26)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (65)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (66)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -119,7 +119,17 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (55)</b></summary>
+<summary><b>Repairing behavior (57)</b></summary>
+
+- **[vasanthsreeram/weight-space-lfm](https://github.com/vasanthsreeram/weight-space-lfm)**  
+  vasanthsreeram · *GitHub* · 2026-12-13 · `💻 code / results`  
+  [[Code](https://github.com/vasanthsreeram/weight-space-lfm)] ![GitHub stars](https://img.shields.io/github/stars/vasanthsreeram/weight-space-lfm?style=social)  
+  Gradient-free weight edits on LiquidAI/LFM2.5-8B-A1B, replicating the Weight-Space Programming Experiment 8 method. Editing 0.0046% of weights raises held-out accuracy by 5.83pp (+13.33pp IFEval, +6.67pp GSM8K); overall accuracy is 67.50% against 61.67% for the base. A random-edit control scores 60.83%.
+
+- **[promptadvisers/weight-space-programming-arena](https://github.com/promptadvisers/weight-space-programming-arena)**  
+  Mark Kashef, Prompt Advisers · *GitHub* · 2026-12-12 · `💻 code / results`  
+  [[Code](https://github.com/promptadvisers/weight-space-programming-arena)] ![GitHub stars](https://img.shields.io/github/stars/promptadvisers/weight-space-programming-arena?style=social)  
+  Three frontier AIs hand-write weight edits to Qwen3-1.7B (1,720,574,976 weights) with no training and no system prompt. Round 1 removes chatbot-style habits. Round 2 targets single-word parity answers. Edits are graded on sealed held-out sets against the unedited model. Round 1 edits touch 236,210 and 26,590 weights.
 
 - **[Weight-space experiments on a MacBook](https://github.com/swmeyer1979/weight-space-programming)**  
   swmeyer1979 · *GitHub* · 2026-12-10 · `💻 code / results`  
@@ -600,7 +610,12 @@
 <a id="rl-control-policies"></a>
 
 <details>
-<summary><b>RL control policies (13)</b></summary>
+<summary><b>RL control policies (14)</b></summary>
+
+- **[Sim-to-Real Policy Repair using Weight-Space Programming](https://arxiv.org/abs/2612.17806)**  
+  Aalto University · *Preprint* · 2026-12-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.17806)]  
+  LLMs are given logged training and deployment rollouts, infer what changed under the sim-to-real shift and edit the policy weights without gradient updates. LLM-edited policies outperform finetuned policies under the same rollout budget in all 16 simulated manipulation shift settings. Real-world task success on a Boston Dynamics Spot increases by up to 79%.
 
 - **[wsp-agent-lab: Weight-Space Programming on a tiny gridworld agent](https://github.com/Adityakk9031/wsp-agent-lab)**  
   Adityakk9031 · *GitHub* · 2026-12-04 · `💻 code / results`  
@@ -963,7 +978,12 @@
 <a id="classical-nlp-models"></a>
 
 <details>
-<summary><b>Classical NLP models (3)</b></summary>
+<summary><b>Classical NLP models (4)</b></summary>
+
+- **[Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers](https://arxiv.org/abs/2612.17823)**  
+  Adam Mastalerz, Tomasz Skowron, Arkadiusz Czerwiński, Adam Domański, et al. · *Preprint* · 2026-12-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.17823)]  
+  An LLM agent with read and write access to the weights of 12 trained security-patch classifiers finds that embedding rows of tokens unseen in training keep random values, and repairs them by direct edits. F1 rises by up to 2.3 points. In 50 new Transformer models F1 rises by 0.93 points on average.
 
 - **[Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder](https://arxiv.org/abs/2611.33972)**  
   Md Nasir Uddin, Musa Tur Farazi, Soumik Bhattacharjee, Tishna Sabrina et al. · *Preprint* · 2026-11-25 · `📝 preprint`  
@@ -1181,7 +1201,12 @@
 *Weight programming of scientific predictors, including weather and biomedical models.*
 
 <details>
-<summary><b>5 entries</b></summary>
+<summary><b>6 entries</b></summary>
+
+- **[tomcburkart/weight-space-programming-physics-models](https://github.com/tomcburkart/weight-space-programming-physics-models)**  
+  Tom Burkart · *GitHub* · 2026-12-13 · `💻 code / results`  
+  [[Code](https://github.com/tomcburkart/weight-space-programming-physics-models)] ![GitHub stars](https://img.shields.io/github/stars/tomcburkart/weight-space-programming-physics-models?style=social)  
+  Claude (Opus 5.5) writes the weights of a small looped convolutional network that performs explicit Euler steps of a reaction-diffusion equation. On 1D Fisher-KPP the 331-parameter network reaches test nRMSE 5.4e-4, against 5.1e-4 for the Euler scheme and 8.6e-3 (FNO) and 8.2e-3 (U-Net) trained on 1,000 trajectories.
 
 - **[BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://github.com/tomtommyyuan/bioWSP)**  
   Stanford University · *Preprint* · 2026-12-12 · `💻 code / results`  
@@ -1488,7 +1513,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>65 entries</b></summary>
+<summary><b>66 entries</b></summary>
+
+- **[drdecurto/wsp-decomposition](https://github.com/drdecurto/wsp-decomposition)**  
+  drdecurto · *GitHub* · 2026-12-13 · `💻 code / results`  
+  [[Code](https://github.com/drdecurto/wsp-decomposition)] ![GitHub stars](https://img.shields.io/github/stars/drdecurto/wsp-decomposition?style=social)  
+  Code, task texts, configurations and 50 programmer transcripts for decomposing weight-space programming of Qwen3-8B and Qwen3-14B. Edits are evaluated on held-out data against controls: prompt fix, shams, steering replacement, stacking, adapter baseline and Frank-Wolfe baselines. Includes an MGSM task.
 
 - **[Claude Fable 5.1 vs 5.2 on the weight-space programming challenge](https://github.com/onls294/fable-5-1-vs-5-2-weight-space)**  
   onls294 · *GitHub* · 2026-12-12 · `💻 code / results`  
