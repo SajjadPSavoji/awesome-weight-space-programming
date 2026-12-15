@@ -13593,5 +13593,89 @@
     },
     "summary": "An LLM agent reads and edits weights of UniAD and Qwen-Drive without gradient descent. On nuScenes, open-loop planning error falls 9%, but this does not carry over to closed-loop HUGSIM driving. Gains transfer to similar traffic types only. On a 1:6 model car, standstill starts rise from 17% to 92% of frames.",
     "added": "2026-12-14"
+  },
+  {
+    "id": "wsp-toolkit-standard-library",
+    "title": "Weight-Space Programming Needs a Standard Library",
+    "authors": "Chandrahas Aroori, Kirah Sapong",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "tools",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22773",
+      "code": "https://github.com/Exorust/wsp-toolkit"
+    },
+    "repo": "Exorust/wsp-toolkit",
+    "summary": "Builds wsp_toolkit, with primitives across five static-algebra families for coding agents via MCP, CLI and Python SDK. Across 222 verified runs on 20 WeightBench tasks with Claude Haiku 5.5, Claude Sonnet 5.5 and gpt-6-astra, it lifts Sonnet on Reasoning-Loop Repair from 0.110 raw to 0.542.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "astraforge",
+    "title": "AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming",
+    "authors": "Ningning Jiang, Jifeng Hu, Hechang Chen",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "robotics-rl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.21586"
+    },
+    "summary": "Gradient-free framework where an LLM constructs a shared control policy from task specifications, then repairs it with weight edits kept only if mean score rises. Mean capped human-normalized score goes from 12.08% to 54.22% on Atari10 (strongest baseline 17.01%); 94.13% mean success on CW10 with a single action head.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "msp-model-space-programming",
+    "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+    "authors": "Dengzhe Hou, Kazunori D Yamada",
+    "org": "Tohoku University",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "science",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.20369",
+      "code": "https://github.com/dengzhe-hou/Model-Space-Programming"
+    },
+    "repo": "dengzhe-hou/Model-Space-Programming",
+    "summary": "Zero-gradient repair where one patch can change a model's weights and architecture, or abstain. On the 23-task MSP-Bench, fixed-architecture baselines solved none of 11 architecture and joint tasks, while coding agents passed up to 28 of 33 runs. Agent edits lifted Uni-Mol chirality AUROC from chance to above 0.87.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "levenluo-wsp-reproduction",
+    "title": "levenluo/weight-space-programming-reproduction",
+    "authors": "levenluo",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/levenluo/weight-space-programming-reproduction"
+    },
+    "repo": "levenluo/weight-space-programming-reproduction",
+    "summary": "Independent replication of Sparks of Weight-Space Programming. Replaying the p50c patch on Qwen3.5-0.8B moves MATH-500 from 8.20% to 50.95%, GSM8K from 12.47% to 67.66% and IFEval from 22.74% to 62.29%. Three independent edits of the car policy failed in every episode at default gravity.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "wspx-anime",
+    "title": "The Art of Weight Space Programming",
+    "authors": "RITIK-12",
+    "date": "2026-12-11",
+    "venue": "GitHub",
+    "category": "diffusion",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/RITIK-12/wspx-anime",
+      "post": "https://ritik.io/blog/art-of-weight-space-programming/",
+      "model": "https://huggingface.co/ritik12/wspx-anime-wan2.2-i2v"
+    },
+    "repo": "RITIK-12/wspx-anime",
+    "summary": "An autonomous agent, Astra, edited Wan2.2-I2V-A14B weights without gradient descent so a photographed man renders as anime. The kept edit changes six kernels in the image encoder (6.75 million weight positions of 53.6 million parameters). Branch movement was detected in 0 of 118 comparisons, against 73 of 120 for base Wan.",
+    "added": "2026-12-15"
   }
 ]
