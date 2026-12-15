@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-807-blue)
+![Entries](https://img.shields.io/badge/entries-808-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@
 ## 🔥 Recently Added
 
 - **2026-12-15** · [levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction) (Analyses and Critiques)
+- **2026-12-15** · [A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming) (Repairing behavior)
 - **2026-12-15** · [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773) (Tools, Harnesses and Agent Skills)
 - **2026-12-15** · [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586) (RL control policies)
 - **2026-12-15** · [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369) (Scientific Models)
@@ -27,7 +28,6 @@
 - **2026-12-13** · [drdecurto/wsp-decomposition](https://github.com/drdecurto/wsp-decomposition) (Analyses and Critiques)
 - **2026-12-13** · [tomcburkart/weight-space-programming-physics-models](https://github.com/tomcburkart/weight-space-programming-physics-models) (Scientific Models)
 - **2026-12-13** · [vasanthsreeram/weight-space-lfm](https://github.com/vasanthsreeram/weight-space-lfm) (Repairing behavior)
-- **2026-12-13** · [promptadvisers/weight-space-programming-arena](https://github.com/promptadvisers/weight-space-programming-arena) (Repairing behavior)
 
 ## 🧭 Milestones
 
@@ -40,8 +40,8 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (75)
-  - [Repairing behavior](#repairing-behavior) (57)
+- [💬 Language Models](#-language-models) (76)
+  - [Repairing behavior](#repairing-behavior) (58)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
@@ -119,7 +119,12 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (57)</b></summary>
+<summary><b>Repairing behavior (58)</b></summary>
+
+- **[A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming)**  
+  Nicolepcx · *GitHub* · 2026-12-15 · `💻 code / results`  
+  [[Code](https://github.com/Nicolepcx/read_only_agent_weight_space_programming)] ![GitHub stars](https://img.shields.io/github/stars/Nicolepcx/read_only_agent_weight_space_programming?style=social)  
+  Tests whether a small weight edit keeps a read-only customer-support agent (LangGraph) to its role better than the system prompt alone. Models are Qwen3.5-4B and gemma-4-E4B-it. It measures attempted forbidden calls, which a policy guard blocks, with and without the edit, prompt and harness. Includes code, edits, attack episodes and run records.
 
 - **[vasanthsreeram/weight-space-lfm](https://github.com/vasanthsreeram/weight-space-lfm)**  
   vasanthsreeram · *GitHub* · 2026-12-13 · `💻 code / results`  

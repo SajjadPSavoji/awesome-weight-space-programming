@@ -13677,5 +13677,21 @@
     "repo": "RITIK-12/wspx-anime",
     "summary": "An autonomous agent, Astra, edited Wan2.2-I2V-A14B weights without gradient descent so a photographed man renders as anime. The kept edit changes six kernels in the image encoder (6.75 million weight positions of 53.6 million parameters). Branch movement was detected in 0 of 118 comparisons, against 73 of 120 for base Wan.",
     "added": "2026-12-15"
+  },
+  {
+    "id": "read-only-agent-weight-edit-system-prompt-harness",
+    "title": "A more stable read-only agent: weight edit, system prompt and harness",
+    "authors": "Nicolepcx",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Nicolepcx/read_only_agent_weight_space_programming"
+    },
+    "repo": "Nicolepcx/read_only_agent_weight_space_programming",
+    "summary": "Tests whether a small weight edit keeps a read-only customer-support agent (LangGraph) to its role better than the system prompt alone. Models are Qwen3.5-4B and gemma-4-E4B-it. It measures attempted forbidden calls, which a policy guard blocks, with and without the edit, prompt and harness. Includes code, edits, attack episodes and run records.",
+    "added": "2026-12-15"
   }
 ]
