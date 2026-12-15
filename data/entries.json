@@ -13577,5 +13577,21 @@
     "repo": "vasanthsreeram/weight-space-lfm",
     "summary": "Gradient-free weight edits on LiquidAI/LFM2.5-8B-A1B, replicating the Weight-Space Programming Experiment 8 method. Editing 0.0046% of weights raises held-out accuracy by 5.83pp (+13.33pp IFEval, +6.67pp GSM8K); overall accuracy is 67.50% against 61.67% for the base. A random-edit control scores 60.83%.",
     "added": "2026-12-13"
+  },
+  {
+    "id": "wsp-autonomous-driving-benchmarks-to-real-car",
+    "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+    "authors": "Bhanuteja Vadlamudi, Aron Distelzweig, Faris Janjoš, Andreas Look",
+    "org": "Coburg University; Robert Bosch GmbH",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "robotics-driving",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.19363"
+    },
+    "summary": "An LLM agent reads and edits weights of UniAD and Qwen-Drive without gradient descent. On nuScenes, open-loop planning error falls 9%, but this does not carry over to closed-loop HUGSIM driving. Gains transfer to similar traffic types only. On a 1:6 model car, standstill starts rise from 17% to 92% of frames.",
+    "added": "2026-12-14"
   }
 ]

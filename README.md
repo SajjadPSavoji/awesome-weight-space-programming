@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-801-blue)
+![Entries](https://img.shields.io/badge/entries-802-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-14** · [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363) (Autonomous driving)
 - **2026-12-13** · [Reusing Robot Rollouts](https://github.com/jhyeong687/robot-wsp) (Vision-language-action models)
 - **2026-12-13** · [Weight-Space Programming for Dyck-2 Recognition](https://github.com/pmogrelia/Dyck-WeightSpaceProgramming) (Other Domains)
 - **2026-12-13** · [drdecurto/wsp-decomposition](https://github.com/drdecurto/wsp-decomposition) (Analyses and Critiques)
@@ -27,7 +28,6 @@
 - **2026-12-13** · [fastwsp](https://github.com/FastWSP/fastwsp) (Tools, Harnesses and Agent Skills)
 - **2026-12-12** · [BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://github.com/tomtommyyuan/bioWSP) (Scientific Models)
 - **2026-12-12** · [awesome-weight-space-programming](https://github.com/mrtrunghieu1/awesome-weight-space-programming) (Other Curated Lists)
-- **2026-12-12** · [Qwen3.5-0.8B joy and anger control by direct weight editing](https://github.com/shogo0x2e/weight-space-programming) (Repairing behavior)
 
 ## 🧭 Milestones
 
@@ -45,11 +45,11 @@
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
   - [Writing networks from scratch](#writing-networks-from-scratch) (12)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
-- [🦾 Robotics and Control](#-robotics-and-control) (28)
+- [🦾 Robotics and Control](#-robotics-and-control) (29)
   - [Vision-language-action models](#vision-language-action-models) (10)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
   - [RL control policies](#rl-control-policies) (14)
-  - [Autonomous driving](#autonomous-driving) (1)
+  - [Autonomous driving](#autonomous-driving) (2)
 - [🧩 Other Domains](#-other-domains) (58)
   - [Classical NLP models](#classical-nlp-models) (4)
 - [🎮 Games](#-games) (14)
@@ -687,7 +687,12 @@
 <a id="autonomous-driving"></a>
 
 <details>
-<summary><b>Autonomous driving (1)</b></summary>
+<summary><b>Autonomous driving (2)</b></summary>
+
+- **[Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363)**  
+  Coburg University; Robert Bosch GmbH · *Preprint* · 2026-12-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.19363)]  
+  An LLM agent reads and edits weights of UniAD and Qwen-Drive without gradient descent. On nuScenes, open-loop planning error falls 9%, but this does not carry over to closed-loop HUGSIM driving. Gains transfer to similar traffic types only. On a 1:6 model car, standstill starts rise from 17% to 92% of frames.
 
 - **[DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/abs/2612.16385)**  
   Nanyang Technological University; MMLab, The Chinese University of Hong Kong · *Preprint* · 2026-12-10 · `📝 preprint`  
