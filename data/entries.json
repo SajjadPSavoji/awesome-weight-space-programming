@@ -13740,5 +13740,22 @@
     "repo": "Day333/wsp-vs-grpo",
     "summary": "Code for comparing GRPO with LoRA against an LLM agent that reads weights, makes 50 forward calls and writes a gradient-free edit. Five small models are scored on GSM8K, MATH, BoolQ and ARC-Challenge, with a format-content split of strict-accuracy gains, ablations and inference-only baselines.",
     "added": "2026-12-16"
+  },
+  {
+    "id": "sensein-allineate",
+    "title": "sensein/allineate",
+    "authors": "sensein",
+    "org": "sensein",
+    "date": "2026-11-23",
+    "venue": "GitHub",
+    "category": "medical",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/sensein/allineate"
+    },
+    "repo": "sensein/allineate",
+    "summary": "Browser workbench for annotating brain light-sheet microscopy, built from a pilot of 3D volumetric transformers whose weights are written by hand, not trained. Gaussian attention, difference-of-Gaussians and max operations are wired directly. The models segment structures in multiscale OME-Zarr volumes of DANDI:000108.",
+    "added": "2026-12-16"
   }
 ]

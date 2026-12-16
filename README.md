@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-811-blue)
+![Entries](https://img.shields.io/badge/entries-812-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,6 +19,7 @@
 - **2026-12-16** · [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) (Writing networks from scratch)
 - **2026-12-16** · [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) (Reading and predicting from weights)
 - **2026-12-16** · [Day333/wsp-vs-grpo](https://github.com/Day333/wsp-vs-grpo) (Analyses and Critiques)
+- **2026-12-16** · [sensein/allineate](https://github.com/sensein/allineate) (Medical Imaging)
 - **2026-12-15** · [levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction) (Analyses and Critiques)
 - **2026-12-15** · [A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming) (Repairing behavior)
 - **2026-12-15** · [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773) (Tools, Harnesses and Agent Skills)
@@ -27,7 +28,6 @@
 - **2026-12-15** · [The Art of Weight Space Programming](https://ritik.io/blog/art-of-weight-space-programming/) (Diffusion and Generative Media Models)
 - **2026-12-14** · [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363) (Autonomous driving)
 - **2026-12-13** · [Reusing Robot Rollouts](https://github.com/jhyeong687/robot-wsp) (Vision-language-action models)
-- **2026-12-13** · [Weight-Space Programming for Dyck-2 Recognition](https://github.com/pmogrelia/Dyck-WeightSpaceProgramming) (Other Domains)
 
 ## 🧭 Milestones
 
@@ -57,7 +57,7 @@
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (3)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
 - [🧪 Other Curated Lists](#-other-curated-lists) (5)
-- [🧪 Medical Imaging](#-medical-imaging) (2)
+- [🧪 Medical Imaging](#-medical-imaging) (3)
 - [🧪 Scientific Models](#-scientific-models) (7)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (27)
@@ -1212,7 +1212,7 @@
 *Weight programming of medical and dental imaging classifiers and segmentation networks.*
 
 <details>
-<summary><b>2 entries</b></summary>
+<summary><b>3 entries</b></summary>
 
 - **[Understanding Echocardiography Foundation Models through Weight Space Programming](https://github.com/AhmedAtefAhmedAly/echo-wsp)**  
   MBZUAI · *GitHub* · 2026-12-04 · `💻 code / results`  
@@ -1223,6 +1223,11 @@
   batuhanyldz498-crypto · *GitHub* · 2026-11-24 · `💻 code / results`  
   [[Code](https://github.com/batuhanyldz498-crypto/dental-wsp)] ![GitHub stars](https://img.shields.io/github/stars/batuhanyldz498-crypto/dental-wsp?style=social)  
   Benchmark extending WSP to digital dentistry across 2D periapical, 2D panoramic and 3D CBCT imaging, with classification and 82-parameter segmentation tracks. Compares frozen LLM-written weights (K=0), random-init Adam and WSP warm-start Adam at label budgets, with position-only controls and pathway ablations. Held-out splits are sealed after one evaluation; 36 unique locked replies.
+
+- **[sensein/allineate](https://github.com/sensein/allineate)**  
+  sensein · *GitHub* · 2026-11-23 · `💻 code / results`  
+  [[Code](https://github.com/sensein/allineate)] ![GitHub stars](https://img.shields.io/github/stars/sensein/allineate?style=social)  
+  Browser workbench for annotating brain light-sheet microscopy, built from a pilot of 3D volumetric transformers whose weights are written by hand, not trained. Gaussian attention, difference-of-Gaussians and max operations are wired directly. The models segment structures in multiscale OME-Zarr volumes of DANDI:000108.
 
 </details>
 
