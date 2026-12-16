@@ -13693,5 +13693,52 @@
     "repo": "Nicolepcx/read_only_agent_weight_space_programming",
     "summary": "Tests whether a small weight edit keeps a read-only customer-support agent (LangGraph) to its role better than the system prompt alone. Models are Qwen3.5-4B and gemma-4-E4B-it. It measures attempted forbidden calls, which a policy guard blocks, with and without the edit, prompt and harness. Includes code, edits, attack episodes and run records.",
     "added": "2026-12-15"
+  },
+  {
+    "id": "kan-initialization-weight-space-programming",
+    "title": "Initializing Kolmogorov-Arnold Networks by Weight-Space Programming",
+    "authors": "Tomoyasu Shimada, Shogo Sato, Kazuhiko Murasaki, Takashi Sano",
+    "org": "NTT, Inc.",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "llm-write",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23884"
+    },
+    "summary": "An LLM sees 40 samples of a target and writes all KAN weights in one reply, without tools or gradients; standard training then starts from them. On 57 random compositions under L-BFGS, 2% of written runs end above half the constant-predictor error, versus 10% for the pykan default (exploratory).",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "llms-discover-symbolic-features-from-weights",
+    "title": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+    "authors": "Sebastian Johann Wetzel, Andreas Athenodorou, Adam Lantos",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "llm-read",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24624"
+    },
+    "summary": "An LLM examines the weights and activation functions of eight supervised classifiers and twelve unsupervised scalar embedding models and is compared with human symbolic-gradient analyses. It recovers decision boundaries, symmetry invariants and conserved quantities. It struggles with ambiguous ground truths and with several interplaying features.",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "day333-wsp-vs-grpo",
+    "title": "Day333/wsp-vs-grpo",
+    "authors": "Day333",
+    "date": "2026-11-28",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Day333/wsp-vs-grpo"
+    },
+    "repo": "Day333/wsp-vs-grpo",
+    "summary": "Code for comparing GRPO with LoRA against an LLM agent that reads weights, makes 50 forward calls and writes a gradient-free edit. Five small models are scored on GSM8K, MATH, BoolQ and ARC-Challenge, with a format-content split of strict-accuracy gains, ablations and inference-only baselines.",
+    "added": "2026-12-16"
   }
 ]

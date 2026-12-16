@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-808-blue)
+![Entries](https://img.shields.io/badge/entries-811-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,9 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-16** · [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) (Writing networks from scratch)
+- **2026-12-16** · [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) (Reading and predicting from weights)
+- **2026-12-16** · [Day333/wsp-vs-grpo](https://github.com/Day333/wsp-vs-grpo) (Analyses and Critiques)
 - **2026-12-15** · [levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction) (Analyses and Critiques)
 - **2026-12-15** · [A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming) (Repairing behavior)
 - **2026-12-15** · [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773) (Tools, Harnesses and Agent Skills)
@@ -25,9 +28,6 @@
 - **2026-12-14** · [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363) (Autonomous driving)
 - **2026-12-13** · [Reusing Robot Rollouts](https://github.com/jhyeong687/robot-wsp) (Vision-language-action models)
 - **2026-12-13** · [Weight-Space Programming for Dyck-2 Recognition](https://github.com/pmogrelia/Dyck-WeightSpaceProgramming) (Other Domains)
-- **2026-12-13** · [drdecurto/wsp-decomposition](https://github.com/drdecurto/wsp-decomposition) (Analyses and Critiques)
-- **2026-12-13** · [tomcburkart/weight-space-programming-physics-models](https://github.com/tomcburkart/weight-space-programming-physics-models) (Scientific Models)
-- **2026-12-13** · [vasanthsreeram/weight-space-lfm](https://github.com/vasanthsreeram/weight-space-lfm) (Repairing behavior)
 
 ## 🧭 Milestones
 
@@ -40,10 +40,10 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (76)
+- [💬 Language Models](#-language-models) (78)
   - [Repairing behavior](#repairing-behavior) (58)
-  - [Reading and predicting from weights](#reading-and-predicting-from-weights) (2)
-  - [Writing networks from scratch](#writing-networks-from-scratch) (12)
+  - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
+  - [Writing networks from scratch](#writing-networks-from-scratch) (13)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
 - [🦾 Robotics and Control](#-robotics-and-control) (30)
   - [Vision-language-action models](#vision-language-action-models) (10)
@@ -61,7 +61,7 @@
 - [🧪 Scientific Models](#-scientific-models) (7)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (27)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (67)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (68)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -416,7 +416,12 @@
 <a id="reading-and-predicting-from-weights"></a>
 
 <details>
-<summary><b>Reading and predicting from weights (2)</b></summary>
+<summary><b>Reading and predicting from weights (3)</b></summary>
+
+- **[LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624)**  
+  Sebastian Johann Wetzel, Andreas Athenodorou, Adam Lantos · *Preprint* · 2026-12-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.24624)]  
+  An LLM examines the weights and activation functions of eight supervised classifiers and twelve unsupervised scalar embedding models and is compared with human symbolic-gradient analyses. It recovers decision boundaries, symmetry invariants and conserved quantities. It struggles with ambiguous ground truths and with several interplaying features.
 
 - **[Can GPT-6 Astra read and write GPT-2's weights?](https://github.com/AlexBodner/wsp-scaling)**  
   Alex Bodner · *GitHub* · 2026-11-05 · `💻 code / results`  
@@ -433,7 +438,12 @@
 <a id="writing-networks-from-scratch"></a>
 
 <details>
-<summary><b>Writing networks from scratch (12)</b></summary>
+<summary><b>Writing networks from scratch (13)</b></summary>
+
+- **[Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884)**  
+  NTT, Inc. · *Preprint* · 2026-12-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.23884)]  
+  An LLM sees 40 samples of a target and writes all KAN weights in one reply, without tools or gradients; standard training then starts from them. On 57 random compositions under L-BFGS, 2% of written runs end above half the constant-predictor error, versus 10% for the pykan default (exploratory).
 
 - **[Cellular Weight-Space Programming: 115 Numbers Find Every Shortest Path in Any Maze](https://comp-minds-research.onrender.com/maze/maze.html)**  
   ibiLAB, Luleå University of Technology · *GitHub* · 2026-11-25 · `💻 code / results`  
@@ -1543,7 +1553,7 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>67 entries</b></summary>
+<summary><b>68 entries</b></summary>
 
 - **[levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction)**  
   levenluo · *GitHub* · 2026-12-15 · `💻 code / results`  
@@ -1614,6 +1624,11 @@
   Shawn-Son · *GitHub* · 2026-11-28 · `💻 code / results`  
   [[Code](https://github.com/Shawn-Son/wsp-claude-math-coding)] ![GitHub stars](https://img.shields.io/github/stars/Shawn-Son/wsp-claude-math-coding?style=social)  
   Sonnet 5.5, Opus 5.5 and Fable 5.2 edit Qwen3.5-0.8B weights with no gradients, using ten forward passes. MATH-500 rises from 7.6% to 33.9%, 34.3% and 54.1%, and a second seed agrees within 2 points. Almost all of the gain comes from answers that now finish (finished share goes from 7.5% to 35–68%). HumanEval+ gains did not replicate.
+
+- **[Day333/wsp-vs-grpo](https://github.com/Day333/wsp-vs-grpo)**  
+  Day333 · *GitHub* · 2026-11-28 · `💻 code / results`  
+  [[Code](https://github.com/Day333/wsp-vs-grpo)] ![GitHub stars](https://img.shields.io/github/stars/Day333/wsp-vs-grpo?style=social)  
+  Code for comparing GRPO with LoRA against an LLM agent that reads weights, makes 50 forward calls and writes a gradient-free edit. Five small models are scored on GSM8K, MATH, BoolQ and ARC-Challenge, with a format-content split of strict-accuracy gains, ablations and inference-only baselines.
 
 - **[Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries](https://arxiv.org/abs/2611.34612)**  
   Lin Yao · *Preprint* · 2026-11-25 · `📝 preprint`  
