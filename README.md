@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-816-blue)
+![Entries](https://img.shields.io/badge/entries-817-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@
 
 - **2026-12-17** · [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872) (Analyses and Critiques)
 - **2026-12-17** · [jonleinena/taladro](https://github.com/jonleinena/taladro) (Other Domains)
+- **2026-12-17** · [Weight Space Lab](https://github.com/yusufcakmak/weight-space-lab) (Repairing behavior)
 - **2026-12-16** · [noahclarkt/model-space-programming](https://github.com/noahclarkt/model-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-16** · [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) (Writing networks from scratch)
 - **2026-12-16** · [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) (Reading and predicting from weights)
@@ -27,7 +28,6 @@
 - **2026-12-15** · [A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming) (Repairing behavior)
 - **2026-12-15** · [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773) (Tools, Harnesses and Agent Skills)
 - **2026-12-15** · [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586) (RL control policies)
-- **2026-12-15** · [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369) (Scientific Models)
 
 ## 🧭 Milestones
 
@@ -40,8 +40,8 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (78)
-  - [Repairing behavior](#repairing-behavior) (58)
+- [💬 Language Models](#-language-models) (79)
+  - [Repairing behavior](#repairing-behavior) (59)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
   - [Writing networks from scratch](#writing-networks-from-scratch) (13)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
@@ -119,12 +119,17 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (58)</b></summary>
+<summary><b>Repairing behavior (59)</b></summary>
 
 - **[A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming)**  
   Nicolepcx · *GitHub* · 2026-12-15 · `💻 code / results`  
   [[Code](https://github.com/Nicolepcx/read_only_agent_weight_space_programming)] ![GitHub stars](https://img.shields.io/github/stars/Nicolepcx/read_only_agent_weight_space_programming?style=social)  
   Tests whether a small weight edit keeps a read-only customer-support agent (LangGraph) to its role better than the system prompt alone. Models are Qwen3.5-4B and gemma-4-E4B-it. It measures attempted forbidden calls, which a policy guard blocks, with and without the edit, prompt and harness. Includes code, edits, attack episodes and run records.
+
+- **[Weight Space Lab](https://github.com/yusufcakmak/weight-space-lab)**  
+  Yusuf Çakmak · *GitHub* · 2026-12-14 · `💻 code / results`  
+  [[Code](https://github.com/yusufcakmak/weight-space-lab)] [[Project](https://yusufcakmak.github.io/weight-space-lab/)] ![GitHub stars](https://img.shields.io/github/stars/yusufcakmak/weight-space-lab?style=social)  
+  Independent experiments on reversible weight edits, activation steering and predicting edit side effects in language models. Span52 on Qwen3-8B: 99 of 104 target questions correct, and the external selector left all 52 controls untouched. A dictionary given the same selections also scored 104 of 104. Removing the Atlas Margin edit restored the original tokens on all 144 prompts.
 
 - **[vasanthsreeram/weight-space-lfm](https://github.com/vasanthsreeram/weight-space-lfm)**  
   vasanthsreeram · *GitHub* · 2026-12-13 · `💻 code / results`  

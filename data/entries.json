@@ -13822,5 +13822,22 @@
     "repo": "jonleinena/taladro",
     "summary": "Parallel Codex agents in Modal Sandboxes edit YOLOv9-s and RF-DETR-n weights directly, without gradient training, and hill-climb COCO mAP. Measured val2017 baselines are 0.4639 and 0.4803. Dev mAP50-95 for YOLOv9-s rose from 0.56664 to 0.56855 (+0.0019) in the best run.",
     "added": "2026-12-17"
+  },
+  {
+    "id": "weight-space-lab",
+    "title": "Weight Space Lab",
+    "authors": "Yusuf Çakmak",
+    "date": "2026-12-14",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/yusufcakmak/weight-space-lab",
+      "project": "https://yusufcakmak.github.io/weight-space-lab/"
+    },
+    "repo": "yusufcakmak/weight-space-lab",
+    "summary": "Independent experiments on reversible weight edits, activation steering and predicting edit side effects in language models. Span52 on Qwen3-8B: 99 of 104 target questions correct, and the external selector left all 52 controls untouched. A dictionary given the same selections also scored 104 of 104. Removing the Atlas Margin edit restored the original tokens on all 144 prompts.",
+    "added": "2026-12-17"
   }
 ]
