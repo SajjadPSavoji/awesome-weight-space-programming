@@ -13773,5 +13773,54 @@
     "repo": "noahclarkt/model-space-programming",
     "summary": "Independent research framework for LLM-driven weight editing without gradients. It includes a weight-editing sandbox (load, edit, snapshot, verify, revert), hash-verified reversible edits, exit-integrity audits and counterfactual replay. A blind discovery experiment on Qwen3.5-0.8B is active. The README reports bit-exact reconstruction of edit diffs and 100% matched McNemar summaries.",
     "added": "2026-12-16"
+  },
+  {
+    "id": "can-wsp-replace-grpo-llm-post-training",
+    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+    "authors": "Kuiye Ding, Zhen Huang, Han Chen, Ying Zhang, et al.",
+    "org": "University of Technology Sydney",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.25872",
+      "project": "https://day333.github.io/wsp-vs-grpo"
+    },
+    "summary": "Compares WSP with GRPO under a matched protocol across language models and four reasoning benchmarks, using a Format-Content Split. On questions with a parsed base answer, WSP improves one of 20 settings and GRPO improves 12. Gains come mostly from rescaling one or two token embeddings and match constrained decoding.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "softwarewrighter-x-etal-wsp",
+    "title": "softwarewrighter/X_eTaL-WSP",
+    "authors": "softwarewrighter",
+    "date": "2026-12-16",
+    "venue": "GitHub",
+    "category": "found-surgery",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/softwarewrighter/X_eTaL-WSP"
+    },
+    "repo": "softwarewrighter/X_eTaL-WSP",
+    "summary": "Independent implementation of forward-only weight-space programming in the X_eTaL array language, with no language model editing. It finds a damaged weight matrix, repairs it, keeps the repair only if it gains on held-out data. On a 50K-weight model it repaired 8 of 13 hidden faults to within a point.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "taladro-detector-weight-editing",
+    "title": "jonleinena/taladro",
+    "authors": "jonleinena",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "other",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jonleinena/taladro"
+    },
+    "repo": "jonleinena/taladro",
+    "summary": "Parallel Codex agents in Modal Sandboxes edit YOLOv9-s and RF-DETR-n weights directly, without gradient training, and hill-climb COCO mAP. Measured val2017 baselines are 0.4639 and 0.4803. Dev mAP50-95 for YOLOv9-s rose from 0.56664 to 0.56855 (+0.0019) in the best run.",
+    "added": "2026-12-17"
   }
 ]

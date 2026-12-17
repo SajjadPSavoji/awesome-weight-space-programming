@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-813-blue)
+![Entries](https://img.shields.io/badge/entries-816-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,8 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-17** · [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872) (Analyses and Critiques)
+- **2026-12-17** · [jonleinena/taladro](https://github.com/jonleinena/taladro) (Other Domains)
 - **2026-12-16** · [noahclarkt/model-space-programming](https://github.com/noahclarkt/model-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-16** · [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) (Writing networks from scratch)
 - **2026-12-16** · [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) (Reading and predicting from weights)
@@ -26,8 +28,6 @@
 - **2026-12-15** · [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773) (Tools, Harnesses and Agent Skills)
 - **2026-12-15** · [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586) (RL control policies)
 - **2026-12-15** · [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369) (Scientific Models)
-- **2026-12-15** · [The Art of Weight Space Programming](https://ritik.io/blog/art-of-weight-space-programming/) (Diffusion and Generative Media Models)
-- **2026-12-14** · [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363) (Autonomous driving)
 
 ## 🧭 Milestones
 
@@ -50,7 +50,7 @@
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
   - [RL control policies](#rl-control-policies) (15)
   - [Autonomous driving](#autonomous-driving) (2)
-- [🧩 Other Domains](#-other-domains) (58)
+- [🧩 Other Domains](#-other-domains) (59)
   - [Classical NLP models](#classical-nlp-models) (4)
 - [🎮 Games](#-games) (14)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
@@ -61,11 +61,11 @@
 - [🧪 Scientific Models](#-scientific-models) (7)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (28)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (68)
-- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (69)
+- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (193)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
-  - [Weight surgery and pruning](#weight-surgery-and-pruning) (13)
+  - [Weight surgery and pruning](#weight-surgery-and-pruning) (14)
   - [Fast weights and self-modifying networks](#fast-weights-and-self-modifying-networks) (11)
   - [Neuroevolution and gradient-free weight search](#neuroevolution-and-gradient-free-weight-search) (12)
   - [Hypernetworks and weight generation](#hypernetworks-and-weight-generation) (12)
@@ -726,7 +726,12 @@
 *Classifiers, small decision networks and anything else.*
 
 <details>
-<summary><b>General (54)</b></summary>
+<summary><b>General (55)</b></summary>
+
+- **[jonleinena/taladro](https://github.com/jonleinena/taladro)**  
+  jonleinena · *GitHub* · 2026-12-15 · `💻 code / results`  
+  [[Code](https://github.com/jonleinena/taladro)] ![GitHub stars](https://img.shields.io/github/stars/jonleinena/taladro?style=social)  
+  Parallel Codex agents in Modal Sandboxes edit YOLOv9-s and RF-DETR-n weights directly, without gradient training, and hill-climb COCO mAP. Measured val2017 baselines are 0.4639 and 0.4803. Dev mAP50-95 for YOLOv9-s rose from 0.56664 to 0.56855 (+0.0019) in the best run.
 
 - **[Weight-Space Programming for Dyck-2 Recognition](https://github.com/pmogrelia/Dyck-WeightSpaceProgramming)**  
   Paz Mogrelia, Tejas Mani, Daniel Ahossou, Max Xu · *GitHub* · 2026-12-13 · `💻 code / results`  
@@ -1563,7 +1568,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>68 entries</b></summary>
+<summary><b>69 entries</b></summary>
+
+- **[Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872)**  
+  University of Technology Sydney · *Preprint* · 2026-12-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.25872)] [[Project](https://day333.github.io/wsp-vs-grpo)]  
+  Compares WSP with GRPO under a matched protocol across language models and four reasoning benchmarks, using a Format-Content Split. On questions with a parsed base answer, WSP improves one of 20 settings and GRPO improves 12. Gains come mostly from rescaling one or two token embeddings and match constrained decoding.
 
 - **[levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction)**  
   levenluo · *GitHub* · 2026-12-15 · `💻 code / results`  
@@ -2078,7 +2088,7 @@
 <a id="weight-surgery-and-pruning"></a>
 
 <details>
-<summary><b>Weight surgery and pruning (13)</b></summary>
+<summary><b>Weight surgery and pruning (14)</b></summary>
 
 - **[Skeletonization: A technique for trimming the fat from a network via relevance assessment](https://proceedings.neurips.cc/paper_files/paper/1988/hash/07e1cd7dca89a1678042477183b7ac3f-Abstract.html)**  
   U. Colorado Boulder · *NIPS 1988* · 1989 · `📄 peer-reviewed` · 540 citations (OA)  
@@ -2144,6 +2154,11 @@
   CMU, Meta AI, Bosch Center for AI · *ICLR 2024* · 2023-06 · `📄 peer-reviewed` · 1.1k citations (S2)  
   [[Paper](https://arxiv.org/abs/2306.11695)] [[Code](https://github.com/locuslab/wanda)] ![GitHub stars](https://img.shields.io/github/stars/locuslab/wanda?style=social)  
   Prunes pretrained LLMs by weight magnitude multiplied by input activation on a per-output basis. Requires no retraining or weight update, and is evaluated on LLaMA and LLaMA-2 against magnitude pruning.
+
+- **[softwarewrighter/X_eTaL-WSP](https://github.com/softwarewrighter/X_eTaL-WSP)**  
+  softwarewrighter · *GitHub* · 2026-12-16 · `💻 code / results`  
+  [[Code](https://github.com/softwarewrighter/X_eTaL-WSP)] ![GitHub stars](https://img.shields.io/github/stars/softwarewrighter/X_eTaL-WSP?style=social)  
+  Independent implementation of forward-only weight-space programming in the X_eTaL array language, with no language model editing. It finds a damaged weight matrix, repairs it, keeps the repair only if it gains on held-out data. On a 50K-weight model it repaired 8 of 13 hidden faults to within a point.
 
 </details>
 
