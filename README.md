@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-812-blue)
+![Entries](https://img.shields.io/badge/entries-813-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-16** · [noahclarkt/model-space-programming](https://github.com/noahclarkt/model-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-16** · [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) (Writing networks from scratch)
 - **2026-12-16** · [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) (Reading and predicting from weights)
 - **2026-12-16** · [Day333/wsp-vs-grpo](https://github.com/Day333/wsp-vs-grpo) (Analyses and Critiques)
@@ -27,7 +28,6 @@
 - **2026-12-15** · [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369) (Scientific Models)
 - **2026-12-15** · [The Art of Weight Space Programming](https://ritik.io/blog/art-of-weight-space-programming/) (Diffusion and Generative Media Models)
 - **2026-12-14** · [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363) (Autonomous driving)
-- **2026-12-13** · [Reusing Robot Rollouts](https://github.com/jhyeong687/robot-wsp) (Vision-language-action models)
 
 ## 🧭 Milestones
 
@@ -60,7 +60,7 @@
 - [🧪 Medical Imaging](#-medical-imaging) (3)
 - [🧪 Scientific Models](#-scientific-models) (7)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (27)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (28)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (68)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (192)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
@@ -1414,7 +1414,12 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>27 entries</b></summary>
+<summary><b>28 entries</b></summary>
+
+- **[noahclarkt/model-space-programming](https://github.com/noahclarkt/model-space-programming)**  
+  noahclarkt · *GitHub* · 2026-12-16 · `💻 code / results`  
+  [[Code](https://github.com/noahclarkt/model-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/noahclarkt/model-space-programming?style=social)  
+  Independent research framework for LLM-driven weight editing without gradients. It includes a weight-editing sandbox (load, edit, snapshot, verify, revert), hash-verified reversible edits, exit-integrity audits and counterfactual replay. A blind discovery experiment on Qwen3.5-0.8B is active. The README reports bit-exact reconstruction of edit diffs and 100% matched McNemar summaries.
 
 - **[Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773)**  
   Chandrahas Aroori, Kirah Sapong · *Preprint* · 2026-12-14 · `📝 preprint`  

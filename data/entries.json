@@ -13757,5 +13757,21 @@
     "repo": "sensein/allineate",
     "summary": "Browser workbench for annotating brain light-sheet microscopy, built from a pilot of 3D volumetric transformers whose weights are written by hand, not trained. Gaussian attention, difference-of-Gaussians and max operations are wired directly. The models segment structures in multiscale OME-Zarr volumes of DANDI:000108.",
     "added": "2026-12-16"
+  },
+  {
+    "id": "noahclarkt-model-space-programming",
+    "title": "noahclarkt/model-space-programming",
+    "authors": "noahclarkt",
+    "date": "2026-12-16",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/noahclarkt/model-space-programming"
+    },
+    "repo": "noahclarkt/model-space-programming",
+    "summary": "Independent research framework for LLM-driven weight editing without gradients. It includes a weight-editing sandbox (load, edit, snapshot, verify, revert), hash-verified reversible edits, exit-integrity audits and counterfactual replay. A blind discovery experiment on Qwen3.5-0.8B is active. The README reports bit-exact reconstruction of edit diffs and 100% matched McNemar summaries.",
+    "added": "2026-12-16"
   }
 ]
