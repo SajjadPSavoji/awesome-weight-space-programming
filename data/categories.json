@@ -66,6 +66,10 @@
       {
         "id": "other-nlp",
         "title": "Classical NLP models"
+      },
+      {
+        "id": "other-har",
+        "title": "Wearable activity recognition"
       }
     ]
   },

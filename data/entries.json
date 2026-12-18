@@ -13871,5 +13871,69 @@
     "repo": "MosesSymeonidis/from-code-to-weights",
     "summary": "LLM agents build fixed-weight neural circuits (attention-based and affine-ReLU) that reproduce three deterministic cloud workload-placement algorithms, with no gradient training. The repo compares five construction methods. It includes correctness validation against reference implementations and CPU/GPU performance benchmarking.",
     "added": "2026-12-17"
+  },
+  {
+    "id": "wisp-dexterous-manipulation",
+    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+    "authors": "Ziqian Wang, Haoyang Wu, Fan Yang, Dmitry Berenson",
+    "org": "University of Michigan; Samsung Research America",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "robotics-rl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29333"
+    },
+    "summary": "A VLM designs a small neural network and writes its weights from scratch to control a dexterous hand from joint and tactile feedback. It revises the policy between rollouts using camera images and sensor traces, without gradients. In simulation, success was within 2.5 percentage points of PPO on three tasks, using at most 32 rollouts. On hardware, six tasks took 2-13 rollouts.",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "beyond-training-har-wsp",
+    "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+    "authors": "Lorenzo Calisti, Leonardo Bigelli, Emanuele Lattanzi",
+    "org": "University of Urbino",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "other-har",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29121"
+    },
+    "summary": "Three Claude models (Haiku, Sonnet, Opus) assign the weights and biases of a zero-initialized 1D CNN on four wearable HAR datasets, with a progressive protocol of added information. Opus averages 41.5% accuracy from prior knowledge alone, 66.1% with feedback, and 79%-81% on three datasets at the end. Supervised training outperforms WSP on all datasets, even with 10 percent of the training data.",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "wsp-reusable-representations-har",
+    "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+    "authors": "Civitarese Gabriele",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "other-har",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.28354"
+    },
+    "summary": "An LLM programs neural HAR encoders from domain knowledge across seven architectures, six wearable datasets and five label budgets. Six of seven programmed encoders beat matched random initialization under nonlinear probing. With ten labeled windows per class, iSPLInception gains 26.89 macro-F1 points over random initialization and 4.21 over self-supervised pre-training. Weight permutation controls show the weight organization matters.",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "wsp-cu-dm",
+    "title": "gogoymh/wsp-cu-dm: Weight-Space Programming for Computer-Use Decision Models",
+    "authors": "gogoymh",
+    "date": "2026-12-18",
+    "venue": "GitHub",
+    "category": "other",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/gogoymh/wsp-cu-dm",
+      "model": "https://huggingface.co/preconquer/computer-use-2b-v1"
+    },
+    "repo": "gogoymh/wsp-cu-dm",
+    "summary": "Rust engine for a local 2B UI action-selection model. It applies fine-tuning or agent-written weight edits through one holdout gate with rollback. Like-for-like, computer-use-2b-v1 adds +3.14 points on one-pass selection over d3.1-nano and shows no significant gain with verification on. An earlier +11.52 point margin was retracted (−0.10 pp one-pass).",
+    "added": "2026-12-18"
   }
 ]

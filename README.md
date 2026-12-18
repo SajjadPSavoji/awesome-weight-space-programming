@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-819-blue)
+![Entries](https://img.shields.io/badge/entries-823-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,10 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-18** · [gogoymh/wsp-cu-dm: Weight-Space Programming for Computer-Use Decision Models](https://github.com/gogoymh/wsp-cu-dm) (Other Domains)
+- **2026-12-18** · [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333) (RL control policies)
+- **2026-12-18** · [Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs](https://arxiv.org/abs/2612.29121) (Wearable activity recognition)
+- **2026-12-18** · [Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition](https://arxiv.org/abs/2612.28354) (Wearable activity recognition)
 - **2026-12-17** · [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872) (Analyses and Critiques)
 - **2026-12-17** · [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474) (Benchmarks and Evaluations)
 - **2026-12-17** · [jonleinena/taladro](https://github.com/jonleinena/taladro) (Other Domains)
@@ -24,10 +28,6 @@
 - **2026-12-16** · [noahclarkt/model-space-programming](https://github.com/noahclarkt/model-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-16** · [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) (Writing networks from scratch)
 - **2026-12-16** · [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) (Reading and predicting from weights)
-- **2026-12-16** · [Day333/wsp-vs-grpo](https://github.com/Day333/wsp-vs-grpo) (Analyses and Critiques)
-- **2026-12-16** · [sensein/allineate](https://github.com/sensein/allineate) (Medical Imaging)
-- **2026-12-15** · [levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction) (Analyses and Critiques)
-- **2026-12-15** · [A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming) (Repairing behavior)
 
 ## 🧭 Milestones
 
@@ -45,13 +45,14 @@
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
   - [Writing networks from scratch](#writing-networks-from-scratch) (14)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
-- [🦾 Robotics and Control](#-robotics-and-control) (30)
+- [🦾 Robotics and Control](#-robotics-and-control) (31)
   - [Vision-language-action models](#vision-language-action-models) (10)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
-  - [RL control policies](#rl-control-policies) (15)
+  - [RL control policies](#rl-control-policies) (16)
   - [Autonomous driving](#autonomous-driving) (2)
-- [🧩 Other Domains](#-other-domains) (59)
+- [🧩 Other Domains](#-other-domains) (62)
   - [Classical NLP models](#classical-nlp-models) (4)
+  - [Wearable activity recognition](#wearable-activity-recognition) (2)
 - [🎮 Games](#-games) (14)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (3)
@@ -635,7 +636,12 @@
 <a id="rl-control-policies"></a>
 
 <details>
-<summary><b>RL control policies (15)</b></summary>
+<summary><b>RL control policies (16)</b></summary>
+
+- **[WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333)**  
+  University of Michigan; Samsung Research America · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.29333)]  
+  A VLM designs a small neural network and writes its weights from scratch to control a dexterous hand from joint and tactile feedback. It revises the policy between rollouts using camera images and sensor traces, without gradients. In simulation, success was within 2.5 percentage points of PPO on three tasks, using at most 32 rollouts. On hardware, six tasks took 2-13 rollouts.
 
 - **[AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586)**  
   Ningning Jiang, Jifeng Hu, Hechang Chen · *Preprint* · 2026-12-14 · `📝 preprint`  
@@ -736,7 +742,12 @@
 *Classifiers, small decision networks and anything else.*
 
 <details>
-<summary><b>General (55)</b></summary>
+<summary><b>General (56)</b></summary>
+
+- **[gogoymh/wsp-cu-dm: Weight-Space Programming for Computer-Use Decision Models](https://github.com/gogoymh/wsp-cu-dm)**  
+  gogoymh · *GitHub* · 2026-12-18 · `💻 code / results`  
+  [[Code](https://github.com/gogoymh/wsp-cu-dm)] [[Model](https://huggingface.co/preconquer/computer-use-2b-v1)] ![GitHub stars](https://img.shields.io/github/stars/gogoymh/wsp-cu-dm?style=social)  
+  Rust engine for a local 2B UI action-selection model. It applies fine-tuning or agent-written weight edits through one holdout gate with rollback. Like-for-like, computer-use-2b-v1 adds +3.14 points on one-pass selection over d3.1-nano and shows no significant gain with verification on. An earlier +11.52 point margin was retracted (−0.10 pp one-pass).
 
 - **[jonleinena/taladro](https://github.com/jonleinena/taladro)**  
   jonleinena · *GitHub* · 2026-12-15 · `💻 code / results`  
@@ -1039,6 +1050,23 @@
   AryaGPT2022 · *GitHub* · 2026-11-09 · `💻 code / results`  
   [[Code](https://github.com/AryaGPT2022/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/AryaGPT2022/weight-space-programming?style=social)  
   Applies weight-space programming to the BERT cross-encoder ms-marco-MiniLM-L-6-v2 used as a RAG reranker. Claude Opus 5.5 in Claude Code reads the weights and runs the network for at most 25 forward passes. It writes edits such as pruning, layer drop and direction projection, with no gradients. Evaluated on MS MARCO and BEIR with an audit script and data-free baselines.
+
+</details>
+
+<a id="wearable-activity-recognition"></a>
+
+<details>
+<summary><b>Wearable activity recognition (2)</b></summary>
+
+- **[Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs](https://arxiv.org/abs/2612.29121)**  
+  University of Urbino · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.29121)]  
+  Three Claude models (Haiku, Sonnet, Opus) assign the weights and biases of a zero-initialized 1D CNN on four wearable HAR datasets, with a progressive protocol of added information. Opus averages 41.5% accuracy from prior knowledge alone, 66.1% with feedback, and 79%-81% on three datasets at the end. Supervised training outperforms WSP on all datasets, even with 10 percent of the training data.
+
+- **[Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition](https://arxiv.org/abs/2612.28354)**  
+  Civitarese Gabriele · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.28354)]  
+  An LLM programs neural HAR encoders from domain knowledge across seven architectures, six wearable datasets and five label budgets. Six of seven programmed encoders beat matched random initialization under nonlinear probing. With ten labeled windows per class, iSPLInception gains 26.89 macro-F1 points over random initialization and 4.21 over self-supervised pre-training. Weight permutation controls show the weight organization matters.
 
 </details>
 
