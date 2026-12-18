@@ -13935,5 +13935,23 @@
     "repo": "gogoymh/wsp-cu-dm",
     "summary": "Rust engine for a local 2B UI action-selection model. It applies fine-tuning or agent-written weight edits through one holdout gate with rollback. Like-for-like, computer-use-2b-v1 adds +3.14 points on one-pass selection over d3.1-nano and shows no significant gain with verification on. An earlier +11.52 point margin was retracted (−0.10 pp one-pass).",
     "added": "2026-12-18"
+  },
+  {
+    "id": "certified-iwsp-e2m1-lean4",
+    "title": "Certified Weight-Space Programming in Hardware-Native E2M1 (NVFP4): Exact Dyck-1, Arbitrary-Length Binary Addition, and 4-Axis Real-Weight Minimality in Pure Lean 4.37.0",
+    "authors": "Keven Crick",
+    "date": "2026-12-18",
+    "venue": "GitHub",
+    "category": "found-compiled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Keven-Crick/certified-iwsp-e2m1-lean4",
+      "paper": "https://doi.org/10.5281/zenodo.25392967",
+      "project": "https://kevencrick.com/p/certified-iwsp-e2m1-lean4/"
+    },
+    "repo": "Keven-Crick/certified-iwsp-e2m1-lean4",
+    "summary": "Lean 4 proofs for two fixed transformer parameter tables with coefficients in the E2M1 alphabet. A 2-layer Dyck-1 recognizer (38 slots, 15 nonzero) and a 1-layer binary adder (30 slots, 16 nonzero) are proved exact at every positive input length. Matching lower bounds are proved under stated model classes. No hardware run is certified.",
+    "added": "2026-12-18"
   }
 ]

@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-823-blue)
+![Entries](https://img.shields.io/badge/entries-824-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -63,8 +63,8 @@
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (26)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (28)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (69)
-- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (193)
-  - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (18)
+- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (194)
+  - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
   - [Weight surgery and pruning](#weight-surgery-and-pruning) (14)
   - [Fast weights and self-modifying networks](#fast-weights-and-self-modifying-networks) (11)
@@ -1967,7 +1967,7 @@
 <a id="hand-set-and-compiled-weights"></a>
 
 <details>
-<summary><b>Hand-set and compiled weights (18)</b></summary>
+<summary><b>Hand-set and compiled weights (19)</b></summary>
 
 - **[A logical calculus of the ideas immanent in nervous activity](https://doi.org/10.1007/BF02478259)**  
   U. Illinois College of Medicine / U. Chicago · *Bulletin of Mathematical Biophysics* · 1943 · `📄 peer-reviewed` · 18.6k citations (OA)  
@@ -2058,6 +2058,11 @@
   zkwasm · *GitHub* · 2026-11-21 · `💻 code / results`  
   [[Code](https://github.com/zkwasm/in-weight-os-wsp)] [[Model](https://huggingface.co/masstensor/Qwen3-8B-InWeight-OS)] ![GitHub stars](https://img.shields.io/github/stars/zkwasm/in-weight-os-wsp?style=social)  
   Compiles post-training skills (safety, tool calling, System-1/System-2 routing) into disjoint banks of dormant SwiGLU channels in the terminal MLP of Qwen3-8B and Llama-3.1-8B-Instruct. Closed-form solver, 0 gradient steps, 51-57 neurons (~0.014% of parameters). Compared against SFT, continual SFT, Task Arithmetic and TIES-Merging.
+
+- **[Certified Weight-Space Programming in Hardware-Native E2M1 (NVFP4): Exact Dyck-1, Arbitrary-Length Binary Addition, and 4-Axis Real-Weight Minimality in Pure Lean 4.37.0](https://doi.org/10.5281/zenodo.25392967)**  
+  Keven Crick · *GitHub* · 2026-12-18 · `💻 code / results`  
+  [[Paper](https://doi.org/10.5281/zenodo.25392967)] [[Code](https://github.com/Keven-Crick/certified-iwsp-e2m1-lean4)] [[Project](https://kevencrick.com/p/certified-iwsp-e2m1-lean4/)] ![GitHub stars](https://img.shields.io/github/stars/Keven-Crick/certified-iwsp-e2m1-lean4?style=social)  
+  Lean 4 proofs for two fixed transformer parameter tables with coefficients in the E2M1 alphabet. A 2-layer Dyck-1 recognizer (38 slots, 15 nonzero) and a 1-layer binary adder (30 slots, 16 nonzero) are proved exact at every positive input length. Matching lower bounds are proved under stated model classes. No hardware run is certified.
 
 </details>
 
