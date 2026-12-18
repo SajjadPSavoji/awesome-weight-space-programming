@@ -13839,5 +13839,37 @@
     "repo": "yusufcakmak/weight-space-lab",
     "summary": "Independent experiments on reversible weight edits, activation steering and predicting edit side effects in language models. Span52 on Qwen3-8B: 99 of 104 target questions correct, and the external selector left all 52 controls untouched. A dictionary given the same selections also scored 104 of 104. Removing the Atlas Margin edit restored the original tokens on all 144 prompts.",
     "added": "2026-12-17"
+  },
+  {
+    "id": "tool-use-reasoning-key-wsp-open-weight-llms",
+    "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+    "authors": "Martin Krüger, David Exler, Markus Reischl, Mark Schutera",
+    "org": "Karlsruhe Institute of Technology (KIT)",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27474"
+    },
+    "summary": "Assesses weight-space programming in 14 open-weight LLMs (30B to 550B parameters) on network understanding, repairing and writing tasks. No model performs well across all tasks. Offloading parts of the evaluation to external tools improves performance. Reasoning-finetuned models do well given a large token budget.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "from-code-to-weights",
+    "title": "MosesSymeonidis/from-code-to-weights",
+    "authors": "MosesSymeonidis",
+    "date": "2026-12-14",
+    "venue": "GitHub",
+    "category": "llm-write",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/MosesSymeonidis/from-code-to-weights"
+    },
+    "repo": "MosesSymeonidis/from-code-to-weights",
+    "summary": "LLM agents build fixed-weight neural circuits (attention-based and affine-ReLU) that reproduce three deterministic cloud workload-placement algorithms, with no gradient training. The repo compares five construction methods. It includes correctness validation against reference implementations and CPU/GPU performance benchmarking.",
+    "added": "2026-12-17"
   }
 ]

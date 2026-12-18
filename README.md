@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-817-blue)
+![Entries](https://img.shields.io/badge/entries-819-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,8 +17,10 @@
 ## 🔥 Recently Added
 
 - **2026-12-17** · [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872) (Analyses and Critiques)
+- **2026-12-17** · [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474) (Benchmarks and Evaluations)
 - **2026-12-17** · [jonleinena/taladro](https://github.com/jonleinena/taladro) (Other Domains)
 - **2026-12-17** · [Weight Space Lab](https://github.com/yusufcakmak/weight-space-lab) (Repairing behavior)
+- **2026-12-17** · [MosesSymeonidis/from-code-to-weights](https://github.com/MosesSymeonidis/from-code-to-weights) (Writing networks from scratch)
 - **2026-12-16** · [noahclarkt/model-space-programming](https://github.com/noahclarkt/model-space-programming) (Tools, Harnesses and Agent Skills)
 - **2026-12-16** · [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) (Writing networks from scratch)
 - **2026-12-16** · [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) (Reading and predicting from weights)
@@ -26,8 +28,6 @@
 - **2026-12-16** · [sensein/allineate](https://github.com/sensein/allineate) (Medical Imaging)
 - **2026-12-15** · [levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction) (Analyses and Critiques)
 - **2026-12-15** · [A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming) (Repairing behavior)
-- **2026-12-15** · [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773) (Tools, Harnesses and Agent Skills)
-- **2026-12-15** · [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586) (RL control policies)
 
 ## 🧭 Milestones
 
@@ -40,10 +40,10 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (79)
+- [💬 Language Models](#-language-models) (80)
   - [Repairing behavior](#repairing-behavior) (59)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
-  - [Writing networks from scratch](#writing-networks-from-scratch) (13)
+  - [Writing networks from scratch](#writing-networks-from-scratch) (14)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (4)
 - [🦾 Robotics and Control](#-robotics-and-control) (30)
   - [Vision-language-action models](#vision-language-action-models) (10)
@@ -59,7 +59,7 @@
 - [🧪 Other Curated Lists](#-other-curated-lists) (5)
 - [🧪 Medical Imaging](#-medical-imaging) (3)
 - [🧪 Scientific Models](#-scientific-models) (7)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (25)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (26)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (28)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (69)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (193)
@@ -443,12 +443,17 @@
 <a id="writing-networks-from-scratch"></a>
 
 <details>
-<summary><b>Writing networks from scratch (13)</b></summary>
+<summary><b>Writing networks from scratch (14)</b></summary>
 
 - **[Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884)**  
   NTT, Inc. · *Preprint* · 2026-12-15 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.23884)]  
   An LLM sees 40 samples of a target and writes all KAN weights in one reply, without tools or gradients; standard training then starts from them. On 57 random compositions under L-BFGS, 2% of written runs end above half the constant-predictor error, versus 10% for the pykan default (exploratory).
+
+- **[MosesSymeonidis/from-code-to-weights](https://github.com/MosesSymeonidis/from-code-to-weights)**  
+  MosesSymeonidis · *GitHub* · 2026-12-14 · `💻 code / results`  
+  [[Code](https://github.com/MosesSymeonidis/from-code-to-weights)] ![GitHub stars](https://img.shields.io/github/stars/MosesSymeonidis/from-code-to-weights?style=social)  
+  LLM agents build fixed-weight neural circuits (attention-based and affine-ReLU) that reproduce three deterministic cloud workload-placement algorithms, with no gradient training. The repo compares five construction methods. It includes correctness validation against reference implementations and CPU/GPU performance benchmarking.
 
 - **[Cellular Weight-Space Programming: 115 Numbers Find Every Shortest Path in Any Maze](https://comp-minds-research.onrender.com/maze/maze.html)**  
   ibiLAB, Luleå University of Technology · *GitHub* · 2026-11-25 · `💻 code / results`  
@@ -1290,7 +1295,12 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>25 entries</b></summary>
+<summary><b>26 entries</b></summary>
+
+- **[Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)**  
+  Karlsruhe Institute of Technology (KIT) · *Preprint* · 2026-12-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.27474)]  
+  Assesses weight-space programming in 14 open-weight LLMs (30B to 550B parameters) on network understanding, repairing and writing tasks. No model performs well across all tasks. Offloading parts of the evaluation to external tools improves performance. Reasoning-finetuned models do well given a large token budget.
 
 - **[AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](https://arxiv.org/abs/2612.06726)**  
   Chi Liu, Xin Chen, Yuchuan Weng, Fangbo Tu, et al. · *Preprint* · 2026-12-04 · `📝 preprint`  
