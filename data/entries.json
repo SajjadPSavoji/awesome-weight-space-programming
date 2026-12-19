@@ -13953,5 +13953,21 @@
     "repo": "Keven-Crick/certified-iwsp-e2m1-lean4",
     "summary": "Lean 4 proofs for two fixed transformer parameter tables with coefficients in the E2M1 alphabet. A 2-layer Dyck-1 recognizer (38 slots, 15 nonzero) and a 1-layer binary adder (30 slots, 16 nonzero) are proved exact at every positive input length. Matching lower bounds are proved under stated model classes. No hardware run is certified.",
     "added": "2026-12-18"
+  },
+  {
+    "id": "awesome-weight-space-programming-troymzm",
+    "title": "Awesome-Weight-Space-Programming",
+    "authors": "Troymzm",
+    "date": "2026-12-16",
+    "venue": "GitHub",
+    "category": "lists",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Troymzm/Awesome-Weight-Space-Programming"
+    },
+    "repo": "Troymzm/Awesome-Weight-Space-Programming",
+    "summary": "Curated research index for weight-space programming, with coverage through 2026-11-25. It groups direct WSP studies (read, repair, write, install), benchmarks, replications and controls, tools, and foundations. It also has an evidence review and BibTeX file.",
+    "added": "2026-12-19"
   }
 ]
