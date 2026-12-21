@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-825-blue)
+![Entries](https://img.shields.io/badge/entries-826-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -63,10 +63,10 @@
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (26)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (28)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (69)
-- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (194)
+- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (195)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
-  - [Weight surgery and pruning](#weight-surgery-and-pruning) (14)
+  - [Weight surgery and pruning](#weight-surgery-and-pruning) (15)
   - [Fast weights and self-modifying networks](#fast-weights-and-self-modifying-networks) (11)
   - [Neuroevolution and gradient-free weight search](#neuroevolution-and-gradient-free-weight-search) (12)
   - [Hypernetworks and weight generation](#hypernetworks-and-weight-generation) (12)
@@ -2141,7 +2141,7 @@
 <a id="weight-surgery-and-pruning"></a>
 
 <details>
-<summary><b>Weight surgery and pruning (14)</b></summary>
+<summary><b>Weight surgery and pruning (15)</b></summary>
 
 - **[Skeletonization: A technique for trimming the fat from a network via relevance assessment](https://proceedings.neurips.cc/paper_files/paper/1988/hash/07e1cd7dca89a1678042477183b7ac3f-Abstract.html)**  
   U. Colorado Boulder · *NIPS 1988* · 1989 · `📄 peer-reviewed` · 540 citations (OA)  
@@ -2212,6 +2212,11 @@
   softwarewrighter · *GitHub* · 2026-12-16 · `💻 code / results`  
   [[Code](https://github.com/softwarewrighter/X_eTaL-WSP)] ![GitHub stars](https://img.shields.io/github/stars/softwarewrighter/X_eTaL-WSP?style=social)  
   Independent implementation of forward-only weight-space programming in the X_eTaL array language, with no language model editing. It finds a damaged weight matrix, repairs it, keeps the repair only if it gains on held-out data. On a 50K-weight model it repaired 8 of 13 hidden faults to within a point.
+
+- **[ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption](https://arxiv.org/abs/2612.29914)**  
+  Ziyang Huang, Xuan Yang, Yubin Guo, Kaiming Xu, et al. · *Preprint* · 2026-12-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.29914)] [[Project](https://nju3dv-humanoidgroup.github.io/ASPIRE/)]  
+  Mathematical framework that uses the Schur complement (Generalized Schur-Complement Absorption, G-Schur) to vacate functionally redundant neurons in pretrained networks and compute compensatory weight updates. Vacated neurons are removed for compression or repurposed, via conditional activation and cross-layer routing, to program new behaviors. Demonstrated in 21 experiments.
 
 </details>
 

@@ -13969,5 +13969,21 @@
     "repo": "Troymzm/Awesome-Weight-Space-Programming",
     "summary": "Curated research index for weight-space programming, with coverage through 2026-11-25. It groups direct WSP studies (read, repair, write, install), benchmarks, replications and controls, tools, and foundations. It also has an evidence review and BibTeX file.",
     "added": "2026-12-19"
+  },
+  {
+    "id": "aspire-schur-complement-absorption",
+    "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
+    "authors": "Ziyang Huang, Xuan Yang, Yubin Guo, Kaiming Xu, et al.",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "found-surgery",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29914",
+      "project": "https://nju3dv-humanoidgroup.github.io/ASPIRE/"
+    },
+    "summary": "Mathematical framework that uses the Schur complement (Generalized Schur-Complement Absorption, G-Schur) to vacate functionally redundant neurons in pretrained networks and compute compensatory weight updates. Vacated neurons are removed for compression or repurposed, via conditional activation and cross-layer routing, to program new behaviors. Demonstrated in 21 experiments.",
+    "added": "2026-12-20"
   }
 ]
