@@ -13985,5 +13985,20 @@
     },
     "summary": "Mathematical framework that uses the Schur complement (Generalized Schur-Complement Absorption, G-Schur) to vacate functionally redundant neurons in pretrained networks and compute compensatory weight updates. Vacated neurons are removed for compression or repurposed, via conditional activation and cross-layer routing, to program new behaviors. Demonstrated in 21 experiments.",
     "added": "2026-12-20"
+  },
+  {
+    "id": "weight-space-surgery-to-contrastive-filtering",
+    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+    "authors": "Soheyl Massoudi, Nathan Corecco, Grégory Duthé, Mark Fuge",
+    "date": "2026-12-19",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31817"
+    },
+    "summary": "Evaluates autonomous gradient-free weight-editing agents on 4B-27B LLMs for programmatic CAD generation. Agents correct LoRA fine-tuning drift but do not bootstrap new CAD skills. Their shared operator is formalized as Contrastive Covariance Filtering (CCF). On safety, CCF restores HEx-PHI alignment from 46.7% to 95.3%.",
+    "added": "2026-12-21"
   }
 ]
