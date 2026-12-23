@@ -14111,5 +14111,50 @@
     "repo": "Gen-Verse/Weight-Intelligence",
     "summary": "WeightCode: a frozen language model writes an executable weight program that turns a rule, demonstrations or labeled examples into new weights without gradient training. README reports SCAN 0% → 99.8% and BabyAI 0% → 98.4%. Ships as an agent skill.",
     "added": "2026-12-22"
+  },
+  {
+    "id": "machine-unlearning-language-agents-wsp",
+    "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents",
+    "authors": "Fabio Giampaolo, Stefano Izzo, Sara Amitrano, Francesco Piccialli",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "other",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37502"
+    },
+    "summary": "Four open-weight language models edit the weights of six small MNIST classifiers to remove the influence of all or half of mislabeled examples. Edits moved predictions closer to retraining in 46 of 47 cases for full removal but 14 of 47 for partial removal in the initial study. Calibrating strength with retained labels improved agreement in all six networks.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "defeating-backdoor-defense-playbook-weaver",
+    "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+    "authors": "Mohaiminul Al Nahian, Adnan Siraj Rakin",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "llm-backdoor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37432"
+    },
+    "summary": "WEAVER frames weight-space programming backdoors as a contest between an LLM attacker and a defender, either a conventional post-hoc defense or an LLM auditing the weights. Backdoors built without defenses in mind were readily removed. Defense-aware attackers evaded conventional defenses. An LLM auditor removed adaptive backdoors, but not when the attacker inserted the backdoor by training.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "wsp-as-knowledge-editing-agent-strategies",
+    "title": "Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies",
+    "authors": "Nikolai Bolik, Artur Andrzejak",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36214"
+    },
+    "summary": "Agents edit weights in a gradient-free sandbox to change next-token predictions in Pythia-14M and insert counterfactual facts into GPT-2 XL. Agents largely fall back on editing methods recalled from parametric knowledge rather than deriving new constructions. The most novel constructions were consolidated into a general method that reduces collateral change at ROME's efficacy.",
+    "added": "2026-12-23"
   }
 ]

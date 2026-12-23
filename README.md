@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-834-blue)
+![Entries](https://img.shields.io/badge/entries-837-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,9 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-23** · [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) (Other Domains)
+- **2026-12-23** · [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432) (Implanting behavior (backdoors))
+- **2026-12-23** · [Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214) (Repairing behavior)
 - **2026-12-22** · [$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479) (Repairing behavior)
 - **2026-12-22** · [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333) (Scientific Models)
 - **2026-12-22** · [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](https://arxiv.org/abs/2612.35187) (Repairing behavior)
@@ -25,9 +28,6 @@
 - **2026-12-22** · [Gen-Verse/Weight-Intelligence](https://github.com/Gen-Verse/Weight-Intelligence) (Tools, Harnesses and Agent Skills)
 - **2026-12-21** · [From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817) (Repairing behavior)
 - **2026-12-19** · [Awesome-Weight-Space-Programming](https://github.com/Troymzm/Awesome-Weight-Space-Programming) (Other Curated Lists)
-- **2026-12-18** · [gogoymh/wsp-cu-dm: Weight-Space Programming for Computer-Use Decision Models](https://github.com/gogoymh/wsp-cu-dm) (Other Domains)
-- **2026-12-18** · [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333) (RL control policies)
-- **2026-12-18** · [Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs](https://arxiv.org/abs/2612.29121) (Wearable activity recognition)
 
 ## 🧭 Milestones
 
@@ -40,18 +40,18 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (86)
-  - [Repairing behavior](#repairing-behavior) (63)
+- [💬 Language Models](#-language-models) (88)
+  - [Repairing behavior](#repairing-behavior) (64)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
   - [Writing networks from scratch](#writing-networks-from-scratch) (14)
-  - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (5)
+  - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
   - [Compressing models (pruning)](#compressing-models-pruning) (1)
 - [🦾 Robotics and Control](#-robotics-and-control) (31)
   - [Vision-language-action models](#vision-language-action-models) (10)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
   - [RL control policies](#rl-control-policies) (16)
   - [Autonomous driving](#autonomous-driving) (2)
-- [🧩 Other Domains](#-other-domains) (62)
+- [🧩 Other Domains](#-other-domains) (63)
   - [Classical NLP models](#classical-nlp-models) (4)
   - [Wearable activity recognition](#wearable-activity-recognition) (2)
 - [🎮 Games](#-games) (14)
@@ -121,7 +121,12 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (63)</b></summary>
+<summary><b>Repairing behavior (64)</b></summary>
+
+- **[Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214)**  
+  Nikolai Bolik, Artur Andrzejak · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.36214)]  
+  Agents edit weights in a gradient-free sandbox to change next-token predictions in Pythia-14M and insert counterfactual facts into GPT-2 XL. Agents largely fall back on editing methods recalled from parametric knowledge rather than deriving new constructions. The most novel constructions were consolidated into a general method that reduces collateral change at ROME's efficacy.
 
 - **[$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479)**  
   Shenxi Wu, Zihe Ji, Xuansheng Wu, Guanting Dong, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
@@ -542,7 +547,12 @@
 <a id="implanting-behavior-backdoors"></a>
 
 <details>
-<summary><b>Implanting behavior (backdoors) (5)</b></summary>
+<summary><b>Implanting behavior (backdoors) (6)</b></summary>
+
+- **[Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432)**  
+  Mohaiminul Al Nahian, Adnan Siraj Rakin · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37432)]  
+  WEAVER frames weight-space programming backdoors as a contest between an LLM attacker and a defender, either a conventional post-hoc defense or an LLM auditing the weights. Backdoors built without defenses in mind were readily removed. Defense-aware attackers evaded conventional defenses. An LLM auditor removed adaptive backdoors, but not when the attacker inserted the backdoor by training.
 
 - **[When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476)**  
   Baiyang Dai, Yuanda Xu · *Preprint* · 2026-12-21 · `📝 preprint`  
@@ -780,7 +790,12 @@
 *Classifiers, small decision networks and anything else.*
 
 <details>
-<summary><b>General (56)</b></summary>
+<summary><b>General (57)</b></summary>
+
+- **[Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502)**  
+  Fabio Giampaolo, Stefano Izzo, Sara Amitrano, Francesco Piccialli · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37502)]  
+  Four open-weight language models edit the weights of six small MNIST classifiers to remove the influence of all or half of mislabeled examples. Edits moved predictions closer to retraining in 46 of 47 cases for full removal but 14 of 47 for partial removal in the initial study. Calibrating strength with retained labels improved agreement in all six networks.
 
 - **[gogoymh/wsp-cu-dm: Weight-Space Programming for Computer-Use Decision Models](https://github.com/gogoymh/wsp-cu-dm)**  
   gogoymh · *GitHub* · 2026-12-18 · `💻 code / results`  
