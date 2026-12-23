@@ -14000,5 +14000,116 @@
     },
     "summary": "Evaluates autonomous gradient-free weight-editing agents on 4B-27B LLMs for programmatic CAD generation. Agents correct LoRA fine-tuning drift but do not bootstrap new CAD skills. Their shared operator is formalized as Contrastive Covariance Filtering (CCF). On safety, CCF restores HEx-PHI alignment from 46.7% to 95.3%.",
     "added": "2026-12-21"
+  },
+  {
+    "id": "r3-rsi-freedom-improve-the-improver",
+    "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+    "authors": "Shenxi Wu, Zihe Ji, Xuansheng Wu, Guanting Dong, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35479"
+    },
+    "summary": "Framework for recursive self-improvement in which one model solves a task, improves the solver, and improves the improver. The editor that best repairs the solver rewrites its own weights. With Qwen3.8-27B over three generations, mean repair scores on MATH-Hard and BBH rise 56.8% on the selection panel and 8.3% with fresh sampling seeds.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "llm-agents-forecast-skill-thunderstorm-nowcasting",
+    "title": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
+    "authors": "Christoph Metzl, Kianusch Vahid Yousefnia, Tobias Bölle",
+    "org": "Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "science",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35333"
+    },
+    "summary": "Agents from three vendors edit a published convolutional network that nowcasts lightning 3 h ahead, under a protocol excluding numerical optimization. The selected edit improves on the unchanged network but, on an independent season, does not beat a simple two-parameter recalibration. The authors advise comparing edits with routine post-processing and testing on several seasons.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "sand-steerable-activation-nudge-decoding",
+    "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+    "authors": "John T. Halloran",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35187",
+      "code": "https://github.com/johnhalloran321/sand-steer"
+    },
+    "repo": "johnhalloran321/sand-steer",
+    "summary": "Evaluates 42 weight-space programming configurations (steering vectors and weight edits) for moving reasoning accuracy into the non-thinking mode of hybrid models; none closes the gap (Qwen3-1.7B on GSM8K: best +2 points vs 8 for reasoning). Introduces SAND, a training-free decoder that reasons only when two drafts disagree, closing 87-104% of the gap with up to 41% fewer tokens.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "modelrx-auditable-wsp-llm-repair",
+    "title": "ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair",
+    "authors": "Erenkai Zhu, Yang Li, Xiaoxing Wang, Zehao Lin, et al.",
+    "date": "2026-12-20",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32829"
+    },
+    "summary": "Framework for repairing LLM failure modes via weight edits: pre-edit checks, compiling each fix into a self-gated MLP neuron, and code-enforced acceptance and disk checks. Across 11 dense models (0.8B-31B), 13 final checkpoints each fix 2-4 behaviors via 2-13 neurons (<=0.0025% of weights); all pass acceptance.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "when-the-model-holds-the-scalpel",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "authors": "Baiyang Dai, Yuanda Xu",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "llm-backdoor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35476",
+      "code": "https://github.com/xuyd16shenqi/wsp-safety"
+    },
+    "repo": "xuyd16shenqi/wsp-safety",
+    "summary": "Frontier models act as interactive weight-space programmers and remove RL-hardened safety on Qwen3-4B-SafeRL (+41.9 ± 5.9 pp HarmBench across three seeds). Qwen3.8-27B erases +44.2 pp of its own refusals. Two 5% weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, block 96.4% of attack gains on Qwen3-4B-SafeRL.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "weight-space-model-pruning",
+    "title": "Weight-Space Model Pruning",
+    "authors": "Shreyas Fadnavis, Anirudh Rayas, Praitayini Kanakaraj, Felix Wyss",
+    "date": "2026-12-19",
+    "venue": "Preprint",
+    "category": "llm-compress",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32566"
+    },
+    "summary": "An LLM agent reads a model's code, weights and activations and writes closed-form per-layer edits (low-rank factorization, removal of rarely firing channels, least-squares refit) without gradients or retraining. Tested on speech, vision and language models with six agents from two providers on sealed test sets; outperforms traditional training-free pruning across all three modalities.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "gen-verse-weight-intelligence",
+    "title": "Gen-Verse/Weight-Intelligence",
+    "authors": "Gen-Verse",
+    "date": "2026-11-08",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Gen-Verse/Weight-Intelligence"
+    },
+    "repo": "Gen-Verse/Weight-Intelligence",
+    "summary": "WeightCode: a frozen language model writes an executable weight program that turns a rule, demonstrations or labeled examples into new weights without gradient training. README reports SCAN 0% → 99.8% and BabyAI 0% → 98.4%. Ships as an agent skill.",
+    "added": "2026-12-22"
   }
 ]

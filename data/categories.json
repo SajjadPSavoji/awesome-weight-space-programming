@@ -26,6 +26,10 @@
       {
         "id": "llm-backdoor",
         "title": "Implanting behavior (backdoors)"
+      },
+      {
+        "id": "llm-compress",
+        "title": "Compressing models (pruning)"
       }
     ]
   },
