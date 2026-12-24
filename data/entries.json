@@ -14158,5 +14158,37 @@
     },
     "summary": "Agents edit weights in a gradient-free sandbox to change next-token predictions in Pythia-14M and insert counterfactual facts into GPT-2 XL. Agents largely fall back on editing methods recalled from parametric knowledge rather than deriving new constructions. The most novel constructions were consolidated into a general method that reduces collateral change at ROME's efficacy.",
     "added": "2026-12-23"
+  },
+  {
+    "id": "wsp-lab-3",
+    "title": "wsp-lab",
+    "authors": "Priyanshu-5257",
+    "date": "2026-12-24",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Priyanshu-5257/wsp-lab"
+    },
+    "repo": "Priyanshu-5257/wsp-lab",
+    "summary": "Starter kit built on openwsp. A setup agent prepares the model, dataset, DEV/sealed HOLDOUT split and a metered no-gradient backend, and an editor agent edits weights. Reported: TrOCR-small handwriting repair CER 1.2382 to 0.6942 with 256 parameters; MinAtar Breakout built from zeros scores 20.33 ± 0.83.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "weight-space-claude",
+    "title": "Weight-Space Claude",
+    "authors": "nihilistau",
+    "date": "2026-12-22",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nihilistau/weight-space-claude"
+    },
+    "repo": "nihilistau/weight-space-claude",
+    "summary": "Reruns the original report's prompts through a tool-free Claude Opus 5.5 harness (Exp 1: 4/4). Tests the report's Qwen3.5-0.8B edit in llama.cpp on 100 MATH-500 problems: 11% unedited vs 46% edited. Matching the vLLM presence-penalty setting raised the edited result from 29% to 46%.",
+    "added": "2026-12-24"
   }
 ]

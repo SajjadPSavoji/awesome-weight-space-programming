@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-837-blue)
+![Entries](https://img.shields.io/badge/entries-839-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,8 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-24** · [wsp-lab](https://github.com/Priyanshu-5257/wsp-lab) (Tools, Harnesses and Agent Skills)
+- **2026-12-24** · [Weight-Space Claude](https://github.com/nihilistau/weight-space-claude) (Analyses and Critiques)
 - **2026-12-23** · [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) (Other Domains)
 - **2026-12-23** · [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432) (Implanting behavior (backdoors))
 - **2026-12-23** · [Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214) (Repairing behavior)
@@ -26,8 +28,6 @@
 - **2026-12-22** · [ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair](https://arxiv.org/abs/2612.32829) (Repairing behavior)
 - **2026-12-22** · [Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566) (Compressing models (pruning))
 - **2026-12-22** · [Gen-Verse/Weight-Intelligence](https://github.com/Gen-Verse/Weight-Intelligence) (Tools, Harnesses and Agent Skills)
-- **2026-12-21** · [From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817) (Repairing behavior)
-- **2026-12-19** · [Awesome-Weight-Space-Programming](https://github.com/Troymzm/Awesome-Weight-Space-Programming) (Other Curated Lists)
 
 ## 🧭 Milestones
 
@@ -62,8 +62,8 @@
 - [🧪 Medical Imaging](#-medical-imaging) (3)
 - [🧪 Scientific Models](#-scientific-models) (8)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (26)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (29)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (69)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (30)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (70)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (195)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1525,7 +1525,12 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>29 entries</b></summary>
+<summary><b>30 entries</b></summary>
+
+- **[wsp-lab](https://github.com/Priyanshu-5257/wsp-lab)**  
+  Priyanshu-5257 · *GitHub* · 2026-12-24 · `💻 code / results`  
+  [[Code](https://github.com/Priyanshu-5257/wsp-lab)] ![GitHub stars](https://img.shields.io/github/stars/Priyanshu-5257/wsp-lab?style=social)  
+  Starter kit built on openwsp. A setup agent prepares the model, dataset, DEV/sealed HOLDOUT split and a metered no-gradient backend, and an editor agent edits weights. Reported: TrOCR-small handwriting repair CER 1.2382 to 0.6942 with 256 parameters; MinAtar Breakout built from zeros scores 20.33 ± 0.83.
 
 - **[noahclarkt/model-space-programming](https://github.com/noahclarkt/model-space-programming)**  
   noahclarkt · *GitHub* · 2026-12-16 · `💻 code / results`  
@@ -1679,7 +1684,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>69 entries</b></summary>
+<summary><b>70 entries</b></summary>
+
+- **[Weight-Space Claude](https://github.com/nihilistau/weight-space-claude)**  
+  nihilistau · *GitHub* · 2026-12-22 · `💻 code / results`  
+  [[Code](https://github.com/nihilistau/weight-space-claude)] ![GitHub stars](https://img.shields.io/github/stars/nihilistau/weight-space-claude?style=social)  
+  Reruns the original report's prompts through a tool-free Claude Opus 5.5 harness (Exp 1: 4/4). Tests the report's Qwen3.5-0.8B edit in llama.cpp on 100 MATH-500 problems: 11% unedited vs 46% edited. Matching the vLLM presence-penalty setting raised the edited result from 29% to 46%.
 
 - **[Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872)**  
   University of Technology Sydney · *Preprint* · 2026-12-16 · `📝 preprint`  
