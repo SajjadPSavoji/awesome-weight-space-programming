@@ -13996,10 +13996,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2612.31817"
+      "paper": "https://arxiv.org/abs/2612.31817",
+      "code": "https://github.com/SoheylM/ccf-lora"
     },
     "summary": "Evaluates autonomous gradient-free weight-editing agents on 4B-27B LLMs for programmatic CAD generation. Agents correct LoRA fine-tuning drift but do not bootstrap new CAD skills. Their shared operator is formalized as Contrastive Covariance Filtering (CCF). On safety, CCF restores HEx-PHI alignment from 46.7% to 95.3%.",
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "repo": "SoheylM/ccf-lora"
   },
   {
     "id": "r3-rsi-freedom-improve-the-improver",

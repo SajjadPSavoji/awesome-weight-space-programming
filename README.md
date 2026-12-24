@@ -145,7 +145,7 @@
 
 - **[From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817)**  
   Soheyl Massoudi, Nathan Corecco, Grégory Duthé, Mark Fuge · *Preprint* · 2026-12-19 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.31817)]  
+  [[Paper](https://arxiv.org/abs/2612.31817)] [[Code](https://github.com/SoheylM/ccf-lora)] ![GitHub stars](https://img.shields.io/github/stars/SoheylM/ccf-lora?style=social)  
   Evaluates autonomous gradient-free weight-editing agents on 4B-27B LLMs for programmatic CAD generation. Agents correct LoRA fine-tuning drift but do not bootstrap new CAD skills. Their shared operator is formalized as Contrastive Covariance Filtering (CCF). On safety, CCF restores HEx-PHI alignment from 46.7% to 95.3%.
 
 - **[A more stable read-only agent: weight edit, system prompt and harness](https://github.com/Nicolepcx/read_only_agent_weight_space_programming)**  
