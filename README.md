@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-839-blue)
+![Entries](https://img.shields.io/badge/entries-840-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@
 
 - **2026-12-24** · [wsp-lab](https://github.com/Priyanshu-5257/wsp-lab) (Tools, Harnesses and Agent Skills)
 - **2026-12-24** · [Weight-Space Claude](https://github.com/nihilistau/weight-space-claude) (Analyses and Critiques)
+- **2026-12-24** · [Rekigan/minatar-weights-vs-python](https://github.com/Rekigan/minatar-weights-vs-python) (Analyses and Critiques)
 - **2026-12-23** · [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) (Other Domains)
 - **2026-12-23** · [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432) (Implanting behavior (backdoors))
 - **2026-12-23** · [Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214) (Repairing behavior)
@@ -27,7 +28,6 @@
 - **2026-12-22** · [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476) (Implanting behavior (backdoors))
 - **2026-12-22** · [ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair](https://arxiv.org/abs/2612.32829) (Repairing behavior)
 - **2026-12-22** · [Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566) (Compressing models (pruning))
-- **2026-12-22** · [Gen-Verse/Weight-Intelligence](https://github.com/Gen-Verse/Weight-Intelligence) (Tools, Harnesses and Agent Skills)
 
 ## 🧭 Milestones
 
@@ -63,7 +63,7 @@
 - [🧪 Scientific Models](#-scientific-models) (8)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (26)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (30)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (70)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (71)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (195)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1684,7 +1684,7 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>70 entries</b></summary>
+<summary><b>71 entries</b></summary>
 
 - **[Weight-Space Claude](https://github.com/nihilistau/weight-space-claude)**  
   nihilistau · *GitHub* · 2026-12-22 · `💻 code / results`  
@@ -1975,6 +1975,11 @@
   MaceTenth · *GitHub* · 2026-11-06 · `💻 code / results`  
   [[Code](https://github.com/MaceTenth/weight-space-programming-replication)] ![GitHub stars](https://img.shields.io/github/stars/MaceTenth/weight-space-programming-replication?style=social)  
   Replicates the post with Claude models, then extends it. Claude Opus changed 7,684 of GPT-2's 124M weights to insert a new fact, which held on 6 of 7 unseen wordings. A web-agent repair raised 37 to 46 of 48 tasks, while an 8-minute LoRA fine-tune reached 48 of 48.
+
+- **[Rekigan/minatar-weights-vs-python](https://github.com/Rekigan/minatar-weights-vs-python)**  
+  Rekigan · *GitHub* · 2026-11-06 · `💻 code / results`  
+  [[Code](https://github.com/Rekigan/minatar-weights-vs-python)] ![GitHub stars](https://img.shields.io/github/stars/Rekigan/minatar-weights-vs-python?style=social)  
+  Same-model control for Exp. 5 of Sparks of Weight-Space Programming. Claude Opus 5.5 writes MinAtar policies as network weights or as Python from the same prompt. It reproduces the published networks (Asterix 54.0 vs 53.2 published). On Asterix, with three draws per format, every Python policy beats every weights policy.
 
 - **[Rethinking Weight-Space Programming](https://github.com/ZhangYiqun018/rethinking-weight-space-programming)**  
   Yiqun Zhang · *GitHub* · 2026-11-05 · `💻 code / results`  

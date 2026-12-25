@@ -14190,5 +14190,21 @@
     "repo": "nihilistau/weight-space-claude",
     "summary": "Reruns the original report's prompts through a tool-free Claude Opus 5.5 harness (Exp 1: 4/4). Tests the report's Qwen3.5-0.8B edit in llama.cpp on 100 MATH-500 problems: 11% unedited vs 46% edited. Matching the vLLM presence-penalty setting raised the edited result from 29% to 46%.",
     "added": "2026-12-24"
+  },
+  {
+    "id": "minatar-weights-vs-python",
+    "title": "Rekigan/minatar-weights-vs-python",
+    "authors": "Rekigan",
+    "date": "2026-11-06",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Rekigan/minatar-weights-vs-python"
+    },
+    "repo": "Rekigan/minatar-weights-vs-python",
+    "summary": "Same-model control for Exp. 5 of Sparks of Weight-Space Programming. Claude Opus 5.5 writes MinAtar policies as network weights or as Python from the same prompt. It reproduces the published networks (Asterix 54.0 vs 53.2 published). On Asterix, with three draws per format, every Python policy beats every weights policy.",
+    "added": "2026-12-24"
   }
 ]
