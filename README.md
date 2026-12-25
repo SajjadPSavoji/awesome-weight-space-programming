@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-840-blue)
+![Entries](https://img.shields.io/badge/entries-841-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-25** · [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) (Vision-language-action models)
 - **2026-12-24** · [wsp-lab](https://github.com/Priyanshu-5257/wsp-lab) (Tools, Harnesses and Agent Skills)
 - **2026-12-24** · [Weight-Space Claude](https://github.com/nihilistau/weight-space-claude) (Analyses and Critiques)
 - **2026-12-24** · [Rekigan/minatar-weights-vs-python](https://github.com/Rekigan/minatar-weights-vs-python) (Analyses and Critiques)
@@ -27,7 +28,6 @@
 - **2026-12-22** · [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](https://arxiv.org/abs/2612.35187) (Repairing behavior)
 - **2026-12-22** · [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476) (Implanting behavior (backdoors))
 - **2026-12-22** · [ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair](https://arxiv.org/abs/2612.32829) (Repairing behavior)
-- **2026-12-22** · [Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566) (Compressing models (pruning))
 
 ## 🧭 Milestones
 
@@ -46,8 +46,8 @@
   - [Writing networks from scratch](#writing-networks-from-scratch) (14)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
   - [Compressing models (pruning)](#compressing-models-pruning) (1)
-- [🦾 Robotics and Control](#-robotics-and-control) (31)
-  - [Vision-language-action models](#vision-language-action-models) (10)
+- [🦾 Robotics and Control](#-robotics-and-control) (32)
+  - [Vision-language-action models](#vision-language-action-models) (11)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
   - [RL control policies](#rl-control-policies) (16)
   - [Autonomous driving](#autonomous-driving) (2)
@@ -610,7 +610,12 @@
 <a id="vision-language-action-models"></a>
 
 <details>
-<summary><b>Vision-language-action models (10)</b></summary>
+<summary><b>Vision-language-action models (11)</b></summary>
+
+- **[WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035)**  
+  Hankyeol Kim, Jinwoo Park, Woojun Lee, Jaeik Park, et al. · *Preprint* · 2026-12-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.41035)]  
+  A language model writes a program that edits one visual projection in a VLA policy. On SmolVLA and X-VLA with LIBERO and Meta-World, the per-task program raises SmolVLA success under camera rotation from 59.6% to 77.7%. Under blur, one X-VLA edit restores 21 of 32 lost successes and retains all 32 clean-image successes.
 
 - **[Reusing Robot Rollouts](https://github.com/jhyeong687/robot-wsp)**  
   Lee Jin Hyeong · *GitHub* · 2026-12-13 · `💻 code / results`  

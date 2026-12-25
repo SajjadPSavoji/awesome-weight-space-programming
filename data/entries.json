@@ -14206,5 +14206,20 @@
     "repo": "Rekigan/minatar-weights-vs-python",
     "summary": "Same-model control for Exp. 5 of Sparks of Weight-Space Programming. Claude Opus 5.5 writes MinAtar policies as network weights or as Python from the same prompt. It reproduces the published networks (Asterix 54.0 vs 53.2 published). On Asterix, with three draws per format, every Python policy beats every weights policy.",
     "added": "2026-12-24"
+  },
+  {
+    "id": "wsp4vla",
+    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+    "authors": "Hankyeol Kim, Jinwoo Park, Woojun Lee, Jaeik Park, et al.",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "robotics-vla",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41035"
+    },
+    "summary": "A language model writes a program that edits one visual projection in a VLA policy. On SmolVLA and X-VLA with LIBERO and Meta-World, the per-task program raises SmolVLA success under camera rotation from 59.6% to 77.7%. Under blur, one X-VLA edit restores 21 of 32 lost successes and retains all 32 clean-image successes.",
+    "added": "2026-12-25"
   }
 ]
