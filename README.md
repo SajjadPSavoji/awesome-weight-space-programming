@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-841-blue)
+![Entries](https://img.shields.io/badge/entries-842-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-25** · [System One Decision Models for Weight-Space Programming](https://github.com/SSB-Coder/DWSP) (Repairing behavior)
 - **2026-12-25** · [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) (Vision-language-action models)
 - **2026-12-24** · [wsp-lab](https://github.com/Priyanshu-5257/wsp-lab) (Tools, Harnesses and Agent Skills)
 - **2026-12-24** · [Weight-Space Claude](https://github.com/nihilistau/weight-space-claude) (Analyses and Critiques)
@@ -27,7 +28,6 @@
 - **2026-12-22** · [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333) (Scientific Models)
 - **2026-12-22** · [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](https://arxiv.org/abs/2612.35187) (Repairing behavior)
 - **2026-12-22** · [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476) (Implanting behavior (backdoors))
-- **2026-12-22** · [ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair](https://arxiv.org/abs/2612.32829) (Repairing behavior)
 
 ## 🧭 Milestones
 
@@ -40,8 +40,8 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (88)
-  - [Repairing behavior](#repairing-behavior) (64)
+- [💬 Language Models](#-language-models) (89)
+  - [Repairing behavior](#repairing-behavior) (65)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
   - [Writing networks from scratch](#writing-networks-from-scratch) (14)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
@@ -121,7 +121,12 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (64)</b></summary>
+<summary><b>Repairing behavior (65)</b></summary>
+
+- **[System One Decision Models for Weight-Space Programming](https://github.com/SSB-Coder/DWSP)**  
+  Shashank S Bhat · *GitHub* · 2026-12-25 · `💻 code / results`  
+  [[Code](https://github.com/SSB-Coder/DWSP)] ![GitHub stars](https://img.shields.io/github/stars/SSB-Coder/DWSP?style=social)  
+  A controller built from d1-Omni-600M chose the layer, channel groups and edit strength for reversible edits to Qwen3.5-2B-Base. A fixed executor computed updates from Qwen gradients. On CounterFact, the pretrained head had 726/4,000 strict successes and the random-start head 652/4,000. The paired difference was +1.85 points (95% interval −1.17 to +5.02).
 
 - **[Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214)**  
   Nikolai Bolik, Artur Andrzejak · *Preprint* · 2026-12-22 · `📝 preprint`  

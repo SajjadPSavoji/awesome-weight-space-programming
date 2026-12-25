@@ -14221,5 +14221,21 @@
     },
     "summary": "A language model writes a program that edits one visual projection in a VLA policy. On SmolVLA and X-VLA with LIBERO and Meta-World, the per-task program raises SmolVLA success under camera rotation from 59.6% to 77.7%. Under blur, one X-VLA edit restores 21 of 32 lost successes and retains all 32 clean-image successes.",
     "added": "2026-12-25"
+  },
+  {
+    "id": "ssb-coder-dwsp",
+    "title": "System One Decision Models for Weight-Space Programming",
+    "authors": "Shashank S Bhat",
+    "date": "2026-12-25",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/SSB-Coder/DWSP"
+    },
+    "repo": "SSB-Coder/DWSP",
+    "summary": "A controller built from d1-Omni-600M chose the layer, channel groups and edit strength for reversible edits to Qwen3.5-2B-Base. A fixed executor computed updates from Qwen gradients. On CounterFact, the pretrained head had 726/4,000 strict successes and the random-start head 652/4,000. The paired difference was +1.85 points (95% interval −1.17 to +5.02).",
+    "added": "2026-12-25"
   }
 ]
