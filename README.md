@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-845-blue)
+![Entries](https://img.shields.io/badge/entries-846-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@
 ## 🔥 Recently Added
 
 - **2026-12-26** · [dakshjain24/lwsp](https://github.com/dakshjain24/lwsp) (Tools, Harnesses and Agent Skills)
+- **2026-12-26** · [Gogun: Weight-Space Programming](https://github.com/jun0101oo/gogun) (Games)
 - **2026-12-26** · [semihuzundal13/WSP-Surgeon](https://github.com/semihuzundal13/WSP-Surgeon) (Analyses and Critiques)
 - **2026-12-26** · [harlyn1/weight-space-insurance](https://github.com/harlyn1/weight-space-insurance) (Analyses and Critiques)
 - **2026-12-25** · [System One Decision Models for Weight-Space Programming](https://github.com/SSB-Coder/DWSP) (Repairing behavior)
@@ -27,7 +28,6 @@
 - **2026-12-23** · [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) (Other Domains)
 - **2026-12-23** · [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432) (Implanting behavior (backdoors))
 - **2026-12-23** · [Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214) (Repairing behavior)
-- **2026-12-22** · [$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479) (Repairing behavior)
 
 ## 🧭 Milestones
 
@@ -54,7 +54,7 @@
 - [🧩 Other Domains](#-other-domains) (63)
   - [Classical NLP models](#classical-nlp-models) (4)
   - [Wearable activity recognition](#wearable-activity-recognition) (2)
-- [🎮 Games](#-games) (14)
+- [🎮 Games](#-games) (15)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (3)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (2)
@@ -1138,7 +1138,12 @@
 *Weight programming of game-playing networks and board-game policies.*
 
 <details>
-<summary><b>14 entries</b></summary>
+<summary><b>15 entries</b></summary>
+
+- **[Gogun: Weight-Space Programming](https://github.com/jun0101oo/gogun)**  
+  jun0101oo · *GitHub* · 2026-12-26 · `💻 code / results`  
+  [[Code](https://github.com/jun0101oo/gogun)] [[Project](https://gogun.run/)] ![GitHub stars](https://img.shields.io/github/stars/jun0101oo/gogun?style=social)  
+  Two neural networks play the 6-stage Flash platformer Gogun with no training. Collision geometry, hook trajectories and route timing are compiled into weights and biases. On 1,000 matched random courses, v1 (1,507 active parameters) clears 99.4% and v2 (adds recurrent memory cells) clears 100.0%. Both are exported as ONNX.
 
 - **[gym-wsp: an LLM plays Gymnasium games through Weight-Space Programming](https://github.com/krmonline/gym-wsp)**  
   krmonline · *GitHub* · 2026-12-08 · `💻 code / results`  

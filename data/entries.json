@@ -14285,5 +14285,22 @@
     "repo": "semihuzundal13/WSP-Surgeon",
     "summary": "Audits whether LLM explanations of their own weight edits are mechanistically faithful. Explanations are split into mechanism, role and effect claims, then tested by ablation and activation patching. A pilot on a 1210-weight digit MLP found every surgeon raised digit-3 accuracy, but claim faithfulness varied. Larger experiments are in progress.",
     "added": "2026-12-26"
+  },
+  {
+    "id": "gogun-weight-space-programming",
+    "title": "Gogun: Weight-Space Programming",
+    "authors": "jun0101oo",
+    "date": "2026-12-26",
+    "venue": "GitHub",
+    "category": "games",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jun0101oo/gogun",
+      "project": "https://gogun.run/"
+    },
+    "repo": "jun0101oo/gogun",
+    "summary": "Two neural networks play the 6-stage Flash platformer Gogun with no training. Collision geometry, hook trajectories and route timing are compiled into weights and biases. On 1,000 matched random courses, v1 (1,507 active parameters) clears 99.4% and v2 (adds recurrent memory cells) clears 100.0%. Both are exported as ONNX.",
+    "added": "2026-12-26"
   }
 ]
