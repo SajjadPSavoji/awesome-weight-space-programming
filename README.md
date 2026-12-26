@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-842-blue)
+![Entries](https://img.shields.io/badge/entries-845-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,9 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-26** · [dakshjain24/lwsp](https://github.com/dakshjain24/lwsp) (Tools, Harnesses and Agent Skills)
+- **2026-12-26** · [semihuzundal13/WSP-Surgeon](https://github.com/semihuzundal13/WSP-Surgeon) (Analyses and Critiques)
+- **2026-12-26** · [harlyn1/weight-space-insurance](https://github.com/harlyn1/weight-space-insurance) (Analyses and Critiques)
 - **2026-12-25** · [System One Decision Models for Weight-Space Programming](https://github.com/SSB-Coder/DWSP) (Repairing behavior)
 - **2026-12-25** · [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) (Vision-language-action models)
 - **2026-12-24** · [wsp-lab](https://github.com/Priyanshu-5257/wsp-lab) (Tools, Harnesses and Agent Skills)
@@ -25,9 +28,6 @@
 - **2026-12-23** · [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432) (Implanting behavior (backdoors))
 - **2026-12-23** · [Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214) (Repairing behavior)
 - **2026-12-22** · [$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479) (Repairing behavior)
-- **2026-12-22** · [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333) (Scientific Models)
-- **2026-12-22** · [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](https://arxiv.org/abs/2612.35187) (Repairing behavior)
-- **2026-12-22** · [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476) (Implanting behavior (backdoors))
 
 ## 🧭 Milestones
 
@@ -62,8 +62,8 @@
 - [🧪 Medical Imaging](#-medical-imaging) (3)
 - [🧪 Scientific Models](#-scientific-models) (8)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (26)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (30)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (71)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (31)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (73)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (195)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1535,7 +1535,12 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>30 entries</b></summary>
+<summary><b>31 entries</b></summary>
+
+- **[dakshjain24/lwsp](https://github.com/dakshjain24/lwsp)**  
+  dakshjain24 · *GitHub* · 2026-12-26 · `💻 code / results`  
+  [[Code](https://github.com/dakshjain24/lwsp)] ![GitHub stars](https://img.shields.io/github/stars/dakshjain24/lwsp?style=social)  
+  Python library and CLI that gives a coding agent a running model whose weights it can edit, for example with low-rank updates. Edits go live without restarting the engine. The edited model answers on an OpenAI-style API for multi-turn agent testing. Versions are kept with history. Setup uses Modal and Qwen3-4B-Instruct-2507.
 
 - **[wsp-lab](https://github.com/Priyanshu-5257/wsp-lab)**  
   Priyanshu-5257 · *GitHub* · 2026-12-24 · `💻 code / results`  
@@ -1694,12 +1699,17 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>71 entries</b></summary>
+<summary><b>73 entries</b></summary>
 
 - **[Weight-Space Claude](https://github.com/nihilistau/weight-space-claude)**  
   nihilistau · *GitHub* · 2026-12-22 · `💻 code / results`  
   [[Code](https://github.com/nihilistau/weight-space-claude)] ![GitHub stars](https://img.shields.io/github/stars/nihilistau/weight-space-claude?style=social)  
   Reruns the original report's prompts through a tool-free Claude Opus 5.5 harness (Exp 1: 4/4). Tests the report's Qwen3.5-0.8B edit in llama.cpp on 100 MATH-500 problems: 11% unedited vs 46% edited. Matching the vLLM presence-penalty setting raised the edited result from 29% to 46%.
+
+- **[semihuzundal13/WSP-Surgeon](https://github.com/semihuzundal13/WSP-Surgeon)**  
+  Semih Recep Uzundal · *GitHub* · 2026-12-22 · `💻 code / results`  
+  [[Code](https://github.com/semihuzundal13/WSP-Surgeon)] ![GitHub stars](https://img.shields.io/github/stars/semihuzundal13/WSP-Surgeon?style=social)  
+  Audits whether LLM explanations of their own weight edits are mechanistically faithful. Explanations are split into mechanism, role and effect claims, then tested by ablation and activation patching. A pilot on a 1210-weight digit MLP found every surgeon raised digit-3 accuracy, but claim faithfulness varied. Larger experiments are in progress.
 
 - **[Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872)**  
   University of Technology Sydney · *Preprint* · 2026-12-16 · `📝 preprint`  
@@ -1740,6 +1750,11 @@
   Avinash Goutham Aluguvelly · *Preprint* · 2026-12-09 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.15395)]  
   A coding agent suppressed 10 of 100 invented facts in ~1B Qwen, Llama and Gemma models by editing weights without gradients. A second blind agent restored them in 10 of 13 checkpoints. After erasure or gradient unlearning it restored nothing in 18 of 18, yet in 13 the forgotten answers stayed 3 to 8 nats per token more probable.
+
+- **[harlyn1/weight-space-insurance](https://github.com/harlyn1/weight-space-insurance)**  
+  harlyn1 · *GitHub* · 2026-12-02 · `💻 code / results`  
+  [[Code](https://github.com/harlyn1/weight-space-insurance)] ![GitHub stars](https://img.shields.io/github/stars/harlyn1/weight-space-insurance?style=social)  
+  Property-and-casualty insurance QA with small open models. It compares weight edits against a long context prompt, scoring accuracy and severe-error rate by rules. A context prompt beats hand-edited weights. At 9B, weight-only SDPO reaches 75.9 accuracy against 71.6 for the prompt. Held-out set withheld.
 
 - **[CertWSP: Verified-by-Construction Weight-Space Programming in Lean 4](https://github.com/PilferedParrot/certwsp)**  
   PilferedParrot · *GitHub* · 2026-11-30 · `💻 code / results`  

@@ -14237,5 +14237,53 @@
     "repo": "SSB-Coder/DWSP",
     "summary": "A controller built from d1-Omni-600M chose the layer, channel groups and edit strength for reversible edits to Qwen3.5-2B-Base. A fixed executor computed updates from Qwen gradients. On CounterFact, the pretrained head had 726/4,000 strict successes and the random-start head 652/4,000. The paired difference was +1.85 points (95% interval −1.17 to +5.02).",
     "added": "2026-12-25"
+  },
+  {
+    "id": "lwsp",
+    "title": "dakshjain24/lwsp",
+    "authors": "dakshjain24",
+    "date": "2026-12-26",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/dakshjain24/lwsp"
+    },
+    "repo": "dakshjain24/lwsp",
+    "summary": "Python library and CLI that gives a coding agent a running model whose weights it can edit, for example with low-rank updates. Edits go live without restarting the engine. The edited model answers on an OpenAI-style API for multi-turn agent testing. Versions are kept with history. Setup uses Modal and Qwen3-4B-Instruct-2507.",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "weight-space-insurance",
+    "title": "harlyn1/weight-space-insurance",
+    "authors": "harlyn1",
+    "date": "2026-12-02",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/harlyn1/weight-space-insurance"
+    },
+    "repo": "harlyn1/weight-space-insurance",
+    "summary": "Property-and-casualty insurance QA with small open models. It compares weight edits against a long context prompt, scoring accuracy and severe-error rate by rules. A context prompt beats hand-edited weights. At 9B, weight-only SDPO reaches 75.9 accuracy against 71.6 for the prompt. Held-out set withheld.",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "wsp-surgeon",
+    "title": "semihuzundal13/WSP-Surgeon",
+    "authors": "Semih Recep Uzundal",
+    "date": "2026-12-22",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/semihuzundal13/WSP-Surgeon"
+    },
+    "repo": "semihuzundal13/WSP-Surgeon",
+    "summary": "Audits whether LLM explanations of their own weight edits are mechanistically faithful. Explanations are split into mechanism, role and effect claims, then tested by ablation and activation patching. A pilot on a 1210-weight digit MLP found every surgeon raised digit-3 accuracy, but claim faithfulness varied. Larger experiments are in progress.",
+    "added": "2026-12-26"
   }
 ]
