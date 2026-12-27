@@ -14334,5 +14334,69 @@
     "repo": "Sudarsh3301/voice-patches",
     "summary": "Writes 2,048 numbers into the 1.7B-parameter Qwen3-TTS to add moods and speakers as 4 KB patches. Moods are read from the model without training. A new speaker takes 3 minutes of training. Whispered sentences: 27 of 40 with the weight edit, 4 of 40 with a prompt.",
     "added": "2026-12-26"
+  },
+  {
+    "id": "wsp-evolve",
+    "title": "Mad-Deecent/wsp-evolve",
+    "authors": "Mad-Deecent",
+    "date": "2026-12-27",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Mad-Deecent/wsp-evolve"
+    },
+    "repo": "Mad-Deecent/wsp-evolve",
+    "summary": "Zero-training cartridge compiler. It extracts PEFT/vLLM LoRA cartridges from differences between a base model and RL post-trained donor checkpoints using streaming SVD, with no gradient descent. It includes a recipe registry and spectrum-matched random controls. One listed recipe is 35.27 MB with +17.32 pp on micro_stem vs base (p=5e-5).",
+    "added": "2026-12-27"
+  },
+  {
+    "id": "deepweightbench",
+    "title": "DeepWeightBench",
+    "authors": "Exorust",
+    "date": "2026-12-27",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Exorust/deepweightbench"
+    },
+    "repo": "Exorust/deepweightbench",
+    "summary": "Benchmark comparing closed-form statistical editors, weight-space foundation models, LLM coding agents and matched-budget optimization anchors under one query-budget and scoring contract. It covers 60 task groups (200 episodes) on 8 checkpoints from 3.21B to 32.8B parameters, with 20 public groups. Checkpoints are disguised by function-preserving gauge blinding.",
+    "added": "2026-12-27"
+  },
+  {
+    "id": "crater-wsp-lora-scratch",
+    "title": "WSP vs LoRA vs Training from Scratch: How Model Choice Shapes Planetary Crater Counts",
+    "authors": "zubin-zhou",
+    "date": "2026-12-24",
+    "venue": "GitHub",
+    "category": "science",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/zubin-zhou/Crater-WSP-LoRA-Scratch"
+    },
+    "repo": "zubin-zhou/Crater-WSP-LoRA-Scratch",
+    "summary": "Compares weight-space programming (combining aligned donor weights), selected LoRA and training from scratch for crater surveys on the Moon, Mars, Mercury and Ceres. On eastern Mars, scratch keeps 5.50 of 31 large sites per list vs 11.50 for selected LoRA. Includes a full statistical replay.",
+    "added": "2026-12-27"
+  },
+  {
+    "id": "anatomy-of-wsp",
+    "title": "Anatomy of Single-Shot Weight-Space Programming: Sparse Zero-Gradient Edits Break Reasoning Loops, While Long-CoT LoRA Recovers Precision",
+    "authors": "mabdullahasif",
+    "date": "2026-12-27",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mabdullahasif/anatomy-of-wsp"
+    },
+    "repo": "mabdullahasif/anatomy-of-wsp",
+    "summary": "Local replication of weight-space programming and bf16 LoRA on Qwen3.5-0.8B (MATH-500). Editing 129,024 weights (0.0151%, 0 gradients) cuts validation repetition loops from 89.6% to 6.2%. A long-CoT LoRA reaches 40.62% (N=64). The single-shot WSP edit reaches 4.69% vs 3.12% base at N=64.",
+    "added": "2026-12-27"
   }
 ]

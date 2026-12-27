@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-848-blue)
+![Entries](https://img.shields.io/badge/entries-852-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,10 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-27** · [Mad-Deecent/wsp-evolve](https://github.com/Mad-Deecent/wsp-evolve) (Tools, Harnesses and Agent Skills)
+- **2026-12-27** · [DeepWeightBench](https://github.com/Exorust/deepweightbench) (Benchmarks and Evaluations)
+- **2026-12-27** · [Anatomy of Single-Shot Weight-Space Programming: Sparse Zero-Gradient Edits Break Reasoning Loops, While Long-CoT LoRA Recovers Precision](https://github.com/mabdullahasif/anatomy-of-wsp) (Analyses and Critiques)
+- **2026-12-27** · [WSP vs LoRA vs Training from Scratch: How Model Choice Shapes Planetary Crater Counts](https://github.com/zubin-zhou/Crater-WSP-LoRA-Scratch) (Scientific Models)
 - **2026-12-26** · [dakshjain24/lwsp](https://github.com/dakshjain24/lwsp) (Tools, Harnesses and Agent Skills)
 - **2026-12-26** · [Gogun: Weight-Space Programming](https://github.com/jun0101oo/gogun) (Games)
 - **2026-12-26** · [Sudarsh3301/voice-patches](https://github.com/Sudarsh3301/voice-patches) (Audio and Speech Models)
@@ -24,10 +28,6 @@
 - **2026-12-26** · [harlyn1/weight-space-insurance](https://github.com/harlyn1/weight-space-insurance) (Analyses and Critiques)
 - **2026-12-25** · [System One Decision Models for Weight-Space Programming](https://github.com/SSB-Coder/DWSP) (Repairing behavior)
 - **2026-12-25** · [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) (Vision-language-action models)
-- **2026-12-24** · [wsp-lab](https://github.com/Priyanshu-5257/wsp-lab) (Tools, Harnesses and Agent Skills)
-- **2026-12-24** · [Weight-Space Claude](https://github.com/nihilistau/weight-space-claude) (Analyses and Critiques)
-- **2026-12-24** · [Rekigan/minatar-weights-vs-python](https://github.com/Rekigan/minatar-weights-vs-python) (Analyses and Critiques)
-- **2026-12-23** · [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](https://arxiv.org/abs/2612.37502) (Other Domains)
 
 ## 🧭 Milestones
 
@@ -60,10 +60,10 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (3)
 - [🧪 Other Curated Lists](#-other-curated-lists) (6)
 - [🧪 Medical Imaging](#-medical-imaging) (3)
-- [🧪 Scientific Models](#-scientific-models) (8)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (26)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (31)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (73)
+- [🧪 Scientific Models](#-scientific-models) (9)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (27)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (32)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (74)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (195)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1362,7 +1362,12 @@
 *Weight programming of scientific predictors, including weather and biomedical models.*
 
 <details>
-<summary><b>8 entries</b></summary>
+<summary><b>9 entries</b></summary>
+
+- **[WSP vs LoRA vs Training from Scratch: How Model Choice Shapes Planetary Crater Counts](https://github.com/zubin-zhou/Crater-WSP-LoRA-Scratch)**  
+  zubin-zhou · *GitHub* · 2026-12-24 · `💻 code / results`  
+  [[Code](https://github.com/zubin-zhou/Crater-WSP-LoRA-Scratch)] ![GitHub stars](https://img.shields.io/github/stars/zubin-zhou/Crater-WSP-LoRA-Scratch?style=social)  
+  Compares weight-space programming (combining aligned donor weights), selected LoRA and training from scratch for crater surveys on the Moon, Mars, Mercury and Ceres. On eastern Mars, scratch keeps 5.50 of 31 large sites per list vs 11.50 for selected LoRA. Includes a full statistical replay.
 
 - **[Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333)**  
   Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre · *Preprint* · 2026-12-21 · `📝 preprint`  
@@ -1411,7 +1416,12 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>26 entries</b></summary>
+<summary><b>27 entries</b></summary>
+
+- **[DeepWeightBench](https://github.com/Exorust/deepweightbench)**  
+  Exorust · *GitHub* · 2026-12-27 · `💻 code / results`  
+  [[Code](https://github.com/Exorust/deepweightbench)] ![GitHub stars](https://img.shields.io/github/stars/Exorust/deepweightbench?style=social)  
+  Benchmark comparing closed-form statistical editors, weight-space foundation models, LLM coding agents and matched-budget optimization anchors under one query-budget and scoring contract. It covers 60 task groups (200 episodes) on 8 checkpoints from 3.21B to 32.8B parameters, with 20 public groups. Checkpoints are disguised by function-preserving gauge blinding.
 
 - **[Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)**  
   Karlsruhe Institute of Technology (KIT) · *Preprint* · 2026-12-16 · `📝 preprint`  
@@ -1550,7 +1560,12 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>31 entries</b></summary>
+<summary><b>32 entries</b></summary>
+
+- **[Mad-Deecent/wsp-evolve](https://github.com/Mad-Deecent/wsp-evolve)**  
+  Mad-Deecent · *GitHub* · 2026-12-27 · `💻 code / results`  
+  [[Code](https://github.com/Mad-Deecent/wsp-evolve)] ![GitHub stars](https://img.shields.io/github/stars/Mad-Deecent/wsp-evolve?style=social)  
+  Zero-training cartridge compiler. It extracts PEFT/vLLM LoRA cartridges from differences between a base model and RL post-trained donor checkpoints using streaming SVD, with no gradient descent. It includes a recipe registry and spectrum-matched random controls. One listed recipe is 35.27 MB with +17.32 pp on micro_stem vs base (p=5e-5).
 
 - **[dakshjain24/lwsp](https://github.com/dakshjain24/lwsp)**  
   dakshjain24 · *GitHub* · 2026-12-26 · `💻 code / results`  
@@ -1714,7 +1729,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>73 entries</b></summary>
+<summary><b>74 entries</b></summary>
+
+- **[Anatomy of Single-Shot Weight-Space Programming: Sparse Zero-Gradient Edits Break Reasoning Loops, While Long-CoT LoRA Recovers Precision](https://github.com/mabdullahasif/anatomy-of-wsp)**  
+  mabdullahasif · *GitHub* · 2026-12-27 · `💻 code / results`  
+  [[Code](https://github.com/mabdullahasif/anatomy-of-wsp)] ![GitHub stars](https://img.shields.io/github/stars/mabdullahasif/anatomy-of-wsp?style=social)  
+  Local replication of weight-space programming and bf16 LoRA on Qwen3.5-0.8B (MATH-500). Editing 129,024 weights (0.0151%, 0 gradients) cuts validation repetition loops from 89.6% to 6.2%. A long-CoT LoRA reaches 40.62% (N=64). The single-shot WSP edit reaches 4.69% vs 3.12% base at N=64.
 
 - **[Weight-Space Claude](https://github.com/nihilistau/weight-space-claude)**  
   nihilistau · *GitHub* · 2026-12-22 · `💻 code / results`  
