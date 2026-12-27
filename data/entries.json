@@ -14302,5 +14302,37 @@
     "repo": "jun0101oo/gogun",
     "summary": "Two neural networks play the 6-stage Flash platformer Gogun with no training. Collision geometry, hook trajectories and route timing are compiled into weights and biases. On 1,000 matched random courses, v1 (1,507 active parameters) clears 99.4% and v2 (adds recurrent memory cells) clears 100.0%. Both are exported as ONNX.",
     "added": "2026-12-26"
+  },
+  {
+    "id": "weight-bourne",
+    "title": "devesh2003/weight-bourne",
+    "authors": "devesh2003",
+    "date": "2026-12-23",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/devesh2003/weight-bourne"
+    },
+    "repo": "devesh2003/weight-bourne",
+    "summary": "Fine-tunes Qwen4-35B-A3B on WeightSmith repair transcripts, then applies RL, and scores it on WeightBench (42 tasks) and 84 unseen planted faults. SFT v3 scores 0.325, against 0.255 for the base model and 0.535 for published Claude Opus 5.5. The base model with thinking on repairs 21 of 84 faults.",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "voice-patches",
+    "title": "Sudarsh3301/voice-patches",
+    "authors": "Sudarsh3301",
+    "date": "2026-12-26",
+    "venue": "GitHub",
+    "category": "audio",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Sudarsh3301/voice-patches"
+    },
+    "repo": "Sudarsh3301/voice-patches",
+    "summary": "Writes 2,048 numbers into the 1.7B-parameter Qwen3-TTS to add moods and speakers as 4 KB patches. Moods are read from the model without training. A new speaker takes 3 minutes of training. Whispered sentences: 27 of 40 with the weight edit, 4 of 40 with a prompt.",
+    "added": "2026-12-26"
   }
 ]
