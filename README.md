@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-852-blue)
+![Entries](https://img.shields.io/badge/entries-855-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,9 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-28** · [When Agents Can Rewrite Model Weights](https://github.com/Xxxxxsun/weight-space-programming) (Analyses and Critiques)
+- **2026-12-28** · [Bike4Mind/looped-weight-space-programming-repro](https://github.com/Bike4Mind/looped-weight-space-programming-repro) (Analyses and Critiques)
+- **2026-12-28** · [Arime Bench: Deterministic Harbor benchmarks for long-horizon strategy, multi-agent coordination, and zero-gradient Weight-Space Programming](https://github.com/Jacopo888/arime-bench) (Benchmarks and Evaluations)
 - **2026-12-27** · [Mad-Deecent/wsp-evolve](https://github.com/Mad-Deecent/wsp-evolve) (Tools, Harnesses and Agent Skills)
 - **2026-12-27** · [DeepWeightBench](https://github.com/Exorust/deepweightbench) (Benchmarks and Evaluations)
 - **2026-12-27** · [Anatomy of Single-Shot Weight-Space Programming: Sparse Zero-Gradient Edits Break Reasoning Loops, While Long-CoT LoRA Recovers Precision](https://github.com/mabdullahasif/anatomy-of-wsp) (Analyses and Critiques)
@@ -25,9 +28,6 @@
 - **2026-12-26** · [Sudarsh3301/voice-patches](https://github.com/Sudarsh3301/voice-patches) (Audio and Speech Models)
 - **2026-12-26** · [devesh2003/weight-bourne](https://github.com/devesh2003/weight-bourne) (Repairing behavior)
 - **2026-12-26** · [semihuzundal13/WSP-Surgeon](https://github.com/semihuzundal13/WSP-Surgeon) (Analyses and Critiques)
-- **2026-12-26** · [harlyn1/weight-space-insurance](https://github.com/harlyn1/weight-space-insurance) (Analyses and Critiques)
-- **2026-12-25** · [System One Decision Models for Weight-Space Programming](https://github.com/SSB-Coder/DWSP) (Repairing behavior)
-- **2026-12-25** · [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) (Vision-language-action models)
 
 ## 🧭 Milestones
 
@@ -61,9 +61,9 @@
 - [🧪 Other Curated Lists](#-other-curated-lists) (6)
 - [🧪 Medical Imaging](#-medical-imaging) (3)
 - [🧪 Scientific Models](#-scientific-models) (9)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (27)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (28)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (32)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (74)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (76)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (195)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1416,7 +1416,12 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>27 entries</b></summary>
+<summary><b>28 entries</b></summary>
+
+- **[Arime Bench: Deterministic Harbor benchmarks for long-horizon strategy, multi-agent coordination, and zero-gradient Weight-Space Programming](https://github.com/Jacopo888/arime-bench)**  
+  Jacopo888 · *GitHub* · 2026-12-28 · `💻 code / results`  
+  [[Code](https://github.com/Jacopo888/arime-bench)] [[Project](https://arime-labs.pages.dev)] ![GitHub stars](https://img.shields.io/github/stars/Jacopo888/arime-bench?style=social)  
+  Rust, Harbor-packaged benchmark suite. Its weight-space programming tasks have frontier models compile the f32 weights of frozen 1-ply game networks from the rules, with no gradient descent. Scoring uses Elo against parameter count and compressed size, plus perturbation audits. The reference oracle reaches 1733 Elo at 400 B on the 1v1 task.
 
 - **[DeepWeightBench](https://github.com/Exorust/deepweightbench)**  
   Exorust · *GitHub* · 2026-12-27 · `💻 code / results`  
@@ -1729,7 +1734,17 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>74 entries</b></summary>
+<summary><b>76 entries</b></summary>
+
+- **[When Agents Can Rewrite Model Weights](https://github.com/Xxxxxsun/weight-space-programming)**  
+  Xxxxxsun · *GitHub* · 2026-12-28 · `💻 code / results`  
+  [[Code](https://github.com/Xxxxxsun/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/Xxxxxsun/weight-space-programming?style=social)  
+  Tests whether coding agents can improve Qwen3.5-0.8B and 4B by editing parameters directly, against inference controls, scripted repairs and LoRA. The unedited model hit the MATH-500 token cap on 92.8% of attempts. Retrying capped generations with thinking disabled raised accuracy from 7.8% to 50.0%, versus the published edit's 51.1%.
+
+- **[Bike4Mind/looped-weight-space-programming-repro](https://github.com/Bike4Mind/looped-weight-space-programming-repro)**  
+  Bike4Mind · *GitHub* · 2026-12-28 · `💻 code / results`  
+  [[Code](https://github.com/Bike4Mind/looped-weight-space-programming-repro)] ![GitHub stars](https://img.shields.io/github/stars/Bike4Mind/looped-weight-space-programming-repro?style=social)  
+  Numpy rebuild of the maze transformer from Looped Weight-Space Programming (arXiv 2612.41432), built from the paper's formulas without the authors' code. Reports 1000/1000 on Maze-Hard test mazes with no training, a 19,936-weight model, and exact results on mazes up to 400 per side. The random-weight blend breaks one step earlier than the paper.
 
 - **[Anatomy of Single-Shot Weight-Space Programming: Sparse Zero-Gradient Edits Break Reasoning Loops, While Long-CoT LoRA Recovers Precision](https://github.com/mabdullahasif/anatomy-of-wsp)**  
   mabdullahasif · *GitHub* · 2026-12-27 · `💻 code / results`  

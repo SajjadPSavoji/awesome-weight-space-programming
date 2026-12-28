@@ -14398,5 +14398,54 @@
     "repo": "mabdullahasif/anatomy-of-wsp",
     "summary": "Local replication of weight-space programming and bf16 LoRA on Qwen3.5-0.8B (MATH-500). Editing 129,024 weights (0.0151%, 0 gradients) cuts validation repetition loops from 89.6% to 6.2%. A long-CoT LoRA reaches 40.62% (N=64). The single-shot WSP edit reaches 4.69% vs 3.12% base at N=64.",
     "added": "2026-12-27"
+  },
+  {
+    "id": "xxxxxsun-when-agents-can-rewrite-model-weights",
+    "title": "When Agents Can Rewrite Model Weights",
+    "authors": "Xxxxxsun",
+    "date": "2026-12-28",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Xxxxxsun/weight-space-programming"
+    },
+    "repo": "Xxxxxsun/weight-space-programming",
+    "summary": "Tests whether coding agents can improve Qwen3.5-0.8B and 4B by editing parameters directly, against inference controls, scripted repairs and LoRA. The unedited model hit the MATH-500 token cap on 92.8% of attempts. Retrying capped generations with thinking disabled raised accuracy from 7.8% to 50.0%, versus the published edit's 51.1%.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "bike4mind-looped-wsp-repro",
+    "title": "Bike4Mind/looped-weight-space-programming-repro",
+    "authors": "Bike4Mind",
+    "date": "2026-12-28",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Bike4Mind/looped-weight-space-programming-repro"
+    },
+    "repo": "Bike4Mind/looped-weight-space-programming-repro",
+    "summary": "Numpy rebuild of the maze transformer from Looped Weight-Space Programming (arXiv 2612.41432), built from the paper's formulas without the authors' code. Reports 1000/1000 on Maze-Hard test mazes with no training, a 19,936-weight model, and exact results on mazes up to 400 per side. The random-weight blend breaks one step earlier than the paper.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "arime-bench",
+    "title": "Arime Bench: Deterministic Harbor benchmarks for long-horizon strategy, multi-agent coordination, and zero-gradient Weight-Space Programming",
+    "authors": "Jacopo888",
+    "date": "2026-12-28",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Jacopo888/arime-bench",
+      "project": "https://arime-labs.pages.dev"
+    },
+    "repo": "Jacopo888/arime-bench",
+    "summary": "Rust, Harbor-packaged benchmark suite. Its weight-space programming tasks have frontier models compile the f32 weights of frozen 1-ply game networks from the rules, with no gradient descent. Scoring uses Elo against parameter count and compressed size, plus perturbation audits. The reference oracle reaches 1733 Elo at 400 B on the 1v1 task.",
+    "added": "2026-12-28"
   }
 ]
