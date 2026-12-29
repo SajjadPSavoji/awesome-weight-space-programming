@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-864-blue)
+![Entries](https://img.shields.io/badge/entries-865-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@
 ## 🔥 Recently Added
 
 - **2026-12-29** · [754717731/NeumannNet-WSP](https://github.com/754717731/NeumannNet-WSP) (Writing networks from scratch)
+- **2026-12-29** · [The 13th Floor Test](https://github.com/sevastopaul2047/floor-13) (Repairing behavior)
 - **2026-12-29** · [Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations](https://arxiv.org/abs/2612.44284) (Vision and Image Restoration)
 - **2026-12-29** · [Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming](https://arxiv.org/abs/2612.44693) (Repairing behavior)
 - **2026-12-29** · [When Agents Can Rewrite Model Weights](https://arxiv.org/abs/2612.44245) (Analyses and Critiques)
@@ -27,7 +28,6 @@
 - **2026-12-28** · [ahmedehabb/wsp-compiler](https://www.alphaxiv.org/abs/2612.weight-space-programming-compilation) (Tools, Harnesses and Agent Skills)
 - **2026-12-28** · [Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming](https://arxiv.org/abs/2612.41919) (Analyses and Critiques)
 - **2026-12-28** · [Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models](https://arxiv.org/abs/2612.41682) (Scientific Models)
-- **2026-12-28** · [Cellular World Models: Simulating and Rendering a 3D First-Person Game in 3,207 Weights](https://comp-minds-research.onrender.com/fps/fps.html) (Games)
 
 ## 🧭 Milestones
 
@@ -40,8 +40,8 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (93)
-  - [Repairing behavior](#repairing-behavior) (67)
+- [💬 Language Models](#-language-models) (94)
+  - [Repairing behavior](#repairing-behavior) (68)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
   - [Writing networks from scratch](#writing-networks-from-scratch) (16)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
@@ -122,7 +122,12 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (67)</b></summary>
+<summary><b>Repairing behavior (68)</b></summary>
+
+- **[The 13th Floor Test](https://github.com/sevastopaul2047/floor-13)**  
+  sevastopaul2047 · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/sevastopaul2047/floor-13)] ![GitHub stars](https://img.shields.io/github/stars/sevastopaul2047/floor-13?style=social)  
+  Qwen2.5-Coder-7B-Instruct writes numerical instructions, and a NumPy solver turns them into a patch to one output row of Pythia-70M. The goal is to skip 13 on floor lists only. One edit fixed 8 of 9 floor lists but broke 6 of 9 ordinary lists. The other two editor runs changed no test answer.
 
 - **[Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming](https://arxiv.org/abs/2612.44693)**  
   Huazhong University of Science and Technology · *Preprint* · 2026-12-28 · `📝 preprint`  

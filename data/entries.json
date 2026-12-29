@@ -14593,5 +14593,21 @@
     "repo": "754717731/NeumannNet-WSP",
     "summary": "Dual-rail NeumannNet architecture for weight-space programming without backpropagation, with frozen benchmark manifests and audits. In a same-agent comparison (n=5 trials, 7 tasks, zero compiler), NeumannNet reaches 100.00% True W8A8 OOD, versus 79.66% for fixed StdTrans and 91.15% for looped StdTrans.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "floor-13",
+    "title": "The 13th Floor Test",
+    "authors": "sevastopaul2047",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/sevastopaul2047/floor-13"
+    },
+    "repo": "sevastopaul2047/floor-13",
+    "summary": "Qwen2.5-Coder-7B-Instruct writes numerical instructions, and a NumPy solver turns them into a patch to one output row of Pythia-70M. The goal is to skip 13 on floor lists only. One edit fixed 8 of 9 floor lists but broke 6 of 9 ordinary lists. The other two editor runs changed no test answer.",
+    "added": "2026-12-29"
   }
 ]
