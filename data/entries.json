@@ -14514,5 +14514,84 @@
     "repo": "arashmh/Cellular-WSP-First-Person-Shooter",
     "summary": "A playable first-person shooter implemented as one 2D ReLU neural cellular automaton with 3,207 non-zero weights, zero training data and zero gradients. It covers game physics, shortest-path enemy AI and shaded 3D perspective rendering across 3,584 identical cells (64×56 sheet, 84 channels per cell).",
     "added": "2026-12-28"
+  },
+  {
+    "id": "wsp-blind-super-resolution",
+    "title": "Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations",
+    "authors": "Zhuangzi Li, Xu Gong",
+    "org": "Nanyang Technological University",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "vision",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44284"
+    },
+    "summary": "An LLM (GPT-6.2 Astra) writes a weight-space program for a deployed bicubic-trained super-resolution network: a code diagnosis of the unknown degradation, a weight edit and an internal check. Across ten imaging pipelines, edited models lose under 0.5 dB on clean input, versus roughly 2.5 dB for blind networks of the same architecture.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "qwenqpu",
+    "title": "QwenQPU: A Large Language Model with an Internal Quantum Processing Unit",
+    "authors": "Xi Zhao, Jianhong Lv, Xuejun Zhang, Qisen Wu, et al.",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "category": "llm-write",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44012",
+      "model": "https://huggingface.co/xi-zhao/QwenQPU"
+    },
+    "summary": "A classical quantum circuit simulator is encoded in the weights of four standard Qwen layers without gradient training. On 48 supplied circuits, the checkpoint solved 4 tasks with the simulator disabled and all 48 with it enabled. Stored states were verified to a normalized infidelity below 7.1e-12.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "unlearning-agentic-weight-programming",
+    "title": "Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming",
+    "authors": "Peng Zhang, Xiaojing Ma, Zilong Wang, Ruiyang Li, et al.",
+    "org": "Huazhong University of Science and Technology",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44693"
+    },
+    "summary": "Treats unlearning as a causal question and proves limits of training objectives. Astra, an LLM agent given each fact's target in words, edits weights with its own code without gradient training. On reworded TOFU answers its losses correlate with the retrained model at 0.88 on 1B and 0.86 on 3B; no trained method exceeds 0.68.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "when-agents-can-rewrite-model-weights",
+    "title": "When Agents Can Rewrite Model Weights",
+    "authors": "Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44245"
+    },
+    "summary": "Tests coding agents editing model weights without gradients. Fixing a repetition bug accounted for much of a previously reported MATH-500 gain. GPT-6.3 reached 95.6% mean compliance across five output rules and recovered 78.2% of the lost score across twelve damaged RL runs, versus 23.5% for a fixed script.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "neumannnet-wsp",
+    "title": "754717731/NeumannNet-WSP",
+    "authors": "754717731",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "llm-write",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/754717731/NeumannNet-WSP"
+    },
+    "repo": "754717731/NeumannNet-WSP",
+    "summary": "Dual-rail NeumannNet architecture for weight-space programming without backpropagation, with frozen benchmark manifests and audits. In a same-agent comparison (n=5 trials, 7 tasks, zero compiler), NeumannNet reaches 100.00% True W8A8 OOD, versus 79.66% for fixed StdTrans and 91.15% for looped StdTrans.",
+    "added": "2026-12-29"
   }
 ]

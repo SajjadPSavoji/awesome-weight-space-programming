@@ -120,6 +120,12 @@
     "blurb": "Weight programming of scientific predictors, including weather and biomedical models."
   },
   {
+    "id": "vision",
+    "title": "Vision and Image Restoration",
+    "emoji": "🧪",
+    "blurb": "Weight programming of image restoration and other vision networks."
+  },
+  {
     "id": "bench",
     "title": "Benchmarks and Evaluations",
     "emoji": "📊",
