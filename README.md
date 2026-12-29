@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-855-blue)
+![Entries](https://img.shields.io/badge/entries-859-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,15 +19,15 @@
 - **2026-12-28** · [When Agents Can Rewrite Model Weights](https://github.com/Xxxxxsun/weight-space-programming) (Analyses and Critiques)
 - **2026-12-28** · [Bike4Mind/looped-weight-space-programming-repro](https://github.com/Bike4Mind/looped-weight-space-programming-repro) (Analyses and Critiques)
 - **2026-12-28** · [Arime Bench: Deterministic Harbor benchmarks for long-horizon strategy, multi-agent coordination, and zero-gradient Weight-Space Programming](https://github.com/Jacopo888/arime-bench) (Benchmarks and Evaluations)
+- **2026-12-28** · [ahmedehabb/wsp-compiler](https://www.alphaxiv.org/abs/2612.weight-space-programming-compilation) (Tools, Harnesses and Agent Skills)
+- **2026-12-28** · [Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming](https://arxiv.org/abs/2612.41919) (Analyses and Critiques)
+- **2026-12-28** · [Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models](https://arxiv.org/abs/2612.41682) (Scientific Models)
+- **2026-12-28** · [Cellular World Models: Simulating and Rendering a 3D First-Person Game in 3,207 Weights](https://comp-minds-research.onrender.com/fps/fps.html) (Games)
 - **2026-12-27** · [Mad-Deecent/wsp-evolve](https://github.com/Mad-Deecent/wsp-evolve) (Tools, Harnesses and Agent Skills)
 - **2026-12-27** · [DeepWeightBench](https://github.com/Exorust/deepweightbench) (Benchmarks and Evaluations)
 - **2026-12-27** · [Anatomy of Single-Shot Weight-Space Programming: Sparse Zero-Gradient Edits Break Reasoning Loops, While Long-CoT LoRA Recovers Precision](https://github.com/mabdullahasif/anatomy-of-wsp) (Analyses and Critiques)
 - **2026-12-27** · [WSP vs LoRA vs Training from Scratch: How Model Choice Shapes Planetary Crater Counts](https://github.com/zubin-zhou/Crater-WSP-LoRA-Scratch) (Scientific Models)
 - **2026-12-26** · [dakshjain24/lwsp](https://github.com/dakshjain24/lwsp) (Tools, Harnesses and Agent Skills)
-- **2026-12-26** · [Gogun: Weight-Space Programming](https://github.com/jun0101oo/gogun) (Games)
-- **2026-12-26** · [Sudarsh3301/voice-patches](https://github.com/Sudarsh3301/voice-patches) (Audio and Speech Models)
-- **2026-12-26** · [devesh2003/weight-bourne](https://github.com/devesh2003/weight-bourne) (Repairing behavior)
-- **2026-12-26** · [semihuzundal13/WSP-Surgeon](https://github.com/semihuzundal13/WSP-Surgeon) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -54,16 +54,16 @@
 - [🧩 Other Domains](#-other-domains) (63)
   - [Classical NLP models](#classical-nlp-models) (4)
   - [Wearable activity recognition](#wearable-activity-recognition) (2)
-- [🎮 Games](#-games) (15)
+- [🎮 Games](#-games) (16)
 - [🧪 Quantum Circuits](#-quantum-circuits) (3)
 - [🧪 Diffusion and Generative Media Models](#-diffusion-and-generative-media-models) (3)
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (3)
 - [🧪 Other Curated Lists](#-other-curated-lists) (6)
 - [🧪 Medical Imaging](#-medical-imaging) (3)
-- [🧪 Scientific Models](#-scientific-models) (9)
+- [🧪 Scientific Models](#-scientific-models) (10)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (28)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (32)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (76)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (33)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (77)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (195)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (19)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -1143,7 +1143,7 @@
 *Weight programming of game-playing networks and board-game policies.*
 
 <details>
-<summary><b>15 entries</b></summary>
+<summary><b>16 entries</b></summary>
 
 - **[Gogun: Weight-Space Programming](https://github.com/jun0101oo/gogun)**  
   jun0101oo · *GitHub* · 2026-12-26 · `💻 code / results`  
@@ -1159,6 +1159,11 @@
   arison08 · *GitHub* · 2026-11-29 · `💻 code / results`  
   [[Code](https://github.com/arison08/wsp-replication)] ![GitHub stars](https://img.shields.io/github/stars/arison08/wsp-replication?style=social)  
   Replicates tool-free weight writing in MinAtar Breakout, with a local harness, a Claude run, fresh runs and a comparison to the published reference. Also studies how a pretrained SSDLite detector computes a box, using fixed-anchor, gate, donor and boundary audits with per-example records.
+
+- **[Cellular World Models: Simulating and Rendering a 3D First-Person Game in 3,207 Weights](https://comp-minds-research.onrender.com/fps/fps.html)**  
+  ibiLAB, Luleå University of Technology · *GitHub* · 2026-11-25 · `💻 code / results`  
+  [[Post](https://comp-minds-research.onrender.com/fps/fps.html)] [[Code](https://github.com/arashmh/Cellular-WSP-First-Person-Shooter)] [[Project](https://cellular-wsp-first-person-shooter.onrender.com)] ![GitHub stars](https://img.shields.io/github/stars/arashmh/Cellular-WSP-First-Person-Shooter?style=social)  
+  A playable first-person shooter implemented as one 2D ReLU neural cellular automaton with 3,207 non-zero weights, zero training data and zero gradients. It covers game physics, shortest-path enemy AI and shaded 3D perspective rendering across 3,584 identical cells (64×56 sheet, 84 channels per cell).
 
 - **[Writing stochastic policies straight into neural-network weights](https://github.com/sy4411-sudo/weight-space-programming)**  
   sy4411-sudo · *GitHub* · 2026-11-23 · `💻 code / results`  
@@ -1362,7 +1367,12 @@
 *Weight programming of scientific predictors, including weather and biomedical models.*
 
 <details>
-<summary><b>9 entries</b></summary>
+<summary><b>10 entries</b></summary>
+
+- **[Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models](https://arxiv.org/abs/2612.41682)**  
+  Mohammad Aman Ullah Al Amin, Hong Qin · *Preprint* · 2026-12-25 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.41682)]  
+  Studies weight-space programming in scGPT and Geneformer for adapting human age classifiers to fly, mouse and worm. Paired representations of the same human cells are aligned and folded into model weights. Restricting Geneformer to shared genes cut human balanced accuracy from 90.70% to 53.37%. At zero permitted loss, Geneformer gained 1.149 to 11.845 points.
 
 - **[WSP vs LoRA vs Training from Scratch: How Model Choice Shapes Planetary Crater Counts](https://github.com/zubin-zhou/Crater-WSP-LoRA-Scratch)**  
   zubin-zhou · *GitHub* · 2026-12-24 · `💻 code / results`  
@@ -1565,7 +1575,12 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>32 entries</b></summary>
+<summary><b>33 entries</b></summary>
+
+- **[ahmedehabb/wsp-compiler](https://www.alphaxiv.org/abs/2612.weight-space-programming-compilation)**  
+  Technical University of Munich · *GitHub* · 2026-12-28 · `💻 code / results`  
+  [[Paper](https://www.alphaxiv.org/abs/2612.weight-space-programming-compilation)] [[Code](https://github.com/ahmedehabb/wsp-compiler)] ![GitHub stars](https://img.shields.io/github/stars/ahmedehabb/wsp-compiler?style=social)  
+  Official implementation of Weight-Space Programming as Compilation. Compiles plain Python, PyTorch-style modules and optimization routines into standard PyTorch MLPs, looped transformers and PEFT LoRAs, with no SGD and no LLM float-writing. Includes policy splicing into dead neurons, MinAtar benchmark scripts and a 32-test suite.
 
 - **[Mad-Deecent/wsp-evolve](https://github.com/Mad-Deecent/wsp-evolve)**  
   Mad-Deecent · *GitHub* · 2026-12-27 · `💻 code / results`  
@@ -1734,7 +1749,7 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>76 entries</b></summary>
+<summary><b>77 entries</b></summary>
 
 - **[When Agents Can Rewrite Model Weights](https://github.com/Xxxxxsun/weight-space-programming)**  
   Xxxxxsun · *GitHub* · 2026-12-28 · `💻 code / results`  
@@ -1750,6 +1765,11 @@
   mabdullahasif · *GitHub* · 2026-12-27 · `💻 code / results`  
   [[Code](https://github.com/mabdullahasif/anatomy-of-wsp)] ![GitHub stars](https://img.shields.io/github/stars/mabdullahasif/anatomy-of-wsp?style=social)  
   Local replication of weight-space programming and bf16 LoRA on Qwen3.5-0.8B (MATH-500). Editing 129,024 weights (0.0151%, 0 gradients) cuts validation repetition loops from 89.6% to 6.2%. A long-CoT LoRA reaches 40.62% (N=64). The single-shot WSP edit reaches 4.69% vs 3.12% base at N=64.
+
+- **[Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming](https://arxiv.org/abs/2612.41919)**  
+  Yoshihiro Yamada · *Preprint* · 2026-12-25 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.41919)]  
+  Tests whether a language model (GPT-6.3 Astra) can build an image classifier by writing its weights as text, with no training data, code execution or feedback. In compact fully connected and Kronecker-factored classifiers, it trails supervised training on four vision benchmarks. Written first-layer filters beat random weights, but rewriting the final layer does not raise mean accuracy.
 
 - **[Weight-Space Claude](https://github.com/nihilistau/weight-space-claude)**  
   nihilistau · *GitHub* · 2026-12-22 · `💻 code / results`  

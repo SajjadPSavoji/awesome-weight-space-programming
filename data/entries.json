@@ -14447,5 +14447,72 @@
     "repo": "Jacopo888/arime-bench",
     "summary": "Rust, Harbor-packaged benchmark suite. Its weight-space programming tasks have frontier models compile the f32 weights of frozen 1-ply game networks from the rules, with no gradient descent. Scoring uses Elo against parameter count and compressed size, plus perturbation audits. The reference oracle reaches 1733 Elo at 400 B on the 1v1 task.",
     "added": "2026-12-28"
+  },
+  {
+    "id": "writing-features-struggling-to-classify-zero-shot-wsp",
+    "title": "Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming",
+    "authors": "Yoshihiro Yamada",
+    "date": "2026-12-25",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41919"
+    },
+    "summary": "Tests whether a language model (GPT-6.3 Astra) can build an image classifier by writing its weights as text, with no training data, code execution or feedback. In compact fully connected and Kronecker-factored classifiers, it trails supervised training on four vision benchmarks. Written first-layer filters beat random weights, but rewriting the final layer does not raise mean accuracy.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "wsp-cross-species-aging-clocks",
+    "title": "Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models",
+    "authors": "Mohammad Aman Ullah Al Amin, Hong Qin",
+    "date": "2026-12-25",
+    "venue": "Preprint",
+    "category": "science",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41682"
+    },
+    "summary": "Studies weight-space programming in scGPT and Geneformer for adapting human age classifiers to fly, mouse and worm. Paired representations of the same human cells are aligned and folded into model weights. Restricting Geneformer to shared genes cut human balanced accuracy from 90.70% to 53.37%. At zero permitted loss, Geneformer gained 1.149 to 11.845 points.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "wsp-compiler",
+    "title": "ahmedehabb/wsp-compiler",
+    "authors": "Ahmed Bahloul",
+    "org": "Technical University of Munich",
+    "date": "2026-12-28",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ahmedehabb/wsp-compiler",
+      "paper": "https://www.alphaxiv.org/abs/2612.weight-space-programming-compilation"
+    },
+    "repo": "ahmedehabb/wsp-compiler",
+    "summary": "Official implementation of Weight-Space Programming as Compilation. Compiles plain Python, PyTorch-style modules and optimization routines into standard PyTorch MLPs, looped transformers and PEFT LoRAs, with no SGD and no LLM float-writing. Includes policy splicing into dead neurons, MinAtar benchmark scripts and a 32-test suite.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "cellular-wsp-first-person-shooter",
+    "title": "Cellular World Models: Simulating and Rendering a 3D First-Person Game in 3,207 Weights",
+    "authors": "Arash Moaddel, Ashkan Moaddel, Nina Uller",
+    "org": "ibiLAB, Luleå University of Technology",
+    "date": "2026-11-25",
+    "venue": "GitHub",
+    "category": "games",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/arashmh/Cellular-WSP-First-Person-Shooter",
+      "project": "https://cellular-wsp-first-person-shooter.onrender.com",
+      "post": "https://comp-minds-research.onrender.com/fps/fps.html"
+    },
+    "repo": "arashmh/Cellular-WSP-First-Person-Shooter",
+    "summary": "A playable first-person shooter implemented as one 2D ReLU neural cellular automaton with 3,207 non-zero weights, zero training data and zero gradients. It covers game physics, shortest-path enemy AI and shaded 3D perspective rendering across 3,584 identical cells (64×56 sheet, 84 channels per cell).",
+    "added": "2026-12-28"
   }
 ]
