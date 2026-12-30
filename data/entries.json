@@ -14609,5 +14609,99 @@
     "repo": "sevastopaul2047/floor-13",
     "summary": "Qwen2.5-Coder-7B-Instruct writes numerical instructions, and a NumPy solver turns them into a patch to one output row of Pythia-70M. The goal is to skip 13 on floor lists only. One edit fixed 8 of 9 floor lists but broke 6 of 9 ordinary lists. The other two editor runs changed no test answer.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "self-editing-small-open-weight-lms-trial-forward-passes",
+    "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+    "authors": "Navapat Nananukul, Mayank Kejriwal",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "llm-repair",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45929"
+    },
+    "summary": "Proposes HindsightEdit, which tells the editing model why earlier edits failed, and ForesightEdit, which lets the editor try candidate editing programs on itself with real forward passes before applying a change. Over four classification tasks, ForesightEdit raises Qwen3.5-4B and 9B accuracy by 12 to 13 points on average, HindsightEdit by 6 to 8, against 4 to 7 for the plain RSI loop.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "fluency-knowledge-transfer-llm-weight-editing",
+    "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+    "authors": "Navapat Nananukul, Mayank Kejriwal",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45923"
+    },
+    "summary": "GPT-6.2 Sol edits Qwen3.5-4B and 9B to lower WikiText-2 perplexity. Proposes MapWSP, which gives the editor a map of the target model, programs that read its weights and a log of earlier edits. Perplexity falls by up to 10.0% on held-out text, but the gain does not transfer to math, science or reasoning, and three of four MapWSP edits lose accuracy.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "law-llm-authors-weights-neural-robot-policies",
+    "title": "Can Large Language Models Directly Construct Neural Robot Policies?",
+    "authors": "Qian Ye, Xinlin Wang, Jianyu Wang, Zhen Wang, et al.",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "robotics-rl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45610"
+    },
+    "summary": "Introduces LAW (LLM Authors Weights): an LLM designs a network architecture and sets its parameters directly or through explicit rules, refining them with closed-loop execution traces and no gradient-based policy training. On all 40 LIBERO tasks, the best ANN and SNN policies reach average success rates of 91.60% and 94.25%, with frozen parameters and no LLM at inference.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "reverse-weight-space-programming",
+    "title": "nuglifeleoji/reverse-weight-space-programming",
+    "authors": "nuglifeleoji",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "llm-write",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nuglifeleoji/reverse-weight-space-programming"
+    },
+    "repo": "nuglifeleoji/reverse-weight-space-programming",
+    "summary": "Independent study of whether a language model can recover a 13-parameter ReLU network's weights from 64 input-output examples. Across 100 networks, GPT-6.3 Astra via Codex CLI recovered 94 of 100 within 1% and 98 of 100 passed the prediction test; a numerical solver recovered 91 of 100. Archived trials, paired tests, offline replay.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "loopgate",
+    "title": "tfwe/loopgate",
+    "authors": "tfwe",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "found-compiled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tfwe/loopgate",
+      "project": "https://carloflores.com/loopgate/"
+    },
+    "repo": "tfwe/loopgate",
+    "summary": "Analytically constructed, untrained transformer with 146 nonzero weights in the looped block (8,352 total parameters) that runs Rule 110, an 8-bit Fibonacci machine and a 4-bit ALU from netlists given as input tokens. Reports 1.30M circuits/s peak on an RTX 5070 Ti and 100% exactness across 224 FP16/BF16 cases.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "wsp-workbench",
+    "title": "Mad-Deecent/wsp-workbench",
+    "authors": "Mad-Deecent",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Mad-Deecent/wsp-workbench"
+    },
+    "repo": "Mad-Deecent/wsp-workbench",
+    "summary": "Python package and CLI for zero-training weight-space LoRA cartridges: compiles LoRA patches from open donor checkpoints onto a frozen base model using YAML recipes and scorecards. Also includes multi-LoRA serving with canary-gated swaps and sandboxed evolutionary search and agent swarms, with versioned experiment manifests.",
+    "added": "2026-12-29"
   }
 ]
