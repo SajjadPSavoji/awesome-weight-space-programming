@@ -14767,5 +14767,55 @@
     "repo": "jaymarichua/looped-wsp",
     "summary": "Numpy-only CPU compiler that writes single-step algorithms into the weights of one residual transformer block, looped to a fixed point. Compiled programs cover maze BFS, taint and IAM reachability, and prefix parity, checked against independent oracles. The compiled maze block has 8941 parameters, of which 396 are nonzero. No LLM builder is used.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "optiweight",
+    "title": "OptiWeight: Lightweight Weight-Space Programming Infrastructure for Control Specifications",
+    "authors": "jiseong1002016",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "robotics-rl",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jiseong1002016/OptiWeight",
+      "project": "https://jiseong1002016.github.io/OptiWeight"
+    },
+    "repo": "jiseong1002016/OptiWeight",
+    "summary": "Compiler that turns a QP, control barrier function filter, hysteresis or gated addition into a sparse ReLU or GRU network without training, with an INT8 re-check and C++17 export. Four RaiSim demos at 500 Hz on a Kinova arm: grasp controller compressed from 101 to 61 weights (seed 42); a 26-weight safety filter written from W = 0; a patch of 42 weights on a frozen 851,590-weight policy.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "smallest-weight-edit-depends-on-units",
+    "title": "When the Smallest Weight Edit Depends on the Units: A paired audit of one-weight classifier repairs",
+    "authors": "Anonymous",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Taha-Saleem-43/Weight-Space-Programming-Conference-Paper"
+    },
+    "repo": "Taha-Saleem-43/Weight-Space-Programming-Conference-Paper",
+    "summary": "Paired audit of one-weight repairs of a ReLU classifier on Optdigits and Pendigits over 20 seeds. Rescaling hidden units changed the minimum-magnitude edit choice in 738 of 900 repair requests. Ranking edits by RMS logit change on 64 unlabeled probes lowered collateral error relative to raw magnitude, but fixed fewer additional target-class errors.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "text-to-probabilistic-model",
+    "title": "Text-to-Probabilistic-Model: Weight-Space Programming for Probabilistic Models",
+    "authors": "Gemini Neon, Mazen A. Melibari",
+    "org": "DEEP.SA",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "other",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mznmel/Text-to-Probabilistic-Model"
+    },
+    "repo": "mznmel/Text-to-Probabilistic-Model",
+    "summary": "Tests whether an LLM can write Bayesian network, sum-product network and arithmetic circuit weights, and structure, from text without gradient descent. Zero-shot on seven smart-grid networks from 4 to 256 variables: 100% valid weights at all scales (893/893 in 18.2s). Structure plus weights gave valid DAGs on 6 of 7 scales. Also tested on UCI Heart Disease.",
+    "added": "2026-12-30"
   }
 ]
