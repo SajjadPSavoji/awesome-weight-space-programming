@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-871-blue)
+![Entries](https://img.shields.io/badge/entries-875-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,10 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit) (Analyses and Critiques)
+- **2026-12-30** · [V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming](https://arxiv.org/abs/2612.46069) (RL control policies)
+- **2026-12-30** · [jaymarichua/looped-wsp](https://github.com/jaymarichua/looped-wsp) (Writing networks from scratch)
+- **2026-12-30** · [tomtommyyuan/BioWSP-EEG01](https://github.com/tomtommyyuan/BioWSP-EEG01) (Scientific Models)
 - **2026-12-29** · [nuglifeleoji/reverse-weight-space-programming](https://github.com/nuglifeleoji/reverse-weight-space-programming) (Writing networks from scratch)
 - **2026-12-29** · [754717731/NeumannNet-WSP](https://github.com/754717731/NeumannNet-WSP) (Writing networks from scratch)
 - **2026-12-29** · [The 13th Floor Test](https://github.com/sevastopaul2047/floor-13) (Repairing behavior)
@@ -24,10 +28,6 @@
 - **2026-12-29** · [Mad-Deecent/wsp-workbench](https://github.com/Mad-Deecent/wsp-workbench) (Tools, Harnesses and Agent Skills)
 - **2026-12-29** · [Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations](https://arxiv.org/abs/2612.44284) (Vision and Image Restoration)
 - **2026-12-29** · [Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming](https://arxiv.org/abs/2612.44693) (Repairing behavior)
-- **2026-12-29** · [When Agents Can Rewrite Model Weights](https://arxiv.org/abs/2612.44245) (Analyses and Critiques)
-- **2026-12-29** · [Can Large Language Models Directly Construct Neural Robot Policies?](https://arxiv.org/abs/2612.45610) (RL control policies)
-- **2026-12-29** · [QwenQPU: A Large Language Model with an Internal Quantum Processing Unit](https://arxiv.org/abs/2612.44012) (Writing networks from scratch)
-- **2026-12-28** · [When Agents Can Rewrite Model Weights](https://github.com/Xxxxxsun/weight-space-programming) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -40,16 +40,16 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (96)
+- [💬 Language Models](#-language-models) (97)
   - [Repairing behavior](#repairing-behavior) (69)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
-  - [Writing networks from scratch](#writing-networks-from-scratch) (17)
+  - [Writing networks from scratch](#writing-networks-from-scratch) (18)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
   - [Compressing models (pruning)](#compressing-models-pruning) (1)
-- [🦾 Robotics and Control](#-robotics-and-control) (33)
+- [🦾 Robotics and Control](#-robotics-and-control) (34)
   - [Vision-language-action models](#vision-language-action-models) (11)
   - [Humanoids and locomotion](#humanoids-and-locomotion) (2)
-  - [RL control policies](#rl-control-policies) (17)
+  - [RL control policies](#rl-control-policies) (18)
   - [Autonomous driving](#autonomous-driving) (2)
 - [🧩 Other Domains](#-other-domains) (63)
   - [Classical NLP models](#classical-nlp-models) (4)
@@ -60,11 +60,11 @@
 - [🧪 Audio and Speech Models](#-audio-and-speech-models) (3)
 - [🧪 Other Curated Lists](#-other-curated-lists) (6)
 - [🧪 Medical Imaging](#-medical-imaging) (3)
-- [🧪 Scientific Models](#-scientific-models) (10)
+- [🧪 Scientific Models](#-scientific-models) (11)
 - [🧪 Vision and Image Restoration](#-vision-and-image-restoration) (1)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (29)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (34)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (78)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (79)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (196)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (20)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
@@ -496,7 +496,7 @@
 <a id="writing-networks-from-scratch"></a>
 
 <details>
-<summary><b>Writing networks from scratch (17)</b></summary>
+<summary><b>Writing networks from scratch (18)</b></summary>
 
 - **[nuglifeleoji/reverse-weight-space-programming](https://github.com/nuglifeleoji/reverse-weight-space-programming)**  
   nuglifeleoji · *GitHub* · 2026-12-30 · `💻 code / results`  
@@ -512,6 +512,11 @@
   Xi Zhao, Jianhong Lv, Xuejun Zhang, Qisen Wu, et al. · *Preprint* · 2026-12-27 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.44012)] [[Model](https://huggingface.co/xi-zhao/QwenQPU)]  
   A classical quantum circuit simulator is encoded in the weights of four standard Qwen layers without gradient training. On 48 supplied circuits, the checkpoint solved 4 tasks with the simulator disabled and all 48 with it enabled. Stored states were verified to a normalized infidelity below 7.1e-12.
+
+- **[jaymarichua/looped-wsp](https://github.com/jaymarichua/looped-wsp)**  
+  jaymarichua · *GitHub* · 2026-12-27 · `💻 code / results`  
+  [[Code](https://github.com/jaymarichua/looped-wsp)] ![GitHub stars](https://img.shields.io/github/stars/jaymarichua/looped-wsp?style=social)  
+  Numpy-only CPU compiler that writes single-step algorithms into the weights of one residual transformer block, looped to a fixed point. Compiled programs cover maze BFS, taint and IAM reachability, and prefix parity, checked against independent oracles. The compiled maze block has 8941 parameters, of which 396 are nonzero. No LLM builder is used.
 
 - **[Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884)**  
   NTT, Inc. · *Preprint* · 2026-12-15 · `📝 preprint`  
@@ -730,7 +735,12 @@
 <a id="rl-control-policies"></a>
 
 <details>
-<summary><b>RL control policies (17)</b></summary>
+<summary><b>RL control policies (18)</b></summary>
+
+- **[V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming](https://arxiv.org/abs/2612.46069)**  
+  Huazhong University of Science and Technology · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46069)]  
+  Training-free framework in which a multimodal foundation model writes and revises the weights of a stateful neural policy. Inputs are task semantics, robot kinematics and grounded visual geometry from a frozen visual front end. On a physical 6-DoF manipulator doing power-plug insertion, one controller reaches 80.0% blind insertion success by round five and 95.5% by round fourteen.
 
 - **[Can Large Language Models Directly Construct Neural Robot Policies?](https://arxiv.org/abs/2612.45610)**  
   Qian Ye, Xinlin Wang, Jianyu Wang, Zhen Wang, et al. · *Preprint* · 2026-12-28 · `📝 preprint`  
@@ -1403,7 +1413,7 @@
 *Weight programming of scientific predictors, including weather and biomedical models.*
 
 <details>
-<summary><b>10 entries</b></summary>
+<summary><b>11 entries</b></summary>
 
 - **[Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models](https://arxiv.org/abs/2612.41682)**  
   Mohammad Aman Ullah Al Amin, Hong Qin · *Preprint* · 2026-12-25 · `📝 preprint`  
@@ -1434,6 +1444,11 @@
   Stanford University · *Preprint* · 2026-12-12 · `💻 code / results`  
   [[Code](https://github.com/tomtommyyuan/bioWSP)] ![GitHub stars](https://img.shields.io/github/stars/tomtommyyuan/bioWSP?style=social)  
   An agent reads a task card and writes a Python function that sets every parameter of a small neural network. It can request up to N aggregate development reports, and the evaluator scores the program on hidden test data. 74 tasks across 24 biomedical domains; 888 programs released. PAT-01 mean test AUROC: 0.9915 (Claude, N=0), 0.9968 (Codex, N=10).
+
+- **[tomtommyyuan/BioWSP-EEG01](https://github.com/tomtommyyuan/BioWSP-EEG01)**  
+  tomtommyyuan · *GitHub* · 2026-12-12 · `💻 code / results`  
+  [[Code](https://github.com/tomtommyyuan/BioWSP-EEG01)] ![GitHub stars](https://img.shields.io/github/stars/tomtommyyuan/BioWSP-EEG01?style=social)  
+  CPU reference implementation of the Sleep-EDF sleep-staging experiment from BioWSP. It rebuilds an agent-written 53-unit network with recorded single-run development macro-F1 0.636951 and test macro-F1 0.629962, and compares it with a slow-wave heuristic baseline. It replays archived confusion matrices on subject-disjoint splits.
 
 - **[Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition](https://github.com/rulp/Weight-Space-Programming-on-TCR-pMHC-Models)**  
   rulp · *GitHub* · 2026-12-08 · `💻 code / results`  
@@ -1809,7 +1824,12 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>78 entries</b></summary>
+<summary><b>79 entries</b></summary>
+
+- **[Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit)**  
+  Mohammed-Darrige · *GitHub* · 2026-12-30 · `💻 code / results`  
+  [[Code](https://github.com/Mohammed-Darrige/wsp-turkish-audit)] ![GitHub stars](https://img.shields.io/github/stars/Mohammed-Darrige/wsp-turkish-audit?style=social)  
+  Controlled evaluation of gradient-free weight edits on four Turkish encoders and LLMs (110M to 3.09B), compared with matched-L2 random placebo edits, linear probes and equal-budget LoRA and full fine-tuning. A rank-1 edit on BERT-TR raises product-review accuracy from 82.5% to 86.4%. Edits on ELECTRA-TR and the Qwen models show no significant gain (p >= 0.48).
 
 - **[When Agents Can Rewrite Model Weights](https://github.com/Xxxxxsun/weight-space-programming)**  
   Xxxxxsun · *GitHub* · 2026-12-28 · `💻 code / results`  

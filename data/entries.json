@@ -14703,5 +14703,69 @@
     "repo": "Mad-Deecent/wsp-workbench",
     "summary": "Python package and CLI for zero-training weight-space LoRA cartridges: compiles LoRA patches from open donor checkpoints onto a frozen base model using YAML recipes and scorecards. Also includes multi-LoRA serving with canary-gated swaps and sandboxed evolutionary search and agent swarms, with versioned experiment manifests.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "v2w-vision-guided-weight-space-programming",
+    "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+    "authors": "Haochen Liu, Xing Liu, Yaowen Hu, Zhenyu Zou et al.",
+    "org": "Huazhong University of Science and Technology",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "robotics-rl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46069"
+    },
+    "summary": "Training-free framework in which a multimodal foundation model writes and revises the weights of a stateful neural policy. Inputs are task semantics, robot kinematics and grounded visual geometry from a frozen visual front end. On a physical 6-DoF manipulator doing power-plug insertion, one controller reaches 80.0% blind insertion success by round five and 95.5% by round fourteen.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "wsp-turkish-audit",
+    "title": "Mohammed-Darrige/wsp-turkish-audit",
+    "authors": "Mohammed-Darrige",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "analysis",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Mohammed-Darrige/wsp-turkish-audit"
+    },
+    "repo": "Mohammed-Darrige/wsp-turkish-audit",
+    "summary": "Controlled evaluation of gradient-free weight edits on four Turkish encoders and LLMs (110M to 3.09B), compared with matched-L2 random placebo edits, linear probes and equal-budget LoRA and full fine-tuning. A rank-1 edit on BERT-TR raises product-review accuracy from 82.5% to 86.4%. Edits on ELECTRA-TR and the Qwen models show no significant gain (p >= 0.48).",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "biowsp-eeg01",
+    "title": "tomtommyyuan/BioWSP-EEG01",
+    "authors": "tomtommyyuan",
+    "date": "2026-12-12",
+    "venue": "GitHub",
+    "category": "science",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tomtommyyuan/BioWSP-EEG01"
+    },
+    "repo": "tomtommyyuan/BioWSP-EEG01",
+    "summary": "CPU reference implementation of the Sleep-EDF sleep-staging experiment from BioWSP. It rebuilds an agent-written 53-unit network with recorded single-run development macro-F1 0.636951 and test macro-F1 0.629962, and compares it with a slow-wave heuristic baseline. It replays archived confusion matrices on subject-disjoint splits.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "looped-wsp",
+    "title": "jaymarichua/looped-wsp",
+    "authors": "jaymarichua",
+    "date": "2026-12-27",
+    "venue": "GitHub",
+    "category": "llm-write",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jaymarichua/looped-wsp"
+    },
+    "repo": "jaymarichua/looped-wsp",
+    "summary": "Numpy-only CPU compiler that writes single-step algorithms into the weights of one residual transformer block, looped to a fixed point. Compiled programs cover maze BFS, taint and IAM reachability, and prefix parity, checked against independent oracles. The compiled maze block has 8941 parameters, of which 396 are nonzero. No LLM builder is used.",
+    "added": "2026-12-30"
   }
 ]
