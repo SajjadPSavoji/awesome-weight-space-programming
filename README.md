@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-878-blue)
+![Entries](https://img.shields.io/badge/entries-883-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,10 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-31** · [A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142) (Analyses and Critiques)
+- **2026-12-31** · [One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906) (Reading and predicting from weights)
+- **2026-12-31** · [Open Weight Harness](https://github.com/Akasxh/open-weight-harness) (Tools, Harnesses and Agent Skills)
+- **2026-12-31** · [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) (Analyses and Critiques)
 - **2026-12-30** · [Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit) (Analyses and Critiques)
 - **2026-12-30** · [OptiWeight: Lightweight Weight-Space Programming Infrastructure for Control Specifications](https://github.com/jiseong1002016/OptiWeight) (RL control policies)
 - **2026-12-30** · [When the Smallest Weight Edit Depends on the Units: A paired audit of one-weight classifier repairs](https://github.com/Taha-Saleem-43/Weight-Space-Programming-Conference-Paper) (Analyses and Critiques)
@@ -24,10 +28,6 @@
 - **2026-12-30** · [jaymarichua/looped-wsp](https://github.com/jaymarichua/looped-wsp) (Writing networks from scratch)
 - **2026-12-30** · [tomtommyyuan/BioWSP-EEG01](https://github.com/tomtommyyuan/BioWSP-EEG01) (Scientific Models)
 - **2026-12-29** · [nuglifeleoji/reverse-weight-space-programming](https://github.com/nuglifeleoji/reverse-weight-space-programming) (Writing networks from scratch)
-- **2026-12-29** · [754717731/NeumannNet-WSP](https://github.com/754717731/NeumannNet-WSP) (Writing networks from scratch)
-- **2026-12-29** · [The 13th Floor Test](https://github.com/sevastopaul2047/floor-13) (Repairing behavior)
-- **2026-12-29** · [Self-Editing of Small Open-Weight Language Models with Trial Forward Passes](https://arxiv.org/abs/2612.45929) (Repairing behavior)
-- **2026-12-29** · [Evaluating Fluency and Knowledge Transfer in LLM Weight Editing](https://arxiv.org/abs/2612.45923) (Benchmarks and Evaluations)
 
 ## 🧭 Milestones
 
@@ -40,9 +40,9 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (97)
+- [💬 Language Models](#-language-models) (98)
   - [Repairing behavior](#repairing-behavior) (69)
-  - [Reading and predicting from weights](#reading-and-predicting-from-weights) (3)
+  - [Reading and predicting from weights](#reading-and-predicting-from-weights) (4)
   - [Writing networks from scratch](#writing-networks-from-scratch) (18)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
   - [Compressing models (pruning)](#compressing-models-pruning) (1)
@@ -63,16 +63,16 @@
 - [🧪 Scientific Models](#-scientific-models) (11)
 - [🧪 Vision and Image Restoration](#-vision-and-image-restoration) (1)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (29)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (34)
-- [🔍 Analyses and Critiques](#-analyses-and-critiques) (80)
-- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (196)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (35)
+- [🔍 Analyses and Critiques](#-analyses-and-critiques) (82)
+- [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (197)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (20)
   - [Rule insertion and extraction](#rule-insertion-and-extraction) (12)
   - [Weight surgery and pruning](#weight-surgery-and-pruning) (15)
   - [Fast weights and self-modifying networks](#fast-weights-and-self-modifying-networks) (11)
   - [Neuroevolution and gradient-free weight search](#neuroevolution-and-gradient-free-weight-search) (12)
   - [Hypernetworks and weight generation](#hypernetworks-and-weight-generation) (12)
-  - [Model editing](#model-editing) (14)
+  - [Model editing](#model-editing) (15)
   - [Weight arithmetic and merging](#weight-arithmetic-and-merging) (13)
   - [Weight-space learning](#weight-space-learning) (13)
   - [Mechanistic interpretability that reads weights](#mechanistic-interpretability-that-reads-weights) (13)
@@ -474,7 +474,12 @@
 <a id="reading-and-predicting-from-weights"></a>
 
 <details>
-<summary><b>Reading and predicting from weights (3)</b></summary>
+<summary><b>Reading and predicting from weights (4)</b></summary>
+
+- **[One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906)**  
+  Zhuotao Lian, Qingkui Zeng, Chunhua Su · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.47906)]  
+  An LLM reads a federated-learning global output layer to estimate the class prior and repair bias without training. The same inference on one device update recovers its label distribution, with Spearman correlations of 0.50 to 0.75 against 0.80 to 0.89 for a dedicated attack rule. Repair gains little. Four datasets, blinded information-matched protocol.
 
 - **[LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624)**  
   Sebastian Johann Wetzel, Andreas Athenodorou, Adam Lantos · *Preprint* · 2026-12-15 · `📝 preprint`  
@@ -1655,12 +1660,17 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>34 entries</b></summary>
+<summary><b>35 entries</b></summary>
 
 - **[Mad-Deecent/wsp-workbench](https://github.com/Mad-Deecent/wsp-workbench)**  
   Mad-Deecent · *GitHub* · 2026-12-29 · `💻 code / results`  
   [[Code](https://github.com/Mad-Deecent/wsp-workbench)] ![GitHub stars](https://img.shields.io/github/stars/Mad-Deecent/wsp-workbench?style=social)  
   Python package and CLI for zero-training weight-space LoRA cartridges: compiles LoRA patches from open donor checkpoints onto a frozen base model using YAML recipes and scorecards. Also includes multi-LoRA serving with canary-gated swaps and sandboxed evolutionary search and agent swarms, with versioned experiment manifests.
+
+- **[Open Weight Harness](https://github.com/Akasxh/open-weight-harness)**  
+  Akasxh · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/Akasxh/open-weight-harness)] ![GitHub stars](https://img.shields.io/github/stars/Akasxh/open-weight-harness?style=social)  
+  Local harness for weight-space programming experiments by agents or people. Takes a checkpoint or small classifier, a task and protected cases; records each decision, tests the proposed edit against controls and replays it from the original weights. Templates cover weight repair, activation patching, attention heads, unlearning audit and a Pythia-70m edit. Python, CLI and MCP.
 
 - **[ahmedehabb/wsp-compiler](https://www.alphaxiv.org/abs/2612.weight-space-programming-compilation)**  
   Technical University of Munich · *GitHub* · 2026-12-28 · `💻 code / results`  
@@ -1834,7 +1844,7 @@
 *Audits, replications of claims and critical takes.*
 
 <details>
-<summary><b>80 entries</b></summary>
+<summary><b>82 entries</b></summary>
 
 - **[Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit)**  
   Mohammed-Darrige · *GitHub* · 2026-12-30 · `💻 code / results`  
@@ -1845,6 +1855,11 @@
   Anonymous · *GitHub* · 2026-12-30 · `💻 code / results`  
   [[Code](https://github.com/Taha-Saleem-43/Weight-Space-Programming-Conference-Paper)] ![GitHub stars](https://img.shields.io/github/stars/Taha-Saleem-43/Weight-Space-Programming-Conference-Paper?style=social)  
   Paired audit of one-weight repairs of a ReLU classifier on Optdigits and Pendigits over 20 seeds. Rescaling hidden units changed the minimum-magnitude edit choice in 738 of 900 repair requests. Ranking edits by RMS logit change on 64 unlabeled probes lowered collateral error relative to raw magnitude, but fixed fewer additional target-class errors.
+
+- **[A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142)**  
+  Jiawen Dai, Yue Song · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.48142)] [[Project](https://jiawen-dai.github.io/Systematic-Study-WSP-Page/)]  
+  Studies weight-space programming with GPT-6.2 Astra across architectures and tasks, varying its access to tools, training examples and evaluation feedback. Astra recovered all ten CIFAR-10 class labels from a CNN without a forward pass. Its strongest programs relied on data-driven weight fitting and fell short of backpropagation. Teacher-to-student transfer using weights alone was challenging.
 
 - **[When Agents Can Rewrite Model Weights](https://github.com/Xxxxxsun/weight-space-programming)**  
   Xxxxxsun · *GitHub* · 2026-12-28 · `💻 code / results`  
@@ -1885,6 +1900,11 @@
   University of Technology Sydney · *Preprint* · 2026-12-16 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.25872)] [[Project](https://day333.github.io/wsp-vs-grpo)]  
   Compares WSP with GRPO under a matched protocol across language models and four reasoning benchmarks, using a Format-Content Split. On questions with a parsed base answer, WSP improves one of 20 settings and GRPO improves 12. Gains come mostly from rescaling one or two token embeddings and match constrained decoding.
+
+- **[Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234)**  
+  *Preprint* · 2026-12-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.26234)]  
+  Tests weight-space programming, where an LLM writes the weights of a small neural network by hand without gradient descent, on 9 binary classification tasks built from data recorded after the model's training cutoff (July-November 2026). Each task is run in a named version and a blind version with scrambled, anonymous columns.
 
 - **[levenluo/weight-space-programming-reproduction](https://github.com/levenluo/weight-space-programming-reproduction)**  
   levenluo · *GitHub* · 2026-12-15 · `💻 code / results`  
@@ -2697,7 +2717,7 @@
 <a id="model-editing"></a>
 
 <details>
-<summary><b>Model editing (14)</b></summary>
+<summary><b>Model editing (15)</b></summary>
 
 - **[GAN Dissection: Visualizing and Understanding Generative Adversarial Networks](https://arxiv.org/abs/1811.10597)**  
   David Bau et al. · *ICLR 2019* · 2018-11 · `📄 peer-reviewed` · 525 citations (S2)  
@@ -2768,6 +2788,11 @@
   Amap, Alibaba · *Preprint* · 2026-12-04 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.07010)]  
   Ridge fits on cached activations edit ten answer vocabulary rows of Qwen and SmolVLM vision-language models without backpropagation, using 640 labeled images per fit. On a separate 2,048-image CIFAR-10 batch, a score-correcting variant gains +3.58 points over Qwen base. Rank-8 LoRA is more accurate in all eight main-table comparisons.
+
+- **[Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space](https://arxiv.org/abs/2612.47920)**  
+  Abdullah Al Musaddiq, S. M. Mahbub Uddin Ahmed · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.47920)]  
+  Closed-form procedure that fits a linear map between donor and recipient hidden states on unlabeled text, translates a donor classifier, and overwrites quiet last-layer MLP units with a gated circuit, without gradients. Beats random-direction controls by 14.5 to 79.3 points. 85.5% on AG-News in GPT-2, matching rank-8 LoRA. Four model families, 124M to 7.6B.
 
 </details>
 

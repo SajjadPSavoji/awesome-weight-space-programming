@@ -14817,5 +14817,81 @@
     "repo": "mznmel/Text-to-Probabilistic-Model",
     "summary": "Tests whether an LLM can write Bayesian network, sum-product network and arithmetic circuit weights, and structure, from text without gradient descent. Zero-shot on seven smart-grid networks from 4 to 256 variables: 100% valid weights at all scales (893/893 in 18.2s). Structure plus weights gave valid DAGs on 6 of 7 scales. Also tested on UCI Heart Disease.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "systematic-study-weight-space-programming",
+    "title": "A Systematic Study into Weight-Space Programming",
+    "authors": "Jiawen Dai, Yue Song",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48142",
+      "project": "https://jiawen-dai.github.io/Systematic-Study-WSP-Page/"
+    },
+    "summary": "Studies weight-space programming with GPT-6.2 Astra across architectures and tasks, varying its access to tools, training examples and evaluation feedback. Astra recovered all ten CIFAR-10 class labels from a CNN without a forward pass. Its strongest programs relied on data-driven weight fitting and fell short of backpropagation. Teacher-to-student transfer using weights alone was challenging.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "transferless-transfer-learning",
+    "title": "Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space",
+    "authors": "Abdullah Al Musaddiq, S. M. Mahbub Uddin Ahmed",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "found-editing",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47920"
+    },
+    "summary": "Closed-form procedure that fits a linear map between donor and recipient hidden states on unlabeled text, translates a donor classifier, and overwrites quiet last-layer MLP units with a gated circuit, without gradients. Beats random-direction controls by 14.5 to 79.3 points. 85.5% on AG-News in GPT-2, matching rank-8 LoRA. Four model families, 124M to 7.6B.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "llm-bias-repair-fl-leaks-label-distributions",
+    "title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+    "authors": "Zhuotao Lian, Qingkui Zeng, Chunhua Su",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "llm-read",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47906"
+    },
+    "summary": "An LLM reads a federated-learning global output layer to estimate the class prior and repair bias without training. The same inference on one device update recovers its label distribution, with Spearman correlations of 0.50 to 0.75 against 0.80 to 0.89 for a dedicated attack rule. Repair gains little. Four datasets, blinded information-matched protocol.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "knowledge-or-memorisation-wsp-tabular",
+    "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "analysis",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26234"
+    },
+    "summary": "Tests weight-space programming, where an LLM writes the weights of a small neural network by hand without gradient descent, on 9 binary classification tasks built from data recorded after the model's training cutoff (July-November 2026). Each task is run in a named version and a blind version with scrambled, anonymous columns.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "open-weight-harness",
+    "title": "Open Weight Harness",
+    "authors": "Akasxh",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Akasxh/open-weight-harness"
+    },
+    "repo": "Akasxh/open-weight-harness",
+    "summary": "Local harness for weight-space programming experiments by agents or people. Takes a checkpoint or small classifier, a task and protected cases; records each decision, tests the proposed edit against controls and replays it from the original weights. Templates cover weight repair, activation patching, attention heads, unlearning audit and a Pythia-70m edit. Python, CLI and MCP.",
+    "added": "2026-12-31"
   }
 ]
