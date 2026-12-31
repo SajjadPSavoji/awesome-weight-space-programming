@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-883-blue)
+![Entries](https://img.shields.io/badge/entries-884-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2026-12-31** · [Vorpal: Weight-Space Programmed Causal LLMs compiled analytically with zero training](https://github.com/ninachaubal/vorpal) (Writing networks from scratch)
 - **2026-12-31** · [A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142) (Analyses and Critiques)
 - **2026-12-31** · [One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906) (Reading and predicting from weights)
 - **2026-12-31** · [Open Weight Harness](https://github.com/Akasxh/open-weight-harness) (Tools, Harnesses and Agent Skills)
@@ -27,7 +28,6 @@
 - **2026-12-30** · [Text-to-Probabilistic-Model: Weight-Space Programming for Probabilistic Models](https://github.com/mznmel/Text-to-Probabilistic-Model) (Other Domains)
 - **2026-12-30** · [jaymarichua/looped-wsp](https://github.com/jaymarichua/looped-wsp) (Writing networks from scratch)
 - **2026-12-30** · [tomtommyyuan/BioWSP-EEG01](https://github.com/tomtommyyuan/BioWSP-EEG01) (Scientific Models)
-- **2026-12-29** · [nuglifeleoji/reverse-weight-space-programming](https://github.com/nuglifeleoji/reverse-weight-space-programming) (Writing networks from scratch)
 
 ## 🧭 Milestones
 
@@ -40,10 +40,10 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (98)
+- [💬 Language Models](#-language-models) (99)
   - [Repairing behavior](#repairing-behavior) (69)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (4)
-  - [Writing networks from scratch](#writing-networks-from-scratch) (18)
+  - [Writing networks from scratch](#writing-networks-from-scratch) (19)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
   - [Compressing models (pruning)](#compressing-models-pruning) (1)
 - [🦾 Robotics and Control](#-robotics-and-control) (35)
@@ -501,7 +501,12 @@
 <a id="writing-networks-from-scratch"></a>
 
 <details>
-<summary><b>Writing networks from scratch (18)</b></summary>
+<summary><b>Writing networks from scratch (19)</b></summary>
+
+- **[Vorpal: Weight-Space Programmed Causal LLMs compiled analytically with zero training](https://github.com/ninachaubal/vorpal)**  
+  ninachaubal · *GitHub* · 2026-12-31 · `💻 code / results`  
+  [[Code](https://github.com/ninachaubal/vorpal)] ![GitHub stars](https://img.shields.io/github/stars/ninachaubal/vorpal?style=social)  
+  HuggingFace causal language models whose weights are filled analytically by circuit compilers, with no gradient descent or training data. Vorpal-v5.5 has 176.15M parameters, scores 54.2% on DeepMind Mathematics Core-25 (500 problems), and 36/36 greedy parity after right-sizing from 6.37B. A random-weights control scores 0.0%.
 
 - **[nuglifeleoji/reverse-weight-space-programming](https://github.com/nuglifeleoji/reverse-weight-space-programming)**  
   nuglifeleoji · *GitHub* · 2026-12-30 · `💻 code / results`  

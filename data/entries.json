@@ -14893,5 +14893,21 @@
     "repo": "Akasxh/open-weight-harness",
     "summary": "Local harness for weight-space programming experiments by agents or people. Takes a checkpoint or small classifier, a task and protected cases; records each decision, tests the proposed edit against controls and replays it from the original weights. Templates cover weight repair, activation patching, attention heads, unlearning audit and a Pythia-70m edit. Python, CLI and MCP.",
     "added": "2026-12-31"
+  },
+  {
+    "id": "vorpal",
+    "title": "Vorpal: Weight-Space Programmed Causal LLMs compiled analytically with zero training",
+    "authors": "ninachaubal",
+    "date": "2026-12-31",
+    "venue": "GitHub",
+    "category": "llm-write",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ninachaubal/vorpal"
+    },
+    "repo": "ninachaubal/vorpal",
+    "summary": "HuggingFace causal language models whose weights are filled analytically by circuit compilers, with no gradient descent or training data. Vorpal-v5.5 has 176.15M parameters, scores 54.2% on DeepMind Mathematics Core-25 (500 problems), and 36/36 greedy parity after right-sizing from 6.37B. A random-weights control scores 0.0%.",
+    "added": "2026-12-31"
   }
 ]
