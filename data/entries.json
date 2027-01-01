@@ -14974,5 +14974,21 @@
     "repo": "anirudhparameswaran/spatial_wsp",
     "summary": "GPT-6.2 Sol edits Gemma 3 270M weights without gradients, changing 6,382 of 268 million, to improve placement of shapes on a 24×24 canvas. On 360 unseen pilot prompts, correct outputs rise from 49 (14%) to 134 (37%). One run. Compared with a LoRA-trained child and activation patching.",
     "added": "2027-01-01"
+  },
+  {
+    "id": "ar-works-weight-space-programming",
+    "title": "AR-works/weight-space-programming",
+    "authors": "AR-works",
+    "date": "2027-01-01",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AR-works/weight-space-programming"
+    },
+    "repo": "AR-works/weight-space-programming",
+    "summary": "Measurement pilot in which AI editors each propose one edit to Qwen3.5-4B without training. Edits are graded on 280 MMLU-Pro questions across 14 subjects. The original scored 132/280, the Astra edit 131, the Opus edit 130 and the DeepSeek edit 119. Run on a laptop CPU; no speedup is claimed.",
+    "added": "2027-01-01"
   }
 ]

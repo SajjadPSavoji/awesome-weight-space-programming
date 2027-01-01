@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-888-blue)
+![Entries](https://img.shields.io/badge/entries-889-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,7 @@
 ## 🔥 Recently Added
 
 - **2027-01-01** · [LoWSP: Localized Weight-Space Programming for Mitigating Hallucination in Video Large Language Models](https://github.com/khawar-islam/LoWSP) (Repairing behavior)
+- **2027-01-01** · [AR-works/weight-space-programming](https://github.com/AR-works/weight-space-programming) (Benchmarks and Evaluations)
 - **2027-01-01** · [Neural Space Programming: Compiling Natural Language into Biological Neural System](https://arxiv.org/abs/2612.50985) (Writing networks from scratch)
 - **2027-01-01** · [WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems](https://arxiv.org/abs/2612.50459) (Recommender Systems)
 - **2027-01-01** · [anirudhparameswaran/spatial_wsp](https://github.com/anirudhparameswaran/spatial_wsp) (Repairing behavior)
@@ -27,7 +28,6 @@
 - **2026-12-31** · [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) (Analyses and Critiques)
 - **2026-12-30** · [Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit) (Analyses and Critiques)
 - **2026-12-30** · [OptiWeight: Lightweight Weight-Space Programming Infrastructure for Control Specifications](https://github.com/jiseong1002016/OptiWeight) (RL control policies)
-- **2026-12-30** · [When the Smallest Weight Edit Depends on the Units: A paired audit of one-weight classifier repairs](https://github.com/Taha-Saleem-43/Weight-Space-Programming-Conference-Paper) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -63,7 +63,7 @@
 - [🧪 Scientific Models](#-scientific-models) (11)
 - [🧪 Vision and Image Restoration](#-vision-and-image-restoration) (1)
 - [🧪 Recommender Systems](#-recommender-systems) (1)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (29)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (30)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (35)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (82)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (197)
@@ -1541,7 +1541,12 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>29 entries</b></summary>
+<summary><b>30 entries</b></summary>
+
+- **[AR-works/weight-space-programming](https://github.com/AR-works/weight-space-programming)**  
+  AR-works · *GitHub* · 2027-01-01 · `💻 code / results`  
+  [[Code](https://github.com/AR-works/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/AR-works/weight-space-programming?style=social)  
+  Measurement pilot in which AI editors each propose one edit to Qwen3.5-4B without training. Edits are graded on 280 MMLU-Pro questions across 14 subjects. The original scored 132/280, the Astra edit 131, the Opus edit 130 and the DeepSeek edit 119. Run on a laptop CPU; no speedup is claimed.
 
 - **[Evaluating Fluency and Knowledge Transfer in LLM Weight Editing](https://arxiv.org/abs/2612.45923)**  
   Navapat Nananukul, Mayank Kejriwal · *Preprint* · 2026-12-29 · `📝 preprint`  
