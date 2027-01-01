@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-884-blue)
+![Entries](https://img.shields.io/badge/entries-888-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,10 @@
 
 ## 🔥 Recently Added
 
+- **2027-01-01** · [LoWSP: Localized Weight-Space Programming for Mitigating Hallucination in Video Large Language Models](https://github.com/khawar-islam/LoWSP) (Repairing behavior)
+- **2027-01-01** · [Neural Space Programming: Compiling Natural Language into Biological Neural System](https://arxiv.org/abs/2612.50985) (Writing networks from scratch)
+- **2027-01-01** · [WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems](https://arxiv.org/abs/2612.50459) (Recommender Systems)
+- **2027-01-01** · [anirudhparameswaran/spatial_wsp](https://github.com/anirudhparameswaran/spatial_wsp) (Repairing behavior)
 - **2026-12-31** · [Vorpal: Weight-Space Programmed Causal LLMs compiled analytically with zero training](https://github.com/ninachaubal/vorpal) (Writing networks from scratch)
 - **2026-12-31** · [A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142) (Analyses and Critiques)
 - **2026-12-31** · [One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906) (Reading and predicting from weights)
@@ -24,10 +28,6 @@
 - **2026-12-30** · [Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit) (Analyses and Critiques)
 - **2026-12-30** · [OptiWeight: Lightweight Weight-Space Programming Infrastructure for Control Specifications](https://github.com/jiseong1002016/OptiWeight) (RL control policies)
 - **2026-12-30** · [When the Smallest Weight Edit Depends on the Units: A paired audit of one-weight classifier repairs](https://github.com/Taha-Saleem-43/Weight-Space-Programming-Conference-Paper) (Analyses and Critiques)
-- **2026-12-30** · [V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming](https://arxiv.org/abs/2612.46069) (RL control policies)
-- **2026-12-30** · [Text-to-Probabilistic-Model: Weight-Space Programming for Probabilistic Models](https://github.com/mznmel/Text-to-Probabilistic-Model) (Other Domains)
-- **2026-12-30** · [jaymarichua/looped-wsp](https://github.com/jaymarichua/looped-wsp) (Writing networks from scratch)
-- **2026-12-30** · [tomtommyyuan/BioWSP-EEG01](https://github.com/tomtommyyuan/BioWSP-EEG01) (Scientific Models)
 
 ## 🧭 Milestones
 
@@ -40,10 +40,10 @@
 ## Contents
 
 - [🌟 The Original Report](#-the-original-report) (1)
-- [💬 Language Models](#-language-models) (99)
-  - [Repairing behavior](#repairing-behavior) (69)
+- [💬 Language Models](#-language-models) (102)
+  - [Repairing behavior](#repairing-behavior) (71)
   - [Reading and predicting from weights](#reading-and-predicting-from-weights) (4)
-  - [Writing networks from scratch](#writing-networks-from-scratch) (19)
+  - [Writing networks from scratch](#writing-networks-from-scratch) (20)
   - [Implanting behavior (backdoors)](#implanting-behavior-backdoors) (6)
   - [Compressing models (pruning)](#compressing-models-pruning) (1)
 - [🦾 Robotics and Control](#-robotics-and-control) (35)
@@ -62,6 +62,7 @@
 - [🧪 Medical Imaging](#-medical-imaging) (3)
 - [🧪 Scientific Models](#-scientific-models) (11)
 - [🧪 Vision and Image Restoration](#-vision-and-image-restoration) (1)
+- [🧪 Recommender Systems](#-recommender-systems) (1)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (29)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (35)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (82)
@@ -122,7 +123,17 @@
 <a id="repairing-behavior"></a>
 
 <details>
-<summary><b>Repairing behavior (69)</b></summary>
+<summary><b>Repairing behavior (71)</b></summary>
+
+- **[LoWSP: Localized Weight-Space Programming for Mitigating Hallucination in Video Large Language Models](https://github.com/khawar-islam/LoWSP)**  
+  Computer Vision Research Lab, The University of Melbourne · *GitHub* · 2027-01-01 · `💻 code / results`  
+  [[Code](https://github.com/khawar-islam/LoWSP)] ![GitHub stars](https://img.shields.io/github/stars/khawar-islam/LoWSP?style=social)  
+  A PCA probe finds a hallucination direction, output matrices are scored along it, and an LLM programmer edits only 8 of 48 matrices without gradient training. On Qwen3.5-0.8B VideoHallucer, balanced accuracy goes from 63.6 (original) and 67.9 (unlocalized WSP) to 71.2. Averages of three runs.
+
+- **[anirudhparameswaran/spatial_wsp](https://github.com/anirudhparameswaran/spatial_wsp)**  
+  TU Dortmund University; University of Rostock · *GitHub* · 2026-12-31 · `💻 code / results`  
+  [[Code](https://github.com/anirudhparameswaran/spatial_wsp)] [[Project](https://anirudhparameswaran.github.io/projects/spatial-wsp.html)] ![GitHub stars](https://img.shields.io/github/stars/anirudhparameswaran/spatial_wsp?style=social)  
+  GPT-6.2 Sol edits Gemma 3 270M weights without gradients, changing 6,382 of 268 million, to improve placement of shapes on a 24×24 canvas. On 360 unseen pilot prompts, correct outputs rise from 49 (14%) to 134 (37%). One run. Compared with a LoRA-trained child and activation patching.
 
 - **[The 13th Floor Test](https://github.com/sevastopaul2047/floor-13)**  
   sevastopaul2047 · *GitHub* · 2026-12-29 · `💻 code / results`  
@@ -501,12 +512,17 @@
 <a id="writing-networks-from-scratch"></a>
 
 <details>
-<summary><b>Writing networks from scratch (19)</b></summary>
+<summary><b>Writing networks from scratch (20)</b></summary>
 
 - **[Vorpal: Weight-Space Programmed Causal LLMs compiled analytically with zero training](https://github.com/ninachaubal/vorpal)**  
   ninachaubal · *GitHub* · 2026-12-31 · `💻 code / results`  
   [[Code](https://github.com/ninachaubal/vorpal)] ![GitHub stars](https://img.shields.io/github/stars/ninachaubal/vorpal?style=social)  
   HuggingFace causal language models whose weights are filled analytically by circuit compilers, with no gradient descent or training data. Vorpal-v5.5 has 176.15M parameters, scores 54.2% on DeepMind Mathematics Core-25 (500 problems), and 36/36 greedy parity after right-sizing from 6.37B. A random-weights control scores 0.0%.
+
+- **[Neural Space Programming: Compiling Natural Language into Biological Neural System](https://arxiv.org/abs/2612.50985)**  
+  Yuxiang Wei, Zundong Wu, Weiyu Sun, Qizhen Lan, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50985)]  
+  Frontier LLMs write wiring code for neurons and synapses, compiled once into a static simulated biological network, without gradient training. Task accuracy averages 87.2% and 75.7% across odor learning, 2D navigation and six-legged walking. An independent LLM locates driving neurons and synapses from raw weights in 92.0% of passing networks. Direct weight edits change, add or transplant behaviors.
 
 - **[nuglifeleoji/reverse-weight-space-programming](https://github.com/nuglifeleoji/reverse-weight-space-programming)**  
   nuglifeleoji · *GitHub* · 2026-12-30 · `💻 code / results`  
@@ -1503,6 +1519,20 @@
   Nanyang Technological University · *Preprint* · 2026-12-28 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.44284)]  
   An LLM (GPT-6.2 Astra) writes a weight-space program for a deployed bicubic-trained super-resolution network: a code diagnosis of the unknown degradation, a weight edit and an internal check. Across ten imaging pipelines, edited models lose under 0.5 dB on clean input, versus roughly 2.5 dB for blind networks of the same architecture.
+
+</details>
+
+## 🧪 Recommender Systems
+
+*Weight programming of recommender models, such as reducing popularity bias by editing weights directly.*
+
+<details>
+<summary><b>1 entry</b></summary>
+
+- **[WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems](https://arxiv.org/abs/2612.50459)**  
+  Hongxu Ma, Hanchen Yang, Chenghou Jin, Jiaqi Wang, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50459)]  
+  Studies whether LLMs can read and edit recommender weights, and finds an editability-controllability gap. Derives four Weight-Space Reasoning Principles and builds WSP4Rec, with a Principle-Guided Programmer and Critic under zero-data and zero-forward constraints. Tested on two real-world domains and six architectures.
 
 </details>
 

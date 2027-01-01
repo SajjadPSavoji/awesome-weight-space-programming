@@ -126,6 +126,12 @@
     "blurb": "Weight programming of image restoration and other vision networks."
   },
   {
+    "id": "recsys",
+    "title": "Recommender Systems",
+    "emoji": "🧪",
+    "blurb": "Weight programming of recommender models, such as reducing popularity bias by editing weights directly."
+  },
+  {
     "id": "bench",
     "title": "Benchmarks and Evaluations",
     "emoji": "📊",

@@ -14909,5 +14909,70 @@
     "repo": "ninachaubal/vorpal",
     "summary": "HuggingFace causal language models whose weights are filled analytically by circuit compilers, with no gradient descent or training data. Vorpal-v5.5 has 176.15M parameters, scores 54.2% on DeepMind Mathematics Core-25 (500 problems), and 36/36 greedy parity after right-sizing from 6.37B. A random-weights control scores 0.0%.",
     "added": "2026-12-31"
+  },
+  {
+    "id": "neural-space-programming",
+    "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+    "authors": "Yuxiang Wei, Zundong Wu, Weiyu Sun, Qizhen Lan, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "llm-write",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50985"
+    },
+    "summary": "Frontier LLMs write wiring code for neurons and synapses, compiled once into a static simulated biological network, without gradient training. Task accuracy averages 87.2% and 75.7% across odor learning, 2D navigation and six-legged walking. An independent LLM locates driving neurons and synapses from raw weights in 92.0% of passing networks. Direct weight edits change, add or transplant behaviors.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "wsp4rec-2",
+    "title": "WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems",
+    "authors": "Hongxu Ma, Hanchen Yang, Chenghou Jin, Jiaqi Wang, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "recsys",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50459"
+    },
+    "summary": "Studies whether LLMs can read and edit recommender weights, and finds an editability-controllability gap. Derives four Weight-Space Reasoning Principles and builds WSP4Rec, with a Principle-Guided Programmer and Critic under zero-data and zero-forward constraints. Tested on two real-world domains and six architectures.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "lowsp",
+    "title": "LoWSP: Localized Weight-Space Programming for Mitigating Hallucination in Video Large Language Models",
+    "authors": "Khawar Islam, Aryan Yazdan Parast, Soyoun Won, Naveed Akhtar",
+    "org": "Computer Vision Research Lab, The University of Melbourne",
+    "date": "2027-01-01",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/khawar-islam/LoWSP"
+    },
+    "repo": "khawar-islam/LoWSP",
+    "summary": "A PCA probe finds a hallucination direction, output matrices are scored along it, and an LLM programmer edits only 8 of 48 matrices without gradient training. On Qwen3.5-0.8B VideoHallucer, balanced accuracy goes from 63.6 (original) and 67.9 (unlocalized WSP) to 71.2. Averages of three runs.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "spatial-wsp",
+    "title": "anirudhparameswaran/spatial_wsp",
+    "authors": "Anirudh Parameswaran, Ashwin Nedungadi",
+    "org": "TU Dortmund University; University of Rostock",
+    "date": "2026-12-31",
+    "venue": "GitHub",
+    "category": "llm-repair",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/anirudhparameswaran/spatial_wsp",
+      "project": "https://anirudhparameswaran.github.io/projects/spatial-wsp.html"
+    },
+    "repo": "anirudhparameswaran/spatial_wsp",
+    "summary": "GPT-6.2 Sol edits Gemma 3 270M weights without gradients, changing 6,382 of 268 million, to improve placement of shapes on a 24×24 canvas. On 360 unseen pilot prompts, correct outputs rise from 49 (14%) to 134 (37%). One run. Compared with a LoRA-trained child and activation patching.",
+    "added": "2027-01-01"
   }
 ]
