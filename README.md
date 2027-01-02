@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-889-blue)
+![Entries](https://img.shields.io/badge/entries-890-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -21,13 +21,13 @@
 - **2027-01-01** · [Neural Space Programming: Compiling Natural Language into Biological Neural System](https://arxiv.org/abs/2612.50985) (Writing networks from scratch)
 - **2027-01-01** · [WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems](https://arxiv.org/abs/2612.50459) (Recommender Systems)
 - **2027-01-01** · [anirudhparameswaran/spatial_wsp](https://github.com/anirudhparameswaran/spatial_wsp) (Repairing behavior)
+- **2027-01-01** · [Twig](https://github.com/k-oconnor/Twig) (Tools, Harnesses and Agent Skills)
 - **2026-12-31** · [Vorpal: Weight-Space Programmed Causal LLMs compiled analytically with zero training](https://github.com/ninachaubal/vorpal) (Writing networks from scratch)
 - **2026-12-31** · [A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142) (Analyses and Critiques)
 - **2026-12-31** · [One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906) (Reading and predicting from weights)
 - **2026-12-31** · [Open Weight Harness](https://github.com/Akasxh/open-weight-harness) (Tools, Harnesses and Agent Skills)
 - **2026-12-31** · [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) (Analyses and Critiques)
 - **2026-12-30** · [Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit) (Analyses and Critiques)
-- **2026-12-30** · [OptiWeight: Lightweight Weight-Space Programming Infrastructure for Control Specifications](https://github.com/jiseong1002016/OptiWeight) (RL control policies)
 
 ## 🧭 Milestones
 
@@ -64,7 +64,7 @@
 - [🧪 Vision and Image Restoration](#-vision-and-image-restoration) (1)
 - [🧪 Recommender Systems](#-recommender-systems) (1)
 - [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (30)
-- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (35)
+- [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (36)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (82)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (197)
   - [Hand-set and compiled weights](#hand-set-and-compiled-weights) (20)
@@ -1700,7 +1700,7 @@
 *Libraries and agent skills for reading and editing weights.*
 
 <details>
-<summary><b>35 entries</b></summary>
+<summary><b>36 entries</b></summary>
 
 - **[Mad-Deecent/wsp-workbench](https://github.com/Mad-Deecent/wsp-workbench)**  
   Mad-Deecent · *GitHub* · 2026-12-29 · `💻 code / results`  
@@ -1861,6 +1861,11 @@
   jpacifico · *GitHub* · 2026-11-03 · `💻 code / results`  
   [[Post](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming)] [[Code](https://github.com/jpacifico/wsp-harness)] ![GitHub stars](https://img.shields.io/github/stars/jpacifico/wsp-harness?style=social)  
   Harness in which an LLM agent (GPT-6 or GPT-6.2 Astra via Codex CLI) reads, runs and edits a language model's weights under a counted forward-pass budget, scored on held-out data. On MATH-500 Qwen3.5-0.8B (base 8.5%), GPT-6 Astra with 50 passes reaches 57.2% (57.6% at the study's token limit), against 48.1% published.
+
+- **[Twig](https://github.com/k-oconnor/Twig)**  
+  k-oconnor · *GitHub* · 2026-11-03 · `💻 code / results`  
+  [[Code](https://github.com/k-oconnor/Twig)] ![GitHub stars](https://img.shields.io/github/stars/k-oconnor/Twig?style=social)  
+  A constrained language, compiler and harness for weight-space programming. A .wspl program builds a neural network from scratch or edits trained weights. Loops, functions and linear solves run at build time, so inference needs no Twig runtime. Version 0.5.0 includes a diff tool, precision control, composition of rank-one edits and property verification.
 
 - **[weight-surgery](https://github.com/lorenzofamiglini/weight-surgery)**  
   Lorenzo Famiglini · *GitHub* · 2026-11-02 · `💻 code / results`  

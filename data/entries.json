@@ -14990,5 +14990,21 @@
     "repo": "AR-works/weight-space-programming",
     "summary": "Measurement pilot in which AI editors each propose one edit to Qwen3.5-4B without training. Edits are graded on 280 MMLU-Pro questions across 14 subjects. The original scored 132/280, the Astra edit 131, the Opus edit 130 and the DeepSeek edit 119. Run on a laptop CPU; no speedup is claimed.",
     "added": "2027-01-01"
+  },
+  {
+    "id": "twig-wspl",
+    "title": "Twig",
+    "authors": "k-oconnor",
+    "date": "2026-11-03",
+    "venue": "GitHub",
+    "category": "tools",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/k-oconnor/Twig"
+    },
+    "repo": "k-oconnor/Twig",
+    "summary": "A constrained language, compiler and harness for weight-space programming. A .wspl program builds a neural network from scratch or edits trained weights. Loops, functions and linear solves run at build time, so inference needs no Twig runtime. Version 0.5.0 includes a diff tool, precision control, composition of rank-one edits and property verification.",
+    "added": "2027-01-01"
   }
 ]
