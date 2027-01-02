@@ -5,7 +5,7 @@
 **Language models that read, edit and write the weights of other neural networks directly, without gradient descent.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-weight-space-programming?color=green)](https://github.com/SajjadPSavoji/awesome-weight-space-programming/commits/main)
-![Entries](https://img.shields.io/badge/entries-890-blue)
+![Entries](https://img.shields.io/badge/entries-891-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@
 
 ## 🔥 Recently Added
 
+- **2027-01-02** · [A Systematic Study into Weight-Space Programming](https://github.com/Jiawen-Dai/Systematic-Study-WSP) (Benchmarks and Evaluations)
 - **2027-01-01** · [LoWSP: Localized Weight-Space Programming for Mitigating Hallucination in Video Large Language Models](https://github.com/khawar-islam/LoWSP) (Repairing behavior)
 - **2027-01-01** · [AR-works/weight-space-programming](https://github.com/AR-works/weight-space-programming) (Benchmarks and Evaluations)
 - **2027-01-01** · [Neural Space Programming: Compiling Natural Language into Biological Neural System](https://arxiv.org/abs/2612.50985) (Writing networks from scratch)
@@ -27,7 +28,6 @@
 - **2026-12-31** · [One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906) (Reading and predicting from weights)
 - **2026-12-31** · [Open Weight Harness](https://github.com/Akasxh/open-weight-harness) (Tools, Harnesses and Agent Skills)
 - **2026-12-31** · [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) (Analyses and Critiques)
-- **2026-12-30** · [Mohammed-Darrige/wsp-turkish-audit](https://github.com/Mohammed-Darrige/wsp-turkish-audit) (Analyses and Critiques)
 
 ## 🧭 Milestones
 
@@ -63,7 +63,7 @@
 - [🧪 Scientific Models](#-scientific-models) (11)
 - [🧪 Vision and Image Restoration](#-vision-and-image-restoration) (1)
 - [🧪 Recommender Systems](#-recommender-systems) (1)
-- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (30)
+- [📊 Benchmarks and Evaluations](#-benchmarks-and-evaluations) (31)
 - [🛠️ Tools, Harnesses and Agent Skills](#-tools-harnesses-and-agent-skills) (36)
 - [🔍 Analyses and Critiques](#-analyses-and-critiques) (82)
 - [📜 Foundations: Weight Programming Before WSP](#-foundations-weight-programming-before-wsp) (197)
@@ -1541,7 +1541,7 @@
 *Controlled tests of whether weight access helps.*
 
 <details>
-<summary><b>30 entries</b></summary>
+<summary><b>31 entries</b></summary>
 
 - **[AR-works/weight-space-programming](https://github.com/AR-works/weight-space-programming)**  
   AR-works · *GitHub* · 2027-01-01 · `💻 code / results`  
@@ -1562,6 +1562,11 @@
   Exorust · *GitHub* · 2026-12-27 · `💻 code / results`  
   [[Code](https://github.com/Exorust/deepweightbench)] ![GitHub stars](https://img.shields.io/github/stars/Exorust/deepweightbench?style=social)  
   Benchmark comparing closed-form statistical editors, weight-space foundation models, LLM coding agents and matched-budget optimization anchors under one query-budget and scoring contract. It covers 60 task groups (200 episodes) on 8 checkpoints from 3.21B to 32.8B parameters, with 20 public groups. Checkpoints are disguised by function-preserving gauge blinding.
+
+- **[A Systematic Study into Weight-Space Programming](https://github.com/Jiawen-Dai/Systematic-Study-WSP)**  
+  College of AI, Tsinghua University · *GitHub* · 2026-12-20 · `💻 code / results`  
+  [[Code](https://github.com/Jiawen-Dai/Systematic-Study-WSP)] ![GitHub stars](https://img.shields.io/github/stars/Jiawen-Dai/Systematic-Study-WSP?style=social)  
+  GPT-6.2 Astra reads, writes and transfers neural network weights in five experiments in vision and language. It recovered all ten CIFAR-10 class labels in a CNN and a ViT from weights alone. Fitting weights to training data raised written CNN test accuracy from 30.96% to 66.62% and ViT from 31.39% to 56.28% (backprop: 72.08%, 74.94%).
 
 - **[Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)**  
   Karlsruhe Institute of Technology (KIT) · *Preprint* · 2026-12-16 · `📝 preprint`  

@@ -15006,5 +15006,22 @@
     "repo": "k-oconnor/Twig",
     "summary": "A constrained language, compiler and harness for weight-space programming. A .wspl program builds a neural network from scratch or edits trained weights. Loops, functions and linear solves run at build time, so inference needs no Twig runtime. Version 0.5.0 includes a diff tool, precision control, composition of rank-one edits and property verification.",
     "added": "2027-01-01"
+  },
+  {
+    "id": "systematic-study-weight-space-programming-2",
+    "title": "A Systematic Study into Weight-Space Programming",
+    "authors": "Jiawen Dai, Yue Song",
+    "org": "College of AI, Tsinghua University",
+    "date": "2026-12-20",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Jiawen-Dai/Systematic-Study-WSP"
+    },
+    "repo": "Jiawen-Dai/Systematic-Study-WSP",
+    "summary": "GPT-6.2 Astra reads, writes and transfers neural network weights in five experiments in vision and language. It recovered all ten CIFAR-10 class labels in a CNN and a ViT from weights alone. Fitting weights to training data raised written CNN test accuracy from 30.96% to 66.62% and ViT from 31.39% to 56.28% (backprop: 72.08%, 74.94%).",
+    "added": "2027-01-02"
   }
 ]
